@@ -1,0 +1,27 @@
+what,file,bytes_in_manifest,status
+WiFo-2 test file,RM_070703,65537591,ok
+WiFo-2 test file,RM_070704,65537591,ok
+WiFo-2 test file,D17,131073591,ok
+WiFo-2 test file,SionnaRT15,196609591,ok
+WiFo-2 test file,D18,262145591,ok
+WiFo-2 test file,D19,262145591,ok
+WiFo-2 test file,O1drone,262145591,ok
+WiFo test file,D1,189683266,ok
+WiFo test file,D2,380007923,ok
+WiFo test file,D3,126666513,ok
+WiFo test file,D4,253871883,ok
+WiFo test file,D5,95614213,ok
+WiFo test file,D6,378953256,ok
+WiFo test file,D7,254386201,ok
+WiFo test file,D8,255362406,ok
+WiFo test file,D9,190309094,ok
+WiFo test file,D10,190110695,ok
+WiFo test file,D11,255173023,ok
+WiFo test file,D12,253425253,ok
+WiFo test file,D13,379968707,ok
+WiFo test file,D14,380403076,ok
+WiFo test file,D15,252708785,ok
+WiFo test file,D16,255238427,ok
+WiFo test file,D17,251727155,ok
+WiFo test file,D18,380464242,ok
+WiFo-2 checkpoint base,Base-dense/model_best.pkl,65915784,ok

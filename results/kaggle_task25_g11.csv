@@ -1,0 +1,759 @@
+group,unit,set,method,kind,here,task15b,difference,tolerance,what
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,hold,rate_loss_g10,0.013981,0.013980,+1.05e-06,8.99e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,hold,rate_loss_step1_g10,0.013893,0.013890,+2.92e-06,8.94e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,ar_sel,rate_loss_g10,0.004859,0.004860,-6.28e-07,4.43e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,ar_sel,rate_loss_step1_g10,0.003866,0.003870,-3.90e-06,3.94e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,model,rate_loss_g10,0.000649,0.000650,-5.16e-07,2.33e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,model,rate_loss_step1_g10,0.000490,0.000490,-4.33e-07,2.25e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,blend_fit,rate_loss_g10,0.000664,0.000660,+4.34e-06,2.33e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,blend_fit,rate_loss_step1_g10,0.000634,0.000630,+3.53e-06,2.32e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_RM_070703_s20_r50,RM_070703,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,hold,rate_loss_g10,0.017161,0.017160,+1.47e-06,1.06e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,hold,rate_loss_step1_g10,0.016791,0.016790,+1.45e-06,1.04e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,ar_sel,rate_loss_g10,0.006383,0.006380,+3.06e-06,5.19e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,ar_sel,rate_loss_step1_g10,0.005088,0.005090,-1.95e-06,4.55e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,model,rate_loss_g10,0.001183,0.001180,+3.03e-06,2.59e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,model,rate_loss_step1_g10,0.000836,0.000840,-4.21e-06,2.42e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,blend_fit,rate_loss_g10,0.001161,0.001160,+5.21e-07,2.58e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,blend_fit,rate_loss_step1_g10,0.000820,0.000820,+2.45e-07,2.41e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_RM_070704_s20_r50,RM_070704,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D17_s20_r50,D17,hold,rate_loss_g10,0.404714,0.404710,+3.86e-06,2.04e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D17_s20_r50,D17,hold,rate_loss_step1_g10,0.056851,0.056850,+6.35e-07,3.04e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D17_s20_r50,D17,ar_sel,rate_loss_g10,0.288598,0.288600,-2.32e-06,1.46e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D17_s20_r50,D17,ar_sel,rate_loss_step1_g10,0.033985,0.033990,-4.60e-06,1.90e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D17_s20_r50,D17,model,rate_loss_g10,0.182343,0.182340,+2.75e-06,9.32e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D17_s20_r50,D17,model,rate_loss_step1_g10,0.033584,0.033580,+3.87e-06,1.88e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D17_s20_r50,D17,blend_fit,rate_loss_g10,0.173599,0.173600,-1.13e-06,8.88e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D17_s20_r50,D17,blend_fit,rate_loss_step1_g10,0.019973,0.019970,+2.52e-06,1.20e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D17_s20_r50,D17,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D17_s20_r50,D17,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D17_s20_r50,D17,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D17_s20_r50,D17,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D17_s20_r50,D17,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,hold,rate_loss_g10,0.031030,0.031030,+2.90e-07,1.75e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,hold,rate_loss_step1_g10,0.013647,0.013650,-3.21e-06,8.83e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,ar_sel,rate_loss_g10,0.016030,0.016030,+1.67e-07,1.00e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,ar_sel,rate_loss_step1_g10,0.005223,0.005220,+2.69e-06,4.61e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,model,rate_loss_g10,0.011466,0.011470,-3.76e-06,7.73e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,model,rate_loss_step1_g10,0.003384,0.003380,+3.78e-06,3.69e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,blend_fit,rate_loss_g10,0.010668,0.010670,-1.60e-06,7.34e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,blend_fit,rate_loss_step1_g10,0.002797,0.002800,-3.17e-06,3.40e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,hold,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_SionnaRT15_s20_r50,SionnaRT15,blend_fit,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D18_s20_r50,D18,hold,rate_loss_g10,0.476004,0.476000,+4.13e-06,2.40e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D18_s20_r50,D18,hold,rate_loss_step1_g10,0.055299,0.055300,-9.27e-07,2.96e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D18_s20_r50,D18,ar_sel,rate_loss_g10,0.327521,0.327520,+6.51e-07,1.66e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D18_s20_r50,D18,ar_sel,rate_loss_step1_g10,0.029973,0.029970,+3.21e-06,1.70e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D18_s20_r50,D18,model,rate_loss_g10,0.169405,0.169410,-4.53e-06,8.67e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D18_s20_r50,D18,model,rate_loss_step1_g10,0.017190,0.017190,-2.88e-08,1.06e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D18_s20_r50,D18,blend_fit,rate_loss_g10,0.166536,0.166540,-4.07e-06,8.53e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D18_s20_r50,D18,blend_fit,rate_loss_step1_g10,0.012887,0.012890,-3.24e-06,8.45e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D18_s20_r50,D18,hold,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D18_s20_r50,D18,perfect,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D18_s20_r50,D18,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D18_s20_r50,D18,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D18_s20_r50,D18,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D19_s20_r50,D19,hold,rate_loss_g10,0.799547,0.799550,-2.76e-06,4.02e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D19_s20_r50,D19,hold,rate_loss_step1_g10,0.204215,0.204220,-4.94e-06,1.04e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D19_s20_r50,D19,ar_sel,rate_loss_g10,0.495929,0.495930,-9.28e-07,2.50e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D19_s20_r50,D19,ar_sel,rate_loss_step1_g10,0.052981,0.052980,+1.23e-06,2.85e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D19_s20_r50,D19,model,rate_loss_g10,0.387709,0.387710,-1.21e-06,1.96e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D19_s20_r50,D19,model,rate_loss_step1_g10,0.092863,0.092860,+3.38e-06,4.84e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D19_s20_r50,D19,blend_fit,rate_loss_g10,0.350845,0.350840,+4.76e-06,1.77e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D19_s20_r50,D19,blend_fit,rate_loss_step1_g10,0.039594,0.039590,+3.64e-06,2.18e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_D19_s20_r50,D19,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D19_s20_r50,D19,perfect,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D19_s20_r50,D19,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D19_s20_r50,D19,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_D19_s20_r50,D19,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,hold,rate_loss_g10,0.209976,0.209980,-4.39e-06,1.07e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,hold,rate_loss_step1_g10,0.034844,0.034840,+3.60e-06,1.94e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,ar_sel,rate_loss_g10,0.210248,0.210250,-2.50e-06,1.07e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,ar_sel,rate_loss_step1_g10,0.024313,0.024310,+3.37e-06,1.42e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,model,rate_loss_g10,0.261657,0.261660,-2.52e-06,1.33e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,model,rate_loss_step1_g10,0.055678,0.055680,-2.21e-06,2.98e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,blend_fit,rate_loss_g10,0.198793,0.198790,+2.79e-06,1.01e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,blend_fit,rate_loss_step1_g10,0.018430,0.018430,+1.46e-09,1.12e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,hold,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,perfect,"same arrays, task15b_core.link_metrics",,,4.26e-14,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,ar_sel,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,model,"same arrays, task15b_core.link_metrics",,,4.44e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r50,u1_O1drone_s20_r50,O1drone,blend_fit,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,hold,rate_loss_g10,0.014640,0.014640,+8.84e-08,9.32e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,hold,rate_loss_step1_g10,0.014574,0.014570,+4.43e-06,9.28e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,ar_sel,rate_loss_g10,0.004081,0.004080,+5.39e-07,4.04e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,ar_sel,rate_loss_step1_g10,0.003237,0.003240,-3.24e-06,3.62e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,model,rate_loss_g10,0.000584,0.000580,+3.57e-06,2.29e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,model,rate_loss_step1_g10,0.000647,0.000650,-2.55e-06,2.33e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,blend_fit,rate_loss_g10,0.000658,0.000660,-2.02e-06,2.33e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,blend_fit,rate_loss_step1_g10,0.000711,0.000710,+5.16e-07,2.36e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_RM_070703_s20_r25,RM_070703,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,hold,rate_loss_g10,0.017632,0.017630,+1.99e-06,1.08e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,hold,rate_loss_step1_g10,0.017407,0.017410,-3.22e-06,1.07e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,ar_sel,rate_loss_g10,0.005552,0.005550,+1.58e-06,4.78e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,ar_sel,rate_loss_step1_g10,0.004467,0.004470,-3.06e-06,4.23e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,model,rate_loss_g10,0.000964,0.000960,+4.21e-06,2.48e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,model,rate_loss_step1_g10,0.000978,0.000980,-2.25e-06,2.49e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,blend_fit,rate_loss_g10,0.000886,0.000890,-4.24e-06,2.45e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,blend_fit,rate_loss_step1_g10,0.000850,0.000850,+5.44e-08,2.42e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_RM_070704_s20_r25,RM_070704,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D17_s20_r25,D17,hold,rate_loss_g10,0.201313,0.201310,+2.70e-06,1.03e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D17_s20_r25,D17,hold,rate_loss_step1_g10,0.053862,0.053860,+2.24e-06,2.89e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D17_s20_r25,D17,ar_sel,rate_loss_g10,0.107683,0.107680,+3.00e-06,5.58e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D17_s20_r25,D17,ar_sel,rate_loss_step1_g10,0.029240,0.029240,+3.47e-07,1.66e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D17_s20_r25,D17,model,rate_loss_g10,0.068101,0.068100,+8.88e-07,3.60e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D17_s20_r25,D17,model,rate_loss_step1_g10,0.029276,0.029280,-3.71e-06,1.66e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D17_s20_r25,D17,blend_fit,rate_loss_g10,0.060111,0.060110,+6.51e-07,3.21e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D17_s20_r25,D17,blend_fit,rate_loss_step1_g10,0.017746,0.017750,-3.75e-06,1.09e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D17_s20_r25,D17,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D17_s20_r25,D17,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D17_s20_r25,D17,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D17_s20_r25,D17,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D17_s20_r25,D17,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,hold,rate_loss_g10,0.018910,0.018910,-4.07e-07,1.15e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,hold,rate_loss_step1_g10,0.013756,0.013760,-3.75e-06,8.88e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,ar_sel,rate_loss_g10,0.006327,0.006330,-2.86e-06,5.16e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,ar_sel,rate_loss_step1_g10,0.003553,0.003550,+2.88e-06,3.78e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,model,rate_loss_g10,0.005761,0.005760,+1.41e-06,4.88e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,model,rate_loss_step1_g10,0.003249,0.003250,-7.81e-07,3.63e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,blend_fit,rate_loss_g10,0.004106,0.004110,-4.24e-06,4.06e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,blend_fit,rate_loss_step1_g10,0.002078,0.002080,-1.71e-06,3.04e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_SionnaRT15_s20_r25,SionnaRT15,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D18_s20_r25,D18,hold,rate_loss_g10,0.229870,0.229870,-5.83e-08,1.17e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D18_s20_r25,D18,hold,rate_loss_step1_g10,0.053952,0.053950,+1.86e-06,2.90e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D18_s20_r25,D18,ar_sel,rate_loss_g10,0.112090,0.112090,-4.84e-07,5.80e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D18_s20_r25,D18,ar_sel,rate_loss_step1_g10,0.026182,0.026180,+2.15e-06,1.51e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D18_s20_r25,D18,model,rate_loss_g10,0.047936,0.047940,-3.56e-06,2.60e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D18_s20_r25,D18,model,rate_loss_step1_g10,0.013551,0.013550,+5.58e-07,8.77e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D18_s20_r25,D18,blend_fit,rate_loss_g10,0.046578,0.046580,-2.45e-06,2.53e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D18_s20_r25,D18,blend_fit,rate_loss_step1_g10,0.010792,0.010790,+1.83e-06,7.39e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D18_s20_r25,D18,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D18_s20_r25,D18,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D18_s20_r25,D18,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D18_s20_r25,D18,model,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D18_s20_r25,D18,blend_fit,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D19_s20_r25,D19,hold,rate_loss_g10,0.516263,0.516260,+2.52e-06,2.60e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D19_s20_r25,D19,hold,rate_loss_step1_g10,0.197354,0.197350,+4.02e-06,1.01e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D19_s20_r25,D19,ar_sel,rate_loss_g10,0.185893,0.185890,+2.79e-06,9.49e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D19_s20_r25,D19,ar_sel,rate_loss_step1_g10,0.043986,0.043990,-4.26e-06,2.40e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D19_s20_r25,D19,model,rate_loss_g10,0.169519,0.169520,-8.99e-07,8.68e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D19_s20_r25,D19,model,rate_loss_step1_g10,0.086975,0.086970,+4.89e-06,4.55e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D19_s20_r25,D19,blend_fit,rate_loss_g10,0.128771,0.128770,+1.02e-06,6.64e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D19_s20_r25,D19,blend_fit,rate_loss_step1_g10,0.034519,0.034520,-9.85e-07,1.93e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_D19_s20_r25,D19,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D19_s20_r25,D19,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D19_s20_r25,D19,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D19_s20_r25,D19,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_D19_s20_r25,D19,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,hold,rate_loss_g10,0.117768,0.117770,-1.62e-06,6.09e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,hold,rate_loss_step1_g10,0.034858,0.034860,-1.93e-06,1.94e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,ar_sel,rate_loss_g10,0.077425,0.077420,+4.56e-06,4.07e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,ar_sel,rate_loss_step1_g10,0.020744,0.020740,+3.69e-06,1.24e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,model,rate_loss_g10,0.111998,0.112000,-2.06e-06,5.80e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,model,rate_loss_step1_g10,0.049076,0.049080,-4.32e-06,2.65e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,blend_fit,rate_loss_g10,0.062310,0.062310,+3.02e-07,3.32e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,blend_fit,rate_loss_step1_g10,0.016114,0.016110,+4.17e-06,1.01e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,perfect,"same arrays, task15b_core.link_metrics",,,2.13e-14,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,ar_sel,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s20_r25,u1_O1drone_s20_r25,O1drone,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,hold,rate_loss_g10,0.126827,0.126830,-2.78e-06,6.54e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,hold,rate_loss_step1_g10,0.126412,0.126410,+1.72e-06,6.52e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,ar_sel,rate_loss_g10,0.041227,0.041230,-2.89e-06,2.26e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,ar_sel,rate_loss_step1_g10,0.034503,0.034500,+2.56e-06,1.93e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,model,rate_loss_g10,0.000855,0.000860,-4.98e-06,2.43e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,model,rate_loss_step1_g10,0.000597,0.000600,-3.38e-06,2.30e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,blend_fit,rate_loss_g10,0.000869,0.000870,-1.12e-06,2.44e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,blend_fit,rate_loss_step1_g10,0.000674,0.000670,+4.26e-06,2.34e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_RM_070703_s10_r50,RM_070703,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,hold,rate_loss_g10,0.141670,0.141670,+1.28e-07,7.28e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,hold,rate_loss_step1_g10,0.139859,0.139860,-6.09e-07,7.19e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,ar_sel,rate_loss_g10,0.049181,0.049180,+1.10e-06,2.66e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,ar_sel,rate_loss_step1_g10,0.040466,0.040470,-4.03e-06,2.22e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,model,rate_loss_g10,0.001557,0.001560,-3.28e-06,2.78e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,model,rate_loss_step1_g10,0.001010,0.001010,+2.55e-07,2.51e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,blend_fit,rate_loss_g10,0.001581,0.001580,+8.47e-07,2.79e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,blend_fit,rate_loss_step1_g10,0.001178,0.001180,-2.23e-06,2.59e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_RM_070704_s10_r50,RM_070704,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D17_s10_r50,D17,hold,rate_loss_g10,0.553149,0.553150,-5.79e-07,2.79e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D17_s10_r50,D17,hold,rate_loss_step1_g10,0.210673,0.210670,+2.79e-06,1.07e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D17_s10_r50,D17,ar_sel,rate_loss_g10,0.467408,0.467410,-1.70e-06,2.36e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D17_s10_r50,D17,ar_sel,rate_loss_step1_g10,0.134431,0.134430,+1.28e-06,6.92e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D17_s10_r50,D17,model,rate_loss_g10,0.235519,0.235520,-8.90e-07,1.20e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D17_s10_r50,D17,model,rate_loss_step1_g10,0.052228,0.052230,-1.85e-06,2.81e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D17_s10_r50,D17,blend_fit,rate_loss_g10,0.231427,0.231430,-2.76e-06,1.18e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D17_s10_r50,D17,blend_fit,rate_loss_step1_g10,0.046670,0.046670,+1.42e-07,2.53e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D17_s10_r50,D17,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D17_s10_r50,D17,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D17_s10_r50,D17,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D17_s10_r50,D17,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D17_s10_r50,D17,blend_fit,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,hold,rate_loss_g10,0.143034,0.143030,+4.05e-06,7.35e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,hold,rate_loss_step1_g10,0.125609,0.125610,-9.43e-07,6.48e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,ar_sel,rate_loss_g10,0.061270,0.061270,+9.13e-08,3.26e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,ar_sel,rate_loss_step1_g10,0.036254,0.036250,+3.62e-06,2.01e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,model,rate_loss_g10,0.014810,0.014810,-2.77e-07,9.40e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,model,rate_loss_step1_g10,0.004842,0.004840,+1.65e-06,4.42e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,blend_fit,rate_loss_g10,0.015645,0.015650,-4.71e-06,9.83e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,blend_fit,rate_loss_step1_g10,0.005364,0.005360,+3.74e-06,4.68e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_SionnaRT15_s10_r50,SionnaRT15,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D18_s10_r50,D18,hold,rate_loss_g10,0.615726,0.615730,-4.07e-06,3.10e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D18_s10_r50,D18,hold,rate_loss_step1_g10,0.198857,0.198860,-3.13e-06,1.01e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D18_s10_r50,D18,ar_sel,rate_loss_g10,0.535318,0.535320,-1.52e-06,2.70e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D18_s10_r50,D18,ar_sel,rate_loss_step1_g10,0.123290,0.123290,+1.81e-07,6.36e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D18_s10_r50,D18,model,rate_loss_g10,0.217411,0.217410,+1.48e-06,1.11e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D18_s10_r50,D18,model,rate_loss_step1_g10,0.028323,0.028320,+2.89e-06,1.62e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D18_s10_r50,D18,blend_fit,rate_loss_g10,0.216531,0.216530,+1.18e-06,1.10e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D18_s10_r50,D18,blend_fit,rate_loss_step1_g10,0.027186,0.027190,-3.82e-06,1.56e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D18_s10_r50,D18,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D18_s10_r50,D18,perfect,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D18_s10_r50,D18,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D18_s10_r50,D18,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D18_s10_r50,D18,blend_fit,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D19_s10_r50,D19,hold,rate_loss_g10,0.930374,0.930370,+3.51e-06,4.67e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D19_s10_r50,D19,hold,rate_loss_step1_g10,0.341877,0.341880,-3.16e-06,1.73e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D19_s10_r50,D19,ar_sel,rate_loss_g10,0.718234,0.718230,+4.14e-06,3.61e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D19_s10_r50,D19,ar_sel,rate_loss_step1_g10,0.182874,0.182870,+3.62e-06,9.34e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D19_s10_r50,D19,model,rate_loss_g10,0.437097,0.437100,-2.99e-06,2.21e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D19_s10_r50,D19,model,rate_loss_step1_g10,0.111602,0.111600,+1.66e-06,5.78e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D19_s10_r50,D19,blend_fit,rate_loss_g10,0.420511,0.420510,+1.05e-06,2.12e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D19_s10_r50,D19,blend_fit,rate_loss_step1_g10,0.085703,0.085700,+2.92e-06,4.49e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_D19_s10_r50,D19,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D19_s10_r50,D19,perfect,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D19_s10_r50,D19,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D19_s10_r50,D19,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_D19_s10_r50,D19,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,hold,rate_loss_g10,0.343081,0.343080,+5.40e-07,1.74e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,hold,rate_loss_step1_g10,0.168942,0.168940,+1.84e-06,8.65e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,ar_sel,rate_loss_g10,0.343081,0.343080,+5.40e-07,1.74e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,ar_sel,rate_loss_step1_g10,0.168942,0.168940,+1.84e-06,8.65e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,model,rate_loss_g10,0.267603,0.267600,+3.47e-06,1.36e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,model,rate_loss_step1_g10,0.061434,0.061430,+3.89e-06,3.27e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,blend_fit,rate_loss_g10,0.227577,0.227580,-2.71e-06,1.16e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,blend_fit,rate_loss_step1_g10,0.048591,0.048590,+1.13e-06,2.63e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,hold,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,perfect,"same arrays, task15b_core.link_metrics",,,4.26e-14,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r50,u1_O1drone_s10_r50,O1drone,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,hold,rate_loss_g10,0.130202,0.130200,+2.48e-06,6.71e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,hold,rate_loss_step1_g10,0.130248,0.130250,-1.74e-06,6.71e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,ar_sel,rate_loss_g10,0.028982,0.028980,+1.92e-06,1.65e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,ar_sel,rate_loss_step1_g10,0.024504,0.024500,+4.09e-06,1.42e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,model,rate_loss_g10,0.000740,0.000740,+3.14e-07,2.37e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,model,rate_loss_step1_g10,0.000767,0.000770,-2.92e-06,2.39e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,blend_fit,rate_loss_g10,0.000790,0.000790,+4.09e-08,2.40e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,blend_fit,rate_loss_step1_g10,0.000869,0.000870,-5.97e-07,2.44e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_RM_070703_s10_r25,RM_070703,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,hold,rate_loss_g10,0.143421,0.143420,+1.30e-06,7.37e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,hold,rate_loss_step1_g10,0.142916,0.142920,-4.20e-06,7.35e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,ar_sel,rate_loss_g10,0.035250,0.035250,-1.73e-07,1.96e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,ar_sel,rate_loss_step1_g10,0.029868,0.029870,-2.41e-06,1.69e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,model,rate_loss_g10,0.001196,0.001200,-4.46e-06,2.60e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,model,rate_loss_step1_g10,0.001199,0.001200,-8.02e-07,2.60e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,blend_fit,rate_loss_g10,0.001212,0.001210,+2.24e-06,2.61e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,blend_fit,rate_loss_step1_g10,0.001258,0.001260,-1.65e-06,2.63e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_RM_070704_s10_r25,RM_070704,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D17_s10_r25,D17,hold,rate_loss_g10,0.346965,0.346970,-4.83e-06,1.75e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D17_s10_r25,D17,hold,rate_loss_step1_g10,0.202488,0.202490,-2.48e-06,1.03e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D17_s10_r25,D17,ar_sel,rate_loss_g10,0.241790,0.241790,+2.14e-07,1.23e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D17_s10_r25,D17,ar_sel,rate_loss_step1_g10,0.118686,0.118690,-4.24e-06,6.13e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D17_s10_r25,D17,model,rate_loss_g10,0.099689,0.099690,-7.62e-07,5.18e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D17_s10_r25,D17,model,rate_loss_step1_g10,0.046293,0.046290,+2.77e-06,2.51e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D17_s10_r25,D17,blend_fit,rate_loss_g10,0.097365,0.097360,+4.86e-06,5.07e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D17_s10_r25,D17,blend_fit,rate_loss_step1_g10,0.042032,0.042030,+1.77e-06,2.30e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D17_s10_r25,D17,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D17_s10_r25,D17,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D17_s10_r25,D17,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D17_s10_r25,D17,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D17_s10_r25,D17,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,hold,rate_loss_g10,0.131383,0.131380,+3.44e-06,6.77e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,hold,rate_loss_step1_g10,0.126249,0.126250,-1.07e-06,6.51e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,ar_sel,rate_loss_g10,0.035174,0.035170,+3.62e-06,1.96e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,ar_sel,rate_loss_step1_g10,0.026176,0.026180,-3.62e-06,1.51e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,model,rate_loss_g10,0.006806,0.006810,-4.06e-06,5.40e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,model,rate_loss_step1_g10,0.004085,0.004080,+4.92e-06,4.04e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,blend_fit,rate_loss_g10,0.007272,0.007270,+1.97e-06,5.64e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,blend_fit,rate_loss_step1_g10,0.004531,0.004530,+1.23e-06,4.27e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_SionnaRT15_s10_r25,SionnaRT15,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D18_s10_r25,D18,hold,rate_loss_g10,0.369434,0.369430,+3.84e-06,1.87e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D18_s10_r25,D18,hold,rate_loss_step1_g10,0.194771,0.194770,+8.83e-07,9.94e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D18_s10_r25,D18,ar_sel,rate_loss_g10,0.255947,0.255950,-2.72e-06,1.30e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D18_s10_r25,D18,ar_sel,rate_loss_step1_g10,0.112362,0.112360,+2.10e-06,5.82e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D18_s10_r25,D18,model,rate_loss_g10,0.072411,0.072410,+1.26e-06,3.82e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D18_s10_r25,D18,model,rate_loss_step1_g10,0.023525,0.023520,+4.74e-06,1.38e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D18_s10_r25,D18,blend_fit,rate_loss_g10,0.072268,0.072270,-1.82e-06,3.81e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D18_s10_r25,D18,blend_fit,rate_loss_step1_g10,0.023019,0.023020,-1.34e-06,1.35e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D18_s10_r25,D18,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D18_s10_r25,D18,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D18_s10_r25,D18,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D18_s10_r25,D18,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D18_s10_r25,D18,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D19_s10_r25,D19,hold,rate_loss_g10,0.648013,0.648010,+3.32e-06,3.26e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D19_s10_r25,D19,hold,rate_loss_step1_g10,0.331637,0.331640,-3.43e-06,1.68e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D19_s10_r25,D19,ar_sel,rate_loss_g10,0.357849,0.357850,-6.14e-07,1.81e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D19_s10_r25,D19,ar_sel,rate_loss_step1_g10,0.156091,0.156090,+1.36e-06,8.00e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D19_s10_r25,D19,model,rate_loss_g10,0.198068,0.198070,-2.13e-06,1.01e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D19_s10_r25,D19,model,rate_loss_step1_g10,0.104472,0.104470,+2.16e-06,5.42e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D19_s10_r25,D19,blend_fit,rate_loss_g10,0.181172,0.181170,+1.84e-06,9.26e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D19_s10_r25,D19,blend_fit,rate_loss_step1_g10,0.078773,0.078770,+3.25e-06,4.14e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_D19_s10_r25,D19,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D19_s10_r25,D19,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D19_s10_r25,D19,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D19_s10_r25,D19,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_D19_s10_r25,D19,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,hold,rate_loss_g10,0.255935,0.255940,-4.79e-06,1.30e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,hold,rate_loss_step1_g10,0.173242,0.173240,+1.68e-06,8.86e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,ar_sel,rate_loss_g10,0.181499,0.181500,-8.72e-07,9.28e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,ar_sel,rate_loss_step1_g10,0.088971,0.088970,+1.13e-06,4.65e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,model,rate_loss_g10,0.126113,0.126110,+3.28e-06,6.51e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,model,rate_loss_step1_g10,0.054620,0.054620,-4.36e-08,2.93e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,blend_fit,rate_loss_g10,0.104627,0.104630,-3.18e-06,5.43e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,blend_fit,rate_loss_step1_g10,0.038873,0.038870,+3.19e-06,2.14e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,perfect,"same arrays, task15b_core.link_metrics",,,2.13e-14,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,ar_sel,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1_s10_r25,u1_O1drone_s10_r25,O1drone,blend_fit,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_RM_070703_s20_r50,RM_070703,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_RM_070703_s20_r50,RM_070703,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_RM_070703_s20_r50,RM_070703,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_RM_070703_s20_r50,RM_070703,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_RM_070703_s20_r50,RM_070703,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_RM_070704_s20_r50,RM_070704,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_RM_070704_s20_r50,RM_070704,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_RM_070704_s20_r50,RM_070704,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_RM_070704_s20_r50,RM_070704,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_RM_070704_s20_r50,RM_070704,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D17_s20_r50,D17,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D17_s20_r50,D17,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D17_s20_r50,D17,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D17_s20_r50,D17,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D17_s20_r50,D17,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_SionnaRT15_s20_r50,SionnaRT15,hold,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_SionnaRT15_s20_r50,SionnaRT15,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_SionnaRT15_s20_r50,SionnaRT15,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_SionnaRT15_s20_r50,SionnaRT15,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_SionnaRT15_s20_r50,SionnaRT15,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D18_s20_r50,D18,hold,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D18_s20_r50,D18,perfect,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D18_s20_r50,D18,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D18_s20_r50,D18,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D18_s20_r50,D18,blend_fit,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D19_s20_r50,D19,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D19_s20_r50,D19,perfect,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D19_s20_r50,D19,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D19_s20_r50,D19,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_D19_s20_r50,D19,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_O1drone_s20_r50,O1drone,hold,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_O1drone_s20_r50,O1drone,perfect,"same arrays, task15b_core.link_metrics",,,4.26e-14,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_O1drone_s20_r50,O1drone,ar_sel,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_O1drone_s20_r50,O1drone,model,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r50,u1c_O1drone_s20_r50,O1drone,blend_fit,"same arrays, task15b_core.link_metrics",,,4.44e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_RM_070703_s20_r25,RM_070703,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_RM_070703_s20_r25,RM_070703,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_RM_070703_s20_r25,RM_070703,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_RM_070703_s20_r25,RM_070703,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_RM_070703_s20_r25,RM_070703,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_RM_070704_s20_r25,RM_070704,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_RM_070704_s20_r25,RM_070704,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_RM_070704_s20_r25,RM_070704,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_RM_070704_s20_r25,RM_070704,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_RM_070704_s20_r25,RM_070704,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D17_s20_r25,D17,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D17_s20_r25,D17,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D17_s20_r25,D17,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D17_s20_r25,D17,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D17_s20_r25,D17,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_SionnaRT15_s20_r25,SionnaRT15,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_SionnaRT15_s20_r25,SionnaRT15,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_SionnaRT15_s20_r25,SionnaRT15,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_SionnaRT15_s20_r25,SionnaRT15,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_SionnaRT15_s20_r25,SionnaRT15,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D18_s20_r25,D18,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D18_s20_r25,D18,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D18_s20_r25,D18,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D18_s20_r25,D18,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D18_s20_r25,D18,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D19_s20_r25,D19,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D19_s20_r25,D19,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D19_s20_r25,D19,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D19_s20_r25,D19,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_D19_s20_r25,D19,blend_fit,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_O1drone_s20_r25,O1drone,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_O1drone_s20_r25,O1drone,perfect,"same arrays, task15b_core.link_metrics",,,2.13e-14,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_O1drone_s20_r25,O1drone,ar_sel,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_O1drone_s20_r25,O1drone,model,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u1c_s20_r25,u1c_O1drone_s20_r25,O1drone,blend_fit,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D1,D1,hold,rate_loss_g10,0.279740,0.279740,-4.13e-07,1.42e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D1,D1,hold,rate_loss_step1_g10,0.021656,0.021660,-4.49e-06,1.28e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D1,D1,ar_sel,rate_loss_g10,0.179321,0.179320,+8.52e-07,9.17e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D1,D1,ar_sel,rate_loss_step1_g10,0.012031,0.012030,+1.39e-06,8.02e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D1,D1,model,rate_loss_g10,0.086127,0.086130,-3.37e-06,4.51e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D1,D1,model,rate_loss_step1_g10,0.012969,0.012970,-1.37e-06,8.49e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D1,D1,blend_fit,rate_loss_g10,0.084931,0.084930,+1.30e-06,4.45e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D1,D1,blend_fit,rate_loss_step1_g10,0.007336,0.007340,-4.18e-06,5.67e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D1,D1,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D1,D1,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D1,D1,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D1,D1,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D1,D1,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D2,D2,hold,rate_loss_g10,0.415729,0.415730,-9.83e-07,2.10e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D2,D2,hold,rate_loss_step1_g10,0.073542,0.073540,+1.53e-06,3.88e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D2,D2,ar_sel,rate_loss_g10,0.284942,0.284940,+1.63e-06,1.44e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D2,D2,ar_sel,rate_loss_step1_g10,0.031494,0.031490,+4.40e-06,1.77e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D2,D2,model,rate_loss_g10,0.228711,0.228710,+9.18e-07,1.16e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D2,D2,model,rate_loss_step1_g10,0.033176,0.033180,-3.95e-06,1.86e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D2,D2,blend_fit,rate_loss_g10,0.207512,0.207510,+2.26e-06,1.06e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D2,D2,blend_fit,rate_loss_step1_g10,0.018889,0.018890,-8.58e-07,1.14e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D2,D2,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D2,D2,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D2,D2,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D2,D2,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D2,D2,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D3,D3,hold,rate_loss_g10,0.036786,0.036790,-4.25e-06,2.04e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D3,D3,hold,rate_loss_step1_g10,0.013903,0.013900,+2.56e-06,8.95e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D3,D3,ar_sel,rate_loss_g10,0.021528,0.021530,-2.11e-06,1.28e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D3,D3,ar_sel,rate_loss_step1_g10,0.005617,0.005620,-2.91e-06,4.81e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D3,D3,model,rate_loss_g10,0.006398,0.006400,-1.95e-06,5.20e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D3,D3,model,rate_loss_step1_g10,0.004645,0.004640,+4.76e-06,4.32e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D3,D3,blend_fit,rate_loss_g10,0.005483,0.005480,+3.43e-06,4.74e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D3,D3,blend_fit,rate_loss_step1_g10,0.002758,0.002760,-2.18e-06,3.38e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D3,D3,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D3,D3,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D3,D3,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D3,D3,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D3,D3,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D4,D4,hold,rate_loss_g10,0.234922,0.234920,+2.16e-06,1.19e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D4,D4,hold,rate_loss_step1_g10,0.027149,0.027150,-7.41e-07,1.56e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D4,D4,ar_sel,rate_loss_g10,0.125230,0.125230,+1.94e-07,6.46e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D4,D4,ar_sel,rate_loss_step1_g10,0.015285,0.015280,+4.88e-06,9.64e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D4,D4,model,rate_loss_g10,0.046709,0.046710,-9.17e-07,2.54e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D4,D4,model,rate_loss_step1_g10,0.016221,0.016220,+1.49e-06,1.01e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D4,D4,blend_fit,rate_loss_g10,0.043289,0.043290,-5.84e-07,2.36e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D4,D4,blend_fit,rate_loss_step1_g10,0.009080,0.009080,+4.00e-07,6.54e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D4,D4,hold,"same arrays, task15b_core.link_metrics",,,4.44e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D4,D4,perfect,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D4,D4,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D4,D4,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D4,D4,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D5,D5,hold,rate_loss_g10,0.302433,0.302430,+3.31e-06,1.53e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D5,D5,hold,rate_loss_step1_g10,0.112187,0.112190,-2.82e-06,5.81e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D5,D5,ar_sel,rate_loss_g10,0.249743,0.249740,+3.05e-06,1.27e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D5,D5,ar_sel,rate_loss_step1_g10,0.053973,0.053970,+3.40e-06,2.90e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D5,D5,model,rate_loss_g10,0.221610,0.221610,-3.42e-07,1.13e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D5,D5,model,rate_loss_step1_g10,0.066411,0.066410,+8.90e-07,3.52e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D5,D5,blend_fit,rate_loss_g10,0.202003,0.202000,+2.99e-06,1.03e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D5,D5,blend_fit,rate_loss_step1_g10,0.039317,0.039320,-3.45e-06,2.17e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D5,D5,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D5,D5,perfect,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D5,D5,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D5,D5,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D5,D5,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D6,D6,hold,rate_loss_g10,0.334003,0.334000,+3.31e-06,1.69e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D6,D6,hold,rate_loss_step1_g10,0.037613,0.037610,+3.46e-06,2.08e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D6,D6,ar_sel,rate_loss_g10,0.199911,0.199910,+7.85e-07,1.02e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D6,D6,ar_sel,rate_loss_step1_g10,0.015955,0.015960,-4.83e-06,9.98e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D6,D6,model,rate_loss_g10,0.104071,0.104070,+1.35e-06,5.40e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D6,D6,model,rate_loss_step1_g10,0.012362,0.012360,+2.34e-06,8.18e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D6,D6,blend_fit,rate_loss_g10,0.100463,0.100460,+3.41e-06,5.22e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D6,D6,blend_fit,rate_loss_step1_g10,0.008069,0.008070,-1.36e-06,6.04e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D6,D6,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D6,D6,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D6,D6,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D6,D6,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D6,D6,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D7,D7,hold,rate_loss_g10,0.431386,0.431390,-3.68e-06,2.18e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D7,D7,hold,rate_loss_step1_g10,0.046573,0.046570,+2.78e-06,2.53e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D7,D7,ar_sel,rate_loss_g10,0.243667,0.243670,-2.79e-06,1.24e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D7,D7,ar_sel,rate_loss_step1_g10,0.023008,0.023010,-2.26e-06,1.35e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D7,D7,model,rate_loss_g10,0.099023,0.099020,+2.70e-06,5.15e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D7,D7,model,rate_loss_step1_g10,0.028206,0.028210,-3.96e-06,1.61e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D7,D7,blend_fit,rate_loss_g10,0.093249,0.093250,-1.24e-06,4.86e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D7,D7,blend_fit,rate_loss_step1_g10,0.014499,0.014500,-9.46e-07,9.25e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D7,D7,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D7,D7,perfect,"same arrays, task15b_core.link_metrics",,,8.88e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D7,D7,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D7,D7,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D7,D7,blend_fit,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D8,D8,hold,rate_loss_g10,0.045118,0.045120,-2.16e-06,2.46e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D8,D8,hold,rate_loss_step1_g10,0.015459,0.015460,-1.37e-06,9.73e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D8,D8,ar_sel,rate_loss_g10,0.035543,0.035540,+3.31e-06,1.98e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D8,D8,ar_sel,rate_loss_step1_g10,0.007473,0.007470,+2.67e-06,5.73e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D8,D8,model,rate_loss_g10,0.009534,0.009530,+4.37e-06,6.77e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D8,D8,model,rate_loss_step1_g10,0.005181,0.005180,+8.79e-07,4.59e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D8,D8,blend_fit,rate_loss_g10,0.008915,0.008920,-4.67e-06,6.46e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D8,D8,blend_fit,rate_loss_step1_g10,0.003534,0.003530,+3.60e-06,3.77e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D8,D8,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D8,D8,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D8,D8,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D8,D8,model,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D8,D8,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D9,D9,hold,rate_loss_g10,0.631908,0.631910,-2.42e-06,3.18e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D9,D9,hold,rate_loss_step1_g10,0.074299,0.074300,-1.37e-06,3.92e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D9,D9,ar_sel,rate_loss_g10,0.477569,0.477570,-1.18e-06,2.41e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D9,D9,ar_sel,rate_loss_step1_g10,0.033331,0.033330,+7.92e-07,1.87e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D9,D9,model,rate_loss_g10,0.405768,0.405770,-1.96e-06,2.05e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D9,D9,model,rate_loss_step1_g10,0.061253,0.061250,+2.89e-06,3.26e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D9,D9,blend_fit,rate_loss_g10,0.382521,0.382520,+9.42e-07,1.93e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D9,D9,blend_fit,rate_loss_step1_g10,0.026511,0.026510,+1.18e-06,1.53e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D9,D9,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D9,D9,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D9,D9,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D9,D9,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D9,D9,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D10,D10,hold,rate_loss_g10,0.478140,0.478140,-5.67e-08,2.41e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D10,D10,hold,rate_loss_step1_g10,0.279322,0.279320,+2.38e-06,1.42e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D10,D10,ar_sel,rate_loss_g10,0.343293,0.343290,+2.70e-06,1.74e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D10,D10,ar_sel,rate_loss_step1_g10,0.081754,0.081750,+3.59e-06,4.29e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D10,D10,model,rate_loss_g10,0.365598,0.365600,-2.13e-06,1.85e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D10,D10,model,rate_loss_step1_g10,0.136714,0.136710,+4.44e-06,7.04e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D10,D10,blend_fit,rate_loss_g10,0.321367,0.321370,-2.75e-06,1.63e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D10,D10,blend_fit,rate_loss_step1_g10,0.067796,0.067800,-4.13e-06,3.59e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D10,D10,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D10,D10,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D10,D10,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D10,D10,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D10,D10,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D11,D11,hold,rate_loss_g10,0.603191,0.603190,+6.58e-07,3.04e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D11,D11,hold,rate_loss_step1_g10,0.089926,0.089930,-4.31e-06,4.70e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D11,D11,ar_sel,rate_loss_g10,0.446050,0.446050,+3.64e-07,2.25e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D11,D11,ar_sel,rate_loss_step1_g10,0.047931,0.047930,+6.31e-07,2.60e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D11,D11,model,rate_loss_g10,0.288112,0.288110,+2.12e-06,1.46e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D11,D11,model,rate_loss_step1_g10,0.045739,0.045740,-1.30e-06,2.49e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D11,D11,blend_fit,rate_loss_g10,0.281816,0.281820,-4.41e-06,1.43e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D11,D11,blend_fit,rate_loss_step1_g10,0.029057,0.029060,-3.08e-06,1.65e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D11,D11,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D11,D11,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D11,D11,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D11,D11,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D11,D11,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D12,D12,hold,rate_loss_g10,0.096699,0.096700,-5.40e-07,5.04e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D12,D12,hold,rate_loss_step1_g10,0.017664,0.017660,+4.41e-06,1.08e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D12,D12,ar_sel,rate_loss_g10,0.061630,0.061630,-5.90e-08,3.28e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D12,D12,ar_sel,rate_loss_step1_g10,0.009996,0.010000,-3.93e-06,7.00e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D12,D12,model,rate_loss_g10,0.016114,0.016110,+3.55e-06,1.01e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D12,D12,model,rate_loss_step1_g10,0.006385,0.006390,-4.77e-06,5.20e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D12,D12,blend_fit,rate_loss_g10,0.015390,0.015390,+2.14e-07,9.69e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D12,D12,blend_fit,rate_loss_step1_g10,0.004473,0.004470,+3.31e-06,4.23e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D12,D12,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D12,D12,perfect,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D12,D12,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D12,D12,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D12,D12,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D13,D13,hold,rate_loss_g10,0.744178,0.744180,-2.47e-06,3.74e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D13,D13,hold,rate_loss_step1_g10,0.487775,0.487770,+4.87e-06,2.46e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D13,D13,ar_sel,rate_loss_g10,0.504074,0.504070,+3.64e-06,2.54e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D13,D13,ar_sel,rate_loss_step1_g10,0.102688,0.102690,-2.27e-06,5.33e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D13,D13,model,rate_loss_g10,0.566077,0.566080,-2.92e-06,2.85e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D13,D13,model,rate_loss_step1_g10,0.189531,0.189530,+6.38e-07,9.68e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D13,D13,blend_fit,rate_loss_g10,0.490508,0.490510,-1.67e-06,2.47e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D13,D13,blend_fit,rate_loss_step1_g10,0.093670,0.093670,+3.81e-07,4.88e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D13,D13,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D13,D13,perfect,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D13,D13,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D13,D13,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D13,D13,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D14,D14,hold,rate_loss_g10,0.743581,0.743580,+9.30e-07,3.74e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D14,D14,hold,rate_loss_step1_g10,0.107188,0.107190,-1.72e-06,5.56e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D14,D14,ar_sel,rate_loss_g10,0.594853,0.594850,+3.32e-06,2.99e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D14,D14,ar_sel,rate_loss_step1_g10,0.047861,0.047860,+9.15e-07,2.59e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D14,D14,model,rate_loss_g10,0.497462,0.497460,+1.75e-06,2.51e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D14,D14,model,rate_loss_step1_g10,0.056590,0.056590,+2.42e-07,3.03e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D14,D14,blend_fit,rate_loss_g10,0.483702,0.483700,+2.19e-06,2.44e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D14,D14,blend_fit,rate_loss_step1_g10,0.033645,0.033640,+4.68e-06,1.88e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D14,D14,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D14,D14,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D14,D14,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D14,D14,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D14,D14,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D15,D15,hold,rate_loss_g10,0.172070,0.172070,+3.34e-07,8.80e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D15,D15,hold,rate_loss_step1_g10,0.021189,0.021190,-1.26e-06,1.26e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D15,D15,ar_sel,rate_loss_g10,0.086847,0.086850,-2.59e-06,4.54e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D15,D15,ar_sel,rate_loss_step1_g10,0.012001,0.012000,+6.65e-07,8.00e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D15,D15,model,rate_loss_g10,0.024724,0.024720,+3.63e-06,1.44e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D15,D15,model,rate_loss_step1_g10,0.007343,0.007340,+3.14e-06,5.67e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D15,D15,blend_fit,rate_loss_g10,0.023567,0.023570,-3.09e-06,1.38e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D15,D15,blend_fit,rate_loss_step1_g10,0.005081,0.005080,+6.60e-07,4.54e-05,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D15,D15,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D15,D15,perfect,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D15,D15,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D15,D15,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D15,D15,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D16,D16,hold,rate_loss_g10,0.801937,0.801940,-2.80e-06,4.03e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D16,D16,hold,rate_loss_step1_g10,0.124426,0.124430,-3.50e-06,6.42e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D16,D16,ar_sel,rate_loss_g10,0.607055,0.607050,+4.93e-06,3.06e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D16,D16,ar_sel,rate_loss_step1_g10,0.061087,0.061090,-3.30e-06,3.25e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D16,D16,model,rate_loss_g10,0.455709,0.455710,-1.48e-06,2.30e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D16,D16,model,rate_loss_step1_g10,0.108195,0.108200,-4.54e-06,5.61e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D16,D16,blend_fit,rate_loss_g10,0.427685,0.427680,+4.55e-06,2.16e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D16,D16,blend_fit,rate_loss_step1_g10,0.048869,0.048870,-1.49e-06,2.64e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D16,D16,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D16,D16,perfect,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D16,D16,ar_sel,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D16,D16,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D16,D16,blend_fit,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D17,D17,hold,rate_loss_g10,0.873650,0.873650,+8.80e-08,4.39e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D17,D17,hold,rate_loss_step1_g10,0.132811,0.132810,+1.41e-06,6.84e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D17,D17,ar_sel,rate_loss_g10,0.655561,0.655560,+8.22e-07,3.30e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D17,D17,ar_sel,rate_loss_step1_g10,0.065402,0.065400,+1.52e-06,3.47e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D17,D17,model,rate_loss_g10,0.456339,0.456340,-5.00e-07,2.30e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D17,D17,model,rate_loss_step1_g10,0.086325,0.086330,-4.83e-06,4.52e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D17,D17,blend_fit,rate_loss_g10,0.439128,0.439130,-1.52e-06,2.22e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D17,D17,blend_fit,rate_loss_step1_g10,0.047719,0.047720,-7.98e-07,2.59e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D17,D17,hold,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D17,D17,perfect,"same arrays, task15b_core.link_metrics",,,4.44e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D17,D17,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D17,D17,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D17,D17,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D18,D18,hold,rate_loss_g10,0.978819,0.978820,-6.47e-07,4.91e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D18,D18,hold,rate_loss_step1_g10,0.145884,0.145880,+3.84e-06,7.49e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D18,D18,ar_sel,rate_loss_g10,0.775837,0.775840,-3.35e-06,3.90e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D18,D18,ar_sel,rate_loss_step1_g10,0.061687,0.061690,-3.12e-06,3.28e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D18,D18,model,rate_loss_g10,0.649192,0.649190,+2.50e-06,3.27e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D18,D18,model,rate_loss_step1_g10,0.068837,0.068840,-2.95e-06,3.64e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D18,D18,blend_fit,rate_loss_g10,0.628364,0.628360,+4.17e-06,3.16e-03,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D18,D18,blend_fit,rate_loss_step1_g10,0.043018,0.043020,-1.76e-06,2.35e-04,multi-user code with U = 1 against the Task 15b rate loss at 10 dB
+u3_s20_r50,u3_D18,D18,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D18,D18,perfect,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D18,D18,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D18,D18,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3_s20_r50,u3_D18,D18,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D1,D1,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D1,D1,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D1,D1,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D1,D1,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D1,D1,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D2,D2,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D2,D2,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D2,D2,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D2,D2,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D2,D2,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D3,D3,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D3,D3,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D3,D3,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D3,D3,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D3,D3,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D4,D4,hold,"same arrays, task15b_core.link_metrics",,,4.44e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D4,D4,perfect,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D4,D4,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D4,D4,model,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D4,D4,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D5,D5,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D5,D5,perfect,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D5,D5,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D5,D5,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D5,D5,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D6,D6,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D6,D6,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D6,D6,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D6,D6,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D6,D6,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D7,D7,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D7,D7,perfect,"same arrays, task15b_core.link_metrics",,,8.88e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D7,D7,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D7,D7,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D7,D7,blend_fit,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D8,D8,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D8,D8,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D8,D8,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D8,D8,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D8,D8,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D9,D9,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D9,D9,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D9,D9,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D9,D9,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D9,D9,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D10,D10,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D10,D10,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D10,D10,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D10,D10,model,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D10,D10,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D11,D11,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D11,D11,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D11,D11,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D11,D11,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D11,D11,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D12,D12,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D12,D12,perfect,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D12,D12,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D12,D12,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D12,D12,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D13,D13,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D13,D13,perfect,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D13,D13,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D13,D13,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D13,D13,blend_fit,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D14,D14,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D14,D14,perfect,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D14,D14,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D14,D14,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D14,D14,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D15,D15,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D15,D15,perfect,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D15,D15,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D15,D15,model,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D15,D15,blend_fit,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D16,D16,hold,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D16,D16,perfect,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D16,D16,ar_sel,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D16,D16,model,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D16,D16,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D17,D17,hold,"same arrays, task15b_core.link_metrics",,,5.33e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D17,D17,perfect,"same arrays, task15b_core.link_metrics",,,4.44e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D17,D17,ar_sel,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D17,D17,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D17,D17,blend_fit,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D18,D18,hold,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D18,D18,perfect,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D18,D18,ar_sel,"same arrays, task15b_core.link_metrics",,,1.78e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D18,D18,model,"same arrays, task15b_core.link_metrics",,,3.55e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"
+u3b_s20_r50,u3b_D18,D18,blend_fit,"same arrays, task15b_core.link_metrics",,,2.66e-15,1e-09,"largest |rate difference| over samples and steps, 10 dB"

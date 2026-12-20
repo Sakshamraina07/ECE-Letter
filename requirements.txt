@@ -1,0 +1,6 @@
+# Tested versions. The tables, figures, summaries and the text audit need only these (CPU, no model, no download).
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+# Rerunning the experiments (Kaggle) additionally needs torch, timm==0.9.2, einops, hdf5storage, setproctitle, scikit-learn, tensorboard and joblib; see README.md.

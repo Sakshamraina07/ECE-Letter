@@ -1,0 +1,1073 @@
+group,statistic,method_a,method_b,n_sets,better,worse,tied,mean_a_minus_b_db,sets_better,sets_worse,sets_tied
+u1_s10_r25,overall,ar_auto,model,7,1,5,1,1.0010,O1drone,D17 D18 D19 RM_070703 RM_070704,SionnaRT15
+u1_s10_r25,overall,ar_dd,ar_sel,7,7,0,0,-2.6499,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,ar_dd,model,7,1,5,1,1.0010,O1drone,D17 D18 D19 RM_070703 RM_070704,SionnaRT15
+u1_s10_r25,overall,ar_ddk,ar_dd,7,0,5,2,0.0336,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1_s10_r25,overall,ar_dds,ar_dd,7,2,2,3,0.0027,D19 O1drone,RM_070703 RM_070704,D17 D18 SionnaRT15
+u1_s10_r25,overall,ar_dds,ar_sel,7,7,0,0,-2.6473,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,ar_dds,model,7,1,5,1,1.0037,O1drone,D17 D18 D19 RM_070703 RM_070704,SionnaRT15
+u1_s10_r25,overall,ar_dds_fq10,ar_dds,7,0,5,2,0.0841,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1_s10_r25,overall,ar_dds_fq25,ar_dds,7,0,6,1,0.0574,,D17 D18 D19 O1drone RM_070703 SionnaRT15,RM_070704
+u1_s10_r25,overall,ar_dds_fq50,ar_dds,7,0,2,5,0.0816,,RM_070703 SionnaRT15,D17 D18 D19 O1drone RM_070704
+u1_s10_r25,overall,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,overall,ar_dds_nz16,ar_dds,7,0,1,6,0.0151,,SionnaRT15,D17 D18 D19 O1drone RM_070703 RM_070704
+u1_s10_r25,overall,ar_ext,ar_sel,7,7,0,0,-1.0875,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,ar_fix,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,overall,ar_pad_g100,ar_sel,7,0,7,0,175.8497,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r25,overall,ar_pad_g90,ar_sel,7,0,7,0,134.4933,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r25,overall,ar_pad_g99,ar_sel,7,0,7,0,171.4552,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r25,overall,ar_sel,model,7,0,7,0,3.6510,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r25,overall,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,overall,ar_sel_nz16,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,overall,ar_sel_s,ar_sel,7,2,2,3,0.0138,D19 O1drone,RM_070703 RM_070704,D17 D18 SionnaRT15
+u1_s10_r25,overall,ar_vp,ar_pad_g100,7,7,0,0,-176.8544,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,ar_vp,ar_sel,7,7,0,0,-1.0047,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_ar_hold_fit,model,7,0,7,0,3.6438,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r25,overall,blend_auto_fit,ar_auto,7,7,0,0,-1.7753,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_auto_fit,model,7,7,0,0,-0.7742,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_auto_w16,ar_auto,7,6,0,1,-1.6774,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s10_r25,overall,blend_auto_w16,model,7,6,0,1,-0.6764,D17 D19 O1drone RM_070703 RM_070704 SionnaRT15,,D18
+u1_s10_r25,overall,blend_dd_fit,ar_dd,7,7,0,0,-1.7753,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_dd_fit,blend_fit,7,7,0,0,-0.5584,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_dd_fit,model,7,7,0,0,-0.7742,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_dd_w16,ar_dd,7,6,0,1,-1.6774,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s10_r25,overall,blend_dd_w16,model,7,6,0,1,-0.6764,D17 D19 O1drone RM_070703 RM_070704 SionnaRT15,,D18
+u1_s10_r25,overall,blend_dds_fit,ar_dds,7,7,0,0,-1.7890,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_dds_fit,blend_dd_fit,7,2,3,2,-0.0110,O1drone SionnaRT15,D18 RM_070703 RM_070704,D17 D19
+u1_s10_r25,overall,blend_dds_fit,blend_fit,7,7,0,0,-0.5695,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_dds_fit,blend_hold_fit,7,7,0,0,-0.7656,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_dds_fit,blend_holddd_fit,7,7,0,0,-0.6738,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_dds_fit,model,7,7,0,0,-0.7853,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_dds_fit,model_gain_fit,7,5,0,2,-0.5527,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1_s10_r25,overall,blend_dds_holddd_fit,model,7,1,5,1,0.9621,O1drone,D17 D18 D19 RM_070703 RM_070704,SionnaRT15
+u1_s10_r25,overall,blend_dds_nz16,blend_holddd_nz16,7,7,0,0,-0.6471,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_dds_nz16,model,7,6,0,1,-0.7008,D17 D19 O1drone RM_070703 RM_070704 SionnaRT15,,D18
+u1_s10_r25,overall,blend_dds_nz16,model_gain_w16,7,4,1,2,-0.4895,D17 D19 O1drone RM_070704,RM_070703,D18 SionnaRT15
+u1_s10_r25,overall,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,overall,blend_dds_nz_fit,blend_holddd_nz_fit,7,7,0,0,-0.6738,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_dds_nz_fit,model,7,7,0,0,-0.7853,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_dds_w16,model,7,6,0,1,-0.7053,D17 D19 O1drone RM_070703 RM_070704 SionnaRT15,,D18
+u1_s10_r25,overall,blend_ext_fit,blend_fit,7,7,0,0,-0.2088,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_fit,ar_sel,7,7,0,0,-3.8668,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_fit,blend_hold_fit,7,6,0,1,-0.1961,D17 D18 D19 O1drone RM_070704 SionnaRT15,,RM_070703
+u1_s10_r25,overall,blend_fit,model,7,6,0,1,-0.2158,D17 D18 D19 O1drone RM_070704 SionnaRT15,,RM_070703
+u1_s10_r25,overall,blend_fit,model_gain_fit,7,4,2,1,0.0168,D17 D19 O1drone RM_070704,RM_070703 SionnaRT15,D18
+u1_s10_r25,overall,blend_hold_fit,model,7,7,0,0,-0.0197,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_holddd_fit,model,7,7,0,0,-0.1115,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_holddd_nz16,model,7,4,1,2,-0.0538,D17 D19 O1drone SionnaRT15,D18,RM_070703 RM_070704
+u1_s10_r25,overall,blend_holddd_nz_fit,model,7,7,0,0,-0.1115,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_nz16,blend_hold_w16,7,5,0,2,-0.1767,D17 D19 O1drone RM_070704 SionnaRT15,,D18 RM_070703
+u1_s10_r25,overall,blend_nz16,model,7,5,1,1,-0.1832,D17 D19 O1drone RM_070704 SionnaRT15,D18,RM_070703
+u1_s10_r25,overall,blend_nz16,model_gain_w16,7,4,3,0,0.0282,D17 D19 O1drone RM_070704,D18 RM_070703 SionnaRT15,
+u1_s10_r25,overall,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,overall,blend_nz_fit,model,7,6,0,1,-0.2158,D17 D18 D19 O1drone RM_070704 SionnaRT15,,RM_070703
+u1_s10_r25,overall,blend_w16,ar_sel,7,7,0,0,-3.8341,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,blend_w16,model,7,5,1,1,-0.1832,D17 D19 O1drone RM_070704 SionnaRT15,D18,RM_070703
+u1_s10_r25,overall,hold_dd,hold,7,7,0,0,-2.8305,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,model,hold,7,7,0,0,-11.1504,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,overall,model_gain_fit,model,7,5,1,1,-0.2326,D18 D19 O1drone RM_070703 SionnaRT15,RM_070704,D17
+u1_s10_r25,step1,ar_auto,model,7,2,4,1,0.4112,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s10_r25,step1,ar_dd,ar_sel,7,7,0,0,-3.2511,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,ar_dd,model,7,2,4,1,0.4112,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s10_r25,step1,ar_ddk,ar_dd,7,3,2,2,-0.0703,D17 D18 O1drone,D19 RM_070703,RM_070704 SionnaRT15
+u1_s10_r25,step1,ar_dds,ar_dd,7,0,5,2,0.0317,,D17 D18 O1drone RM_070703 RM_070704,D19 SionnaRT15
+u1_s10_r25,step1,ar_dds,ar_sel,7,7,0,0,-3.2194,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,ar_dds,model,7,2,4,1,0.4429,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s10_r25,step1,ar_dds_fq10,ar_dds,7,3,2,2,-0.0116,D17 D18 RM_070704,D19 O1drone,RM_070703 SionnaRT15
+u1_s10_r25,step1,ar_dds_fq25,ar_dds,7,2,2,3,0.0399,D17 D18,RM_070703 SionnaRT15,D19 O1drone RM_070704
+u1_s10_r25,step1,ar_dds_fq50,ar_dds,7,0,3,4,0.1652,,RM_070703 RM_070704 SionnaRT15,D17 D18 D19 O1drone
+u1_s10_r25,step1,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,step1,ar_dds_nz16,ar_dds,7,0,2,5,0.0529,,RM_070704 SionnaRT15,D17 D18 D19 O1drone RM_070703
+u1_s10_r25,step1,ar_ext,ar_sel,7,7,0,0,-1.1032,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,ar_fix,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,step1,ar_pad_g100,ar_sel,7,0,7,0,24.6053,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r25,step1,ar_pad_g90,ar_sel,7,0,7,0,15.3183,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r25,step1,ar_pad_g99,ar_sel,7,0,7,0,24.1880,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r25,step1,ar_sel,model,7,0,7,0,3.6623,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r25,step1,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,step1,ar_sel_nz16,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,step1,ar_sel_s,ar_sel,7,1,3,3,0.0263,O1drone,RM_070703 RM_070704 SionnaRT15,D17 D18 D19
+u1_s10_r25,step1,ar_vp,ar_pad_g100,7,7,0,0,-25.6451,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,ar_vp,ar_sel,7,6,0,1,-1.0398,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1_s10_r25,step1,blend_ar_hold_fit,model,7,0,7,0,3.6598,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r25,step1,blend_auto_fit,ar_auto,7,7,0,0,-1.8981,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_auto_fit,model,7,6,0,1,-1.4869,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_auto_w16,ar_auto,7,7,0,0,-1.8488,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_auto_w16,model,7,6,0,1,-1.4376,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dd_fit,ar_dd,7,7,0,0,-1.8981,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_dd_fit,blend_fit,7,6,0,1,-0.9448,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dd_fit,model,7,6,0,1,-1.4869,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dd_w16,ar_dd,7,7,0,0,-1.8488,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_dd_w16,model,7,6,0,1,-1.4376,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dds_fit,ar_dds,7,7,0,0,-1.9327,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_dds_fit,blend_dd_fit,7,1,6,0,-0.0030,SionnaRT15,D17 D18 D19 O1drone RM_070703 RM_070704,
+u1_s10_r25,step1,blend_dds_fit,blend_fit,7,6,0,1,-0.9478,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dds_fit,blend_hold_fit,7,6,0,1,-1.4343,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dds_fit,blend_holddd_fit,7,6,0,1,-1.2297,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dds_fit,model,7,6,0,1,-1.4899,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dds_fit,model_gain_fit,7,6,0,1,-1.1555,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dds_holddd_fit,model,7,2,4,1,0.3773,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s10_r25,step1,blend_dds_nz16,blend_holddd_nz16,7,6,0,1,-1.1959,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dds_nz16,model,7,6,0,1,-1.4365,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dds_nz16,model_gain_w16,7,5,1,1,-1.1356,D17 D18 D19 O1drone RM_070704,RM_070703,SionnaRT15
+u1_s10_r25,step1,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,step1,blend_dds_nz_fit,blend_holddd_nz_fit,7,6,0,1,-1.2297,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dds_nz_fit,model,7,6,0,1,-1.4899,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r25,step1,blend_dds_w16,model,7,7,0,0,-1.4512,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_ext_fit,blend_fit,7,7,0,0,-0.3122,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_fit,ar_sel,7,7,0,0,-4.2043,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_fit,blend_hold_fit,7,7,0,0,-0.4865,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_fit,model,7,7,0,0,-0.5420,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_fit,model_gain_fit,7,5,2,0,-0.2077,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15,
+u1_s10_r25,step1,blend_hold_fit,model,7,6,0,1,-0.0555,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s10_r25,step1,blend_holddd_fit,model,7,6,0,1,-0.2602,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s10_r25,step1,blend_holddd_nz16,model,7,6,0,1,-0.2405,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s10_r25,step1,blend_holddd_nz_fit,model,7,6,0,1,-0.2602,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s10_r25,step1,blend_nz16,blend_hold_w16,7,6,0,1,-0.4699,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1_s10_r25,step1,blend_nz16,model,7,7,0,0,-0.5188,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_nz16,model_gain_w16,7,5,2,0,-0.2179,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15,
+u1_s10_r25,step1,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r25,step1,blend_nz_fit,model,7,7,0,0,-0.5420,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_w16,ar_sel,7,7,0,0,-4.1811,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,blend_w16,model,7,7,0,0,-0.5188,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,hold_dd,hold,7,7,0,0,-3.6487,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,model,hold,7,7,0,0,-10.9391,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r25,step1,model_gain_fit,model,7,4,0,3,-0.3344,D19 O1drone RM_070703 SionnaRT15,,D17 D18 RM_070704
+u1_s10_r50,overall,ar_auto,model,7,0,6,1,2.5106,,D17 D18 D19 O1drone RM_070703 RM_070704,SionnaRT15
+u1_s10_r50,overall,ar_dd,ar_sel,7,6,0,1,-0.8875,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r50,overall,ar_dd,model,7,0,6,1,2.5106,,D17 D18 D19 O1drone RM_070703 RM_070704,SionnaRT15
+u1_s10_r50,overall,ar_ddk,ar_dd,7,1,4,2,-0.0049,SionnaRT15,D17 D18 D19 RM_070704,O1drone RM_070703
+u1_s10_r50,overall,ar_dds,ar_dd,7,5,2,0,-0.9842,D17 D18 D19 O1drone SionnaRT15,RM_070703 RM_070704,
+u1_s10_r50,overall,ar_dds,ar_sel,7,7,0,0,-1.8717,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,ar_dds,model,7,1,5,1,1.5264,O1drone,D17 D18 D19 RM_070703 RM_070704,SionnaRT15
+u1_s10_r50,overall,ar_dds_fq10,ar_dds,7,0,6,1,0.1020,,D17 D18 D19 O1drone RM_070704 SionnaRT15,RM_070703
+u1_s10_r50,overall,ar_dds_fq25,ar_dds,7,0,5,2,0.0424,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1_s10_r50,overall,ar_dds_fq50,ar_dds,7,0,1,6,0.0126,,RM_070703,D17 D18 D19 O1drone RM_070704 SionnaRT15
+u1_s10_r50,overall,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,overall,ar_dds_nz16,ar_dds,7,0,0,7,-0.0006,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,overall,ar_ext,ar_sel,7,6,0,1,-0.6798,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s10_r50,overall,ar_fix,ar_sel,7,0,1,6,0.1103,,O1drone,D17 D18 D19 RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,overall,ar_pad_g100,ar_sel,7,0,4,3,inf,,D17 O1drone RM_070703 RM_070704,D18 D19 SionnaRT15
+u1_s10_r50,overall,ar_pad_g90,ar_sel,7,0,7,0,inf,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r50,overall,ar_pad_g99,ar_sel,7,0,6,1,inf,,D17 D18 D19 O1drone RM_070703 RM_070704,SionnaRT15
+u1_s10_r50,overall,ar_sel,model,7,0,7,0,3.3981,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r50,overall,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,overall,ar_sel_nz16,ar_sel,7,0,1,6,0.0283,,O1drone,D17 D18 D19 RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,overall,ar_sel_s,ar_sel,7,3,2,2,0.0017,D17 D18 D19,RM_070703 RM_070704,O1drone SionnaRT15
+u1_s10_r50,overall,ar_vp,ar_pad_g100,7,4,0,3,-inf,D17 O1drone RM_070703 RM_070704,,D18 D19 SionnaRT15
+u1_s10_r50,overall,ar_vp,ar_sel,7,6,0,1,-0.6798,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s10_r50,overall,blend_ar_hold_fit,model,7,0,7,0,3.3892,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r50,overall,blend_auto_fit,ar_auto,7,7,0,0,-2.3561,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_auto_fit,model,7,6,0,1,0.1545,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r50,overall,blend_auto_w16,ar_auto,7,7,0,0,-1.9964,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_auto_w16,model,7,6,0,1,0.5142,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r50,overall,blend_dd_fit,ar_dd,7,7,0,0,-2.3561,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_dd_fit,blend_fit,7,6,0,1,0.2834,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r50,overall,blend_dd_fit,model,7,6,0,1,0.1545,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r50,overall,blend_dd_w16,ar_dd,7,7,0,0,-1.9964,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_dd_w16,model,7,6,0,1,0.5142,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r50,overall,blend_dds_fit,ar_dds,7,7,0,0,-1.8818,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_dds_fit,blend_dd_fit,7,2,2,3,-0.5099,O1drone SionnaRT15,RM_070703 RM_070704,D17 D18 D19
+u1_s10_r50,overall,blend_dds_fit,blend_fit,7,7,0,0,-0.2265,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_dds_fit,blend_hold_fit,7,7,0,0,-0.3449,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_dds_fit,blend_holddd_fit,7,7,0,0,-0.3079,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_dds_fit,model,7,7,0,0,-0.3554,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_dds_fit,model_gain_fit,7,6,1,0,-0.2389,D17 D18 D19 O1drone RM_070704 SionnaRT15,RM_070703,
+u1_s10_r50,overall,blend_dds_holddd_fit,model,7,1,5,1,1.5118,O1drone,D17 D18 D19 RM_070703 RM_070704,SionnaRT15
+u1_s10_r50,overall,blend_dds_nz16,blend_holddd_nz16,7,6,0,1,-0.2909,D17 D18 D19 O1drone RM_070704 SionnaRT15,,RM_070703
+u1_s10_r50,overall,blend_dds_nz16,model,7,6,0,1,-0.3155,D17 D18 D19 O1drone RM_070704 SionnaRT15,,RM_070703
+u1_s10_r50,overall,blend_dds_nz16,model_gain_w16,7,5,1,1,-0.2084,D17 D18 D19 O1drone RM_070704,RM_070703,SionnaRT15
+u1_s10_r50,overall,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,overall,blend_dds_nz_fit,blend_holddd_nz_fit,7,7,0,0,-0.3079,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_dds_nz_fit,model,7,7,0,0,-0.3554,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_dds_w16,model,7,6,0,1,-0.3159,D17 D18 D19 O1drone RM_070704 SionnaRT15,,RM_070703
+u1_s10_r50,overall,blend_ext_fit,blend_fit,7,7,0,0,-0.0664,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_fit,ar_sel,7,7,0,0,-3.5270,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_fit,blend_hold_fit,7,7,0,0,-0.1184,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_fit,model,7,7,0,0,-0.1289,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_fit,model_gain_fit,7,4,3,0,-0.0124,D17 D18 D19 O1drone,RM_070703 RM_070704 SionnaRT15,
+u1_s10_r50,overall,blend_hold_fit,model,7,7,0,0,-0.0105,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_holddd_fit,model,7,7,0,0,-0.0474,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_holddd_nz16,model,7,5,0,2,-0.0246,D17 D19 RM_070703 RM_070704 SionnaRT15,,D18 O1drone
+u1_s10_r50,overall,blend_holddd_nz_fit,model,7,7,0,0,-0.0474,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_nz16,blend_hold_w16,7,3,0,4,-0.1122,D19 O1drone SionnaRT15,,D17 D18 RM_070703 RM_070704
+u1_s10_r50,overall,blend_nz16,model,7,5,0,2,-0.1169,D18 D19 O1drone RM_070704 SionnaRT15,,D17 RM_070703
+u1_s10_r50,overall,blend_nz16,model_gain_w16,7,3,3,1,-0.0097,D18 D19 O1drone,RM_070703 RM_070704 SionnaRT15,D17
+u1_s10_r50,overall,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,overall,blend_nz_fit,model,7,7,0,0,-0.1289,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_w16,ar_sel,7,7,0,0,-3.5057,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,blend_w16,model,7,5,0,2,-0.1075,D18 D19 O1drone RM_070704 SionnaRT15,,D17 RM_070703
+u1_s10_r50,overall,hold_dd,hold,7,7,0,0,-2.1566,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,model,hold,7,7,0,0,-9.1445,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,overall,model_gain_fit,model,7,7,0,0,-0.1165,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,ar_auto,model,7,2,4,1,0.2451,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s10_r50,step1,ar_dd,ar_sel,7,7,0,0,-3.9071,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,ar_dd,model,7,2,4,1,0.2451,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s10_r50,step1,ar_ddk,ar_dd,7,6,1,0,-0.0906,D17 D18 O1drone RM_070703 RM_070704 SionnaRT15,D19,
+u1_s10_r50,step1,ar_dds,ar_dd,7,0,5,2,-0.0082,,D17 D18 D19 RM_070703 RM_070704,O1drone SionnaRT15
+u1_s10_r50,step1,ar_dds,ar_sel,7,7,0,0,-3.9152,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,ar_dds,model,7,2,4,1,0.2369,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s10_r50,step1,ar_dds_fq10,ar_dds,7,4,2,1,-0.0295,D17 RM_070703 RM_070704 SionnaRT15,D19 O1drone,D18
+u1_s10_r50,step1,ar_dds_fq25,ar_dds,7,4,2,1,-0.0430,D17 D18 RM_070704 SionnaRT15,D19 O1drone,RM_070703
+u1_s10_r50,step1,ar_dds_fq50,ar_dds,7,0,1,6,0.0398,,RM_070703,D17 D18 D19 O1drone RM_070704 SionnaRT15
+u1_s10_r50,step1,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,step1,ar_dds_nz16,ar_dds,7,1,0,6,-0.0167,RM_070703,,D17 D18 D19 O1drone RM_070704 SionnaRT15
+u1_s10_r50,step1,ar_ext,ar_sel,7,7,0,0,-1.3196,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,ar_fix,ar_sel,7,1,0,6,-0.2557,O1drone,,D17 D18 D19 RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,step1,ar_pad_g100,ar_sel,7,0,7,0,23.1049,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r50,step1,ar_pad_g90,ar_sel,7,0,7,0,15.2029,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r50,step1,ar_pad_g99,ar_sel,7,0,7,0,22.6677,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r50,step1,ar_sel,model,7,0,7,0,4.1522,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r50,step1,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,step1,ar_sel_nz16,ar_sel,7,1,0,6,-0.1324,O1drone,,D17 D18 D19 RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,step1,ar_sel_s,ar_sel,7,0,2,5,0.0083,,RM_070703 RM_070704,D17 D18 D19 O1drone SionnaRT15
+u1_s10_r50,step1,ar_vp,ar_pad_g100,7,7,0,0,-24.4244,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,ar_vp,ar_sel,7,7,0,0,-1.3195,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_ar_hold_fit,model,7,0,7,0,4.1515,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s10_r50,step1,blend_auto_fit,ar_auto,7,7,0,0,-1.9277,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_auto_fit,model,7,7,0,0,-1.6826,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_auto_w16,ar_auto,7,7,0,0,-1.8784,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_auto_w16,model,7,7,0,0,-1.6333,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dd_fit,ar_dd,7,7,0,0,-1.9277,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dd_fit,blend_fit,7,7,0,0,-1.1599,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dd_fit,model,7,7,0,0,-1.6826,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dd_w16,ar_dd,7,7,0,0,-1.8784,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dd_w16,model,7,7,0,0,-1.6333,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dds_fit,ar_dds,7,7,0,0,-1.9363,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dds_fit,blend_dd_fit,7,1,6,0,-0.0168,SionnaRT15,D17 D18 D19 O1drone RM_070703 RM_070704,
+u1_s10_r50,step1,blend_dds_fit,blend_fit,7,7,0,0,-1.1767,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dds_fit,blend_hold_fit,7,7,0,0,-1.6071,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dds_fit,blend_holddd_fit,7,6,0,1,-1.3469,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r50,step1,blend_dds_fit,model,7,7,0,0,-1.6993,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dds_fit,model_gain_fit,7,5,0,2,-1.3711,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1_s10_r50,step1,blend_dds_holddd_fit,model,7,2,4,1,0.1942,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s10_r50,step1,blend_dds_nz16,blend_holddd_nz16,7,6,0,1,-1.3211,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r50,step1,blend_dds_nz16,model,7,7,0,0,-1.6592,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dds_nz16,model_gain_w16,7,5,0,2,-1.3368,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1_s10_r50,step1,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,step1,blend_dds_nz_fit,blend_holddd_nz_fit,7,6,0,1,-1.3469,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s10_r50,step1,blend_dds_nz_fit,model,7,7,0,0,-1.6993,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_dds_w16,model,7,7,0,0,-1.6599,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_ext_fit,blend_fit,7,7,0,0,-0.3378,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_fit,ar_sel,7,7,0,0,-4.6748,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_fit,blend_hold_fit,7,7,0,0,-0.4304,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_fit,model,7,7,0,0,-0.5226,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_fit,model_gain_fit,7,4,2,1,-0.1944,D17 D18 D19 O1drone,RM_070703 SionnaRT15,RM_070704
+u1_s10_r50,step1,blend_hold_fit,model,7,7,0,0,-0.0923,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_holddd_fit,model,7,7,0,0,-0.3525,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_holddd_nz16,model,7,6,0,1,-0.3381,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s10_r50,step1,blend_holddd_nz_fit,model,7,7,0,0,-0.3525,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_nz16,blend_hold_w16,7,6,0,1,-0.4570,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1_s10_r50,step1,blend_nz16,model,7,6,0,1,-0.5392,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1_s10_r50,step1,blend_nz16,model_gain_w16,7,4,2,1,-0.2168,D17 D18 D19 O1drone,RM_070703 SionnaRT15,RM_070704
+u1_s10_r50,step1,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s10_r50,step1,blend_nz_fit,model,7,7,0,0,-0.5226,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_w16,ar_sel,7,7,0,0,-4.6501,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,blend_w16,model,7,6,0,1,-0.4979,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1_s10_r50,step1,hold_dd,hold,7,7,0,0,-3.7833,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,model,hold,7,7,0,0,-10.6087,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s10_r50,step1,model_gain_fit,model,7,4,1,2,-0.3282,D17 RM_070703 RM_070704 SionnaRT15,D19,D18 O1drone
+u1_s20_r25,overall,ar_auto,model,7,2,4,1,-0.0588,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,overall,ar_dd,ar_sel,7,6,0,1,-1.1468,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,ar_dd,model,7,2,4,1,-0.0588,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,overall,ar_ddk,ar_dd,7,0,5,2,0.1167,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1_s20_r25,overall,ar_dds,ar_dd,7,2,2,3,-0.0641,D19 O1drone,RM_070703 RM_070704,D17 D18 SionnaRT15
+u1_s20_r25,overall,ar_dds,ar_sel,7,6,0,1,-1.2108,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,ar_dds,model,7,2,4,1,-0.1229,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,overall,ar_dds_fq10,ar_dds,7,0,5,2,0.0721,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1_s20_r25,overall,ar_dds_fq25,ar_dds,7,0,6,1,0.1080,,D17 D18 D19 O1drone RM_070703 SionnaRT15,RM_070704
+u1_s20_r25,overall,ar_dds_fq50,ar_dds,7,0,3,4,0.1825,,RM_070703 RM_070704 SionnaRT15,D17 D18 D19 O1drone
+u1_s20_r25,overall,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,overall,ar_dds_nz16,ar_dds,7,0,1,6,0.0036,,RM_070704,D17 D18 D19 O1drone RM_070703 SionnaRT15
+u1_s20_r25,overall,ar_ext,ar_sel,7,7,0,0,-1.0831,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,ar_fix,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,overall,ar_pad_g100,ar_sel,7,0,7,0,180.4180,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s20_r25,overall,ar_pad_g90,ar_sel,7,0,7,0,102.7265,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s20_r25,overall,ar_pad_g99,ar_sel,7,0,7,0,160.7096,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s20_r25,overall,ar_sel,model,7,1,5,1,1.0879,O1drone,D17 D18 D19 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,overall,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,overall,ar_sel_nz16,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,overall,ar_sel_s,ar_sel,7,2,3,2,0.0431,D19 O1drone,RM_070703 RM_070704 SionnaRT15,D17 D18
+u1_s20_r25,overall,ar_vp,ar_pad_g100,7,7,0,0,-181.2507,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,ar_vp,ar_sel,7,6,1,0,-0.8327,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,O1drone,
+u1_s20_r25,overall,blend_ar_hold_fit,model,7,1,5,1,1.0584,O1drone,D17 D18 D19 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,overall,blend_auto_fit,ar_auto,7,7,0,0,-1.1976,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_auto_fit,model,7,6,0,1,-1.2565,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_auto_w16,ar_auto,7,7,0,0,-1.1442,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_auto_w16,model,7,6,0,1,-1.2030,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_dd_fit,ar_dd,7,7,0,0,-1.1976,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_dd_fit,blend_fit,7,6,1,0,-0.4694,D17 D18 D19 O1drone RM_070703 RM_070704,SionnaRT15,
+u1_s20_r25,overall,blend_dd_fit,model,7,6,0,1,-1.2565,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_dd_w16,ar_dd,7,7,0,0,-1.1442,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_dd_w16,model,7,6,0,1,-1.2030,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_dds_fit,ar_dds,7,6,0,1,-1.1954,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s20_r25,overall,blend_dds_fit,blend_dd_fit,7,2,4,1,-0.0619,O1drone SionnaRT15,D17 D18 RM_070703 RM_070704,D19
+u1_s20_r25,overall,blend_dds_fit,blend_fit,7,6,0,1,-0.5313,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_dds_fit,blend_hold_fit,7,6,0,1,-1.2078,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_dds_fit,blend_holddd_fit,7,6,0,1,-1.1116,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_dds_fit,model,7,7,0,0,-1.3184,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_dds_fit,model_gain_fit,7,6,0,1,-1.0946,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_dds_holddd_fit,model,7,2,4,1,-0.2747,D19 O1drone,D17 D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,overall,blend_dds_nz16,blend_holddd_nz16,7,6,0,1,-1.1087,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_dds_nz16,model,7,6,0,1,-1.1999,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_dds_nz16,model_gain_w16,7,6,0,1,-0.9951,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,overall,blend_dds_nz_fit,blend_holddd_nz_fit,7,6,0,1,-1.1116,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_dds_nz_fit,model,7,7,0,0,-1.3184,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_dds_w16,model,7,6,0,1,-1.1977,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_ext_fit,blend_fit,7,7,0,0,-0.5123,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_fit,ar_sel,7,7,0,0,-1.8750,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_fit,blend_hold_fit,7,7,0,0,-0.6765,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_fit,model,7,7,0,0,-0.7871,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_fit,model_gain_fit,7,6,0,1,-0.5633,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,overall,blend_hold_fit,model,7,7,0,0,-0.1106,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_holddd_fit,model,7,7,0,0,-0.2068,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_holddd_nz16,model,7,6,1,0,-0.0911,D17 D19 O1drone RM_070703 RM_070704 SionnaRT15,D18,
+u1_s20_r25,overall,blend_holddd_nz_fit,model,7,7,0,0,-0.2068,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_nz16,blend_hold_w16,7,7,0,0,-0.6727,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_nz16,model,7,6,0,1,-0.7241,D17 D19 O1drone RM_070703 RM_070704 SionnaRT15,,D18
+u1_s20_r25,overall,blend_nz16,model_gain_w16,7,5,0,2,-0.5193,D17 D19 O1drone RM_070703 RM_070704,,D18 SionnaRT15
+u1_s20_r25,overall,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,overall,blend_nz_fit,model,7,7,0,0,-0.7871,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_w16,ar_sel,7,7,0,0,-1.8120,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,blend_w16,model,7,6,0,1,-0.7241,D17 D19 O1drone RM_070703 RM_070704 SionnaRT15,,D18
+u1_s20_r25,overall,hold_dd,hold,7,7,0,0,-0.8463,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,model,hold,7,7,0,0,-9.2253,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,overall,model_gain_fit,model,7,5,1,1,-0.2238,D18 D19 O1drone RM_070703 SionnaRT15,RM_070704,D17
+u1_s20_r25,step1,ar_auto,model,7,3,3,1,-1.3630,D17 D19 O1drone,D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,step1,ar_dd,ar_sel,7,5,0,2,-0.8646,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1_s20_r25,step1,ar_dd,model,7,3,3,1,-1.3630,D17 D19 O1drone,D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,step1,ar_ddk,ar_dd,7,4,1,2,-0.8818,D17 D18 O1drone RM_070703,RM_070704,D19 SionnaRT15
+u1_s20_r25,step1,ar_dds,ar_dd,7,0,5,2,-0.1347,,D17 D18 O1drone RM_070703 RM_070704,D19 SionnaRT15
+u1_s20_r25,step1,ar_dds,ar_sel,7,5,0,2,-0.9993,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1_s20_r25,step1,ar_dds,model,7,3,3,1,-1.4976,D17 D19 O1drone,D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,step1,ar_dds_fq10,ar_dds,7,5,0,2,-0.2450,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1_s20_r25,step1,ar_dds_fq25,ar_dds,7,4,2,1,-0.0847,D17 D18 D19 O1drone,RM_070703 SionnaRT15,RM_070704
+u1_s20_r25,step1,ar_dds_fq50,ar_dds,7,0,3,4,0.2646,,RM_070703 RM_070704 SionnaRT15,D17 D18 D19 O1drone
+u1_s20_r25,step1,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,step1,ar_dds_nz16,ar_dds,7,0,1,6,0.0177,,RM_070704,D17 D18 D19 O1drone RM_070703 SionnaRT15
+u1_s20_r25,step1,ar_ext,ar_sel,7,7,0,0,-1.1795,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,ar_fix,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,step1,ar_pad_g100,ar_sel,7,0,7,0,24.4371,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s20_r25,step1,ar_pad_g90,ar_sel,7,0,7,0,14.7424,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s20_r25,step1,ar_pad_g99,ar_sel,7,0,7,0,21.3954,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s20_r25,step1,ar_sel,model,7,3,3,1,-0.4984,D17 D19 O1drone,D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,step1,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,step1,ar_sel_nz16,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,step1,ar_sel_s,ar_sel,7,0,6,1,0.0710,,D17 D18 O1drone RM_070703 RM_070704 SionnaRT15,D19
+u1_s20_r25,step1,ar_vp,ar_pad_g100,7,7,0,0,-25.4837,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,ar_vp,ar_sel,7,4,1,2,-1.0466,D17 D18 D19 SionnaRT15,RM_070704,O1drone RM_070703
+u1_s20_r25,step1,blend_ar_hold_fit,model,7,3,3,1,-0.5449,D17 D19 O1drone,D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,step1,blend_auto_fit,ar_auto,7,7,0,0,-1.2754,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,blend_auto_fit,model,7,6,0,1,-2.6383,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_auto_w16,ar_auto,7,7,0,0,-1.2374,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,blend_auto_w16,model,7,6,0,1,-2.6003,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dd_fit,ar_dd,7,7,0,0,-1.2754,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,blend_dd_fit,blend_fit,7,6,0,1,-0.5214,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dd_fit,model,7,6,0,1,-2.6383,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dd_w16,ar_dd,7,7,0,0,-1.2374,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,blend_dd_w16,model,7,6,0,1,-2.6003,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dds_fit,ar_dds,7,7,0,0,-1.2651,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,blend_dds_fit,blend_dd_fit,7,0,6,1,-0.1244,,D17 D18 D19 O1drone RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,step1,blend_dds_fit,blend_fit,7,5,0,2,-0.6458,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1_s20_r25,step1,blend_dds_fit,blend_hold_fit,7,6,0,1,-2.4688,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dds_fit,blend_holddd_fit,7,6,0,1,-2.1937,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dds_fit,model,7,6,0,1,-2.7627,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dds_fit,model_gain_fit,7,6,0,1,-2.4353,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dds_holddd_fit,model,7,3,3,1,-1.7264,D17 D19 O1drone,D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r25,step1,blend_dds_nz16,blend_holddd_nz16,7,6,0,1,-2.2147,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dds_nz16,model,7,6,0,1,-2.7105,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dds_nz16,model_gain_w16,7,6,0,1,-2.4016,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,step1,blend_dds_nz_fit,blend_holddd_nz_fit,7,6,0,1,-2.1937,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dds_nz_fit,model,7,6,0,1,-2.7627,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_dds_w16,model,7,6,0,1,-2.7116,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_ext_fit,blend_fit,7,7,0,0,-0.7570,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,blend_fit,ar_sel,7,7,0,0,-1.6185,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,blend_fit,blend_hold_fit,7,6,0,1,-1.8230,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_fit,model,7,6,0,1,-2.1169,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_fit,model_gain_fit,7,6,0,1,-1.7894,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_hold_fit,model,7,6,0,1,-0.2939,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s20_r25,step1,blend_holddd_fit,model,7,6,0,1,-0.5690,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s20_r25,step1,blend_holddd_nz16,model,7,6,0,1,-0.4958,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s20_r25,step1,blend_holddd_nz_fit,model,7,6,0,1,-0.5690,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s20_r25,step1,blend_nz16,blend_hold_w16,7,6,0,1,-1.8054,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_nz16,model,7,6,0,1,-2.0797,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_nz16,model_gain_w16,7,6,0,1,-1.7708,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r25,step1,blend_nz_fit,model,7,6,0,1,-2.1169,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,blend_w16,ar_sel,7,7,0,0,-1.5813,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,blend_w16,model,7,6,0,1,-2.0797,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r25,step1,hold_dd,hold,7,7,0,0,-1.3679,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,model,hold,7,7,0,0,-8.3018,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r25,step1,model_gain_fit,model,7,4,0,3,-0.3275,D17 O1drone RM_070703 SionnaRT15,,D18 D19 RM_070704
+u1_s20_r50,overall,ar_auto,model,7,0,5,2,3.0454,,D17 D18 D19 RM_070703 RM_070704,O1drone SionnaRT15
+u1_s20_r50,overall,ar_dd,ar_sel,7,6,0,1,1.1188,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,overall,ar_dd,model,7,0,5,2,3.0454,,D17 D18 D19 RM_070703 RM_070704,O1drone SionnaRT15
+u1_s20_r50,overall,ar_ddk,ar_dd,7,0,5,2,2.3723,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1_s20_r50,overall,ar_dds,ar_dd,7,4,2,1,-2.1383,D17 D18 D19 O1drone,RM_070703 RM_070704,SionnaRT15
+u1_s20_r50,overall,ar_dds,ar_sel,7,7,0,0,-1.0195,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,ar_dds,model,7,2,5,0,0.9072,O1drone SionnaRT15,D17 D18 D19 RM_070703 RM_070704,
+u1_s20_r50,overall,ar_dds_fq10,ar_dds,7,0,5,2,0.0992,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1_s20_r50,overall,ar_dds_fq25,ar_dds,7,0,5,2,0.0649,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1_s20_r50,overall,ar_dds_fq50,ar_dds,7,0,2,5,0.0475,,RM_070703 SionnaRT15,D17 D18 D19 O1drone RM_070704
+u1_s20_r50,overall,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,overall,ar_dds_nz16,ar_dds,7,0,2,5,0.0474,,D18 SionnaRT15,D17 D19 O1drone RM_070703 RM_070704
+u1_s20_r50,overall,ar_ext,ar_sel,7,7,0,0,-0.8092,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,ar_fix,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,overall,ar_pad_g100,ar_sel,7,0,4,3,inf,,D19 O1drone RM_070703 RM_070704,D17 D18 SionnaRT15
+u1_s20_r50,overall,ar_pad_g90,ar_sel,7,0,7,0,inf,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s20_r50,overall,ar_pad_g99,ar_sel,7,0,7,0,inf,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s20_r50,overall,ar_sel,model,7,0,6,1,1.9267,,D17 D18 D19 O1drone RM_070703 RM_070704,SionnaRT15
+u1_s20_r50,overall,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,overall,ar_sel_nz16,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,overall,ar_sel_s,ar_sel,7,4,2,1,-0.0737,D17 D18 D19 O1drone,RM_070703 RM_070704,SionnaRT15
+u1_s20_r50,overall,ar_vp,ar_pad_g100,7,4,0,3,-inf,D19 O1drone RM_070703 RM_070704,,D17 D18 SionnaRT15
+u1_s20_r50,overall,ar_vp,ar_sel,7,7,0,0,-0.8257,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_ar_hold_fit,model,7,0,6,1,1.8785,,D17 D18 D19 O1drone RM_070703 RM_070704,SionnaRT15
+u1_s20_r50,overall,blend_auto_fit,ar_auto,7,7,0,0,-2.2607,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_auto_fit,model,7,6,0,1,0.7848,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,overall,blend_auto_w16,ar_auto,7,7,0,0,-1.6262,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_auto_w16,model,7,6,0,1,1.4192,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,overall,blend_dd_fit,ar_dd,7,7,0,0,-2.2607,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_dd_fit,blend_fit,7,6,0,1,1.0920,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,overall,blend_dd_fit,model,7,6,0,1,0.7848,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,overall,blend_dd_w16,ar_dd,7,7,0,0,-1.6262,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_dd_w16,model,7,6,0,1,1.4192,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,overall,blend_dds_fit,ar_dds,7,7,0,0,-1.5377,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_dds_fit,blend_dd_fit,7,2,2,3,-1.4154,O1drone SionnaRT15,RM_070703 RM_070704,D17 D18 D19
+u1_s20_r50,overall,blend_dds_fit,blend_fit,7,5,0,2,-0.3234,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1_s20_r50,overall,blend_dds_fit,blend_hold_fit,7,7,0,0,-0.5940,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_dds_fit,blend_holddd_fit,7,7,0,0,-0.5640,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_dds_fit,model,7,7,0,0,-0.6306,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_dds_fit,model_gain_fit,7,6,0,1,-0.5091,D17 D18 D19 O1drone RM_070704 SionnaRT15,,RM_070703
+u1_s20_r50,overall,blend_dds_holddd_fit,model,7,2,5,0,0.8783,O1drone SionnaRT15,D17 D18 D19 RM_070703 RM_070704,
+u1_s20_r50,overall,blend_dds_nz16,blend_holddd_nz16,7,5,0,2,-0.5499,D17 D18 D19 O1drone SionnaRT15,,RM_070703 RM_070704
+u1_s20_r50,overall,blend_dds_nz16,model,7,6,0,1,-0.5871,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1_s20_r50,overall,blend_dds_nz16,model_gain_w16,7,4,1,2,-0.4751,D17 D18 D19 O1drone,RM_070703,RM_070704 SionnaRT15
+u1_s20_r50,overall,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,overall,blend_dds_nz_fit,blend_holddd_nz_fit,7,7,0,0,-0.5640,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_dds_nz_fit,model,7,7,0,0,-0.6306,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_dds_w16,model,7,6,0,1,-0.6125,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1_s20_r50,overall,blend_ext_fit,blend_fit,7,6,0,1,-0.3007,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1_s20_r50,overall,blend_fit,ar_sel,7,7,0,0,-2.2339,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_fit,blend_hold_fit,7,7,0,0,-0.2707,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_fit,model,7,7,0,0,-0.3072,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_fit,model_gain_fit,7,4,0,3,-0.1858,D17 D18 D19 O1drone,,RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,overall,blend_hold_fit,model,7,6,0,1,-0.0366,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,overall,blend_holddd_fit,model,7,7,0,0,-0.0666,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_holddd_nz16,model,7,5,0,2,-0.0372,D17 D19 RM_070703 RM_070704 SionnaRT15,,D18 O1drone
+u1_s20_r50,overall,blend_holddd_nz_fit,model,7,7,0,0,-0.0666,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_nz16,blend_hold_w16,7,6,0,1,-0.2379,D17 D18 D19 O1drone RM_070704 SionnaRT15,,RM_070703
+u1_s20_r50,overall,blend_nz16,model,7,7,0,0,-0.2587,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_nz16,model_gain_w16,7,5,1,1,-0.1467,D17 D18 D19 O1drone RM_070704,RM_070703,SionnaRT15
+u1_s20_r50,overall,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,overall,blend_nz_fit,model,7,7,0,0,-0.3072,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_w16,ar_sel,7,7,0,0,-2.1854,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,blend_w16,model,7,7,0,0,-0.2587,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,hold_dd,hold,7,7,0,0,-0.4675,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,model,hold,7,7,0,0,-7.7935,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,overall,model_gain_fit,model,7,7,0,0,-0.1214,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,ar_auto,model,7,3,3,1,-1.6367,D17 D19 O1drone,D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r50,step1,ar_dd,ar_sel,7,5,0,2,-1.0068,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1_s20_r50,step1,ar_dd,model,7,3,3,1,-1.6367,D17 D19 O1drone,D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r50,step1,ar_ddk,ar_dd,7,4,1,2,-0.0764,D17 D18 O1drone RM_070703,D19,RM_070704 SionnaRT15
+u1_s20_r50,step1,ar_dds,ar_dd,7,0,4,3,-0.1613,,D17 D19 RM_070703 RM_070704,D18 O1drone SionnaRT15
+u1_s20_r50,step1,ar_dds,ar_sel,7,5,0,2,-1.1681,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1_s20_r50,step1,ar_dds,model,7,3,3,1,-1.7979,D17 D19 O1drone,D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r50,step1,ar_dds_fq10,ar_dds,7,6,0,1,-0.2427,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,step1,ar_dds_fq25,ar_dds,7,5,1,1,-0.1343,D17 D18 D19 O1drone RM_070704,SionnaRT15,RM_070703
+u1_s20_r50,step1,ar_dds_fq50,ar_dds,7,0,2,5,0.1515,,RM_070703 SionnaRT15,D17 D18 D19 O1drone RM_070704
+u1_s20_r50,step1,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,step1,ar_dds_nz16,ar_dds,7,2,1,4,0.0032,D18 RM_070703,SionnaRT15,D17 D19 O1drone RM_070704
+u1_s20_r50,step1,ar_ext,ar_sel,7,6,0,1,-0.8629,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1_s20_r50,step1,ar_fix,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,step1,ar_pad_g100,ar_sel,7,0,7,0,23.1500,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s20_r50,step1,ar_pad_g90,ar_sel,7,0,7,0,14.0091,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s20_r50,step1,ar_pad_g99,ar_sel,7,0,7,0,19.0006,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1_s20_r50,step1,ar_sel,model,7,3,3,1,-0.6298,D17 D19 O1drone,D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r50,step1,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,step1,ar_sel_nz16,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,step1,ar_sel_s,ar_sel,7,1,4,2,0.0423,O1drone,D17 D19 RM_070703 RM_070704,D18 SionnaRT15
+u1_s20_r50,step1,ar_vp,ar_pad_g100,7,7,0,0,-24.0103,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,ar_vp,ar_sel,7,6,0,1,-0.8603,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1_s20_r50,step1,blend_ar_hold_fit,model,7,3,3,1,-0.6408,D17 D19 O1drone,D18 RM_070703 RM_070704,SionnaRT15
+u1_s20_r50,step1,blend_auto_fit,ar_auto,7,7,0,0,-1.3801,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_auto_fit,model,7,7,0,0,-3.0168,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_auto_w16,ar_auto,7,7,0,0,-1.2440,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_auto_w16,model,7,6,0,1,-2.8807,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,step1,blend_dd_fit,ar_dd,7,7,0,0,-1.3801,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_dd_fit,blend_fit,7,5,0,2,-0.6713,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1_s20_r50,step1,blend_dd_fit,model,7,7,0,0,-3.0168,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_dd_w16,ar_dd,7,7,0,0,-1.2440,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_dd_w16,model,7,6,0,1,-2.8807,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,step1,blend_dds_fit,ar_dds,7,7,0,0,-1.3247,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_dds_fit,blend_dd_fit,7,0,5,2,-0.1058,,D17 D18 D19 RM_070703 RM_070704,O1drone SionnaRT15
+u1_s20_r50,step1,blend_dds_fit,blend_fit,7,5,1,1,-0.7772,D17 D18 D19 O1drone RM_070704,RM_070703,SionnaRT15
+u1_s20_r50,step1,blend_dds_fit,blend_hold_fit,7,7,0,0,-2.7625,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_dds_fit,blend_holddd_fit,7,6,0,1,-2.4395,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,step1,blend_dds_fit,model,7,7,0,0,-3.1226,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_dds_fit,model_gain_fit,7,6,0,1,-2.7557,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,step1,blend_dds_holddd_fit,model,7,4,3,0,-1.9651,D17 D19 O1drone SionnaRT15,D18 RM_070703 RM_070704,
+u1_s20_r50,step1,blend_dds_nz16,blend_holddd_nz16,7,6,0,1,-2.3844,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,step1,blend_dds_nz16,model,7,7,0,0,-3.0184,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_dds_nz16,model_gain_w16,7,6,0,1,-2.6591,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,step1,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,step1,blend_dds_nz_fit,blend_holddd_nz_fit,7,6,0,1,-2.4395,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,step1,blend_dds_nz_fit,model,7,7,0,0,-3.1226,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_dds_w16,model,7,7,0,0,-3.0430,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_ext_fit,blend_fit,7,6,0,1,-0.5524,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1_s20_r50,step1,blend_fit,ar_sel,7,7,0,0,-1.7156,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_fit,blend_hold_fit,7,7,0,0,-1.9853,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_fit,model,7,7,0,0,-2.3455,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_fit,model_gain_fit,7,6,0,1,-1.9786,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,step1,blend_hold_fit,model,7,7,0,0,-0.3602,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_holddd_fit,model,7,7,0,0,-0.6831,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_holddd_nz16,model,7,6,0,1,-0.6340,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1_s20_r50,step1,blend_holddd_nz_fit,model,7,7,0,0,-0.6831,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_nz16,blend_hold_w16,7,7,0,0,-1.9511,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_nz16,model,7,7,0,0,-2.2934,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_nz16,model_gain_w16,7,6,0,1,-1.9341,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1_s20_r50,step1,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1_s20_r50,step1,blend_nz_fit,model,7,7,0,0,-2.3455,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_w16,ar_sel,7,7,0,0,-1.6636,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,blend_w16,model,7,7,0,0,-2.2934,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,hold_dd,hold,7,7,0,0,-1.4310,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,model,hold,7,7,0,0,-7.9533,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1_s20_r50,step1,model_gain_fit,model,7,6,0,1,-0.3669,D17 D19 O1drone RM_070703 RM_070704 SionnaRT15,,D18
+u1c_s20_r25,overall,ar_auto,model,7,4,1,2,-1.9381,D19 O1drone RM_070703 RM_070704,D18,D17 SionnaRT15
+u1c_s20_r25,overall,ar_dd,ar_sel,7,6,0,1,-1.1468,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,overall,ar_dd,model,7,4,1,2,-1.9381,D19 O1drone RM_070703 RM_070704,D18,D17 SionnaRT15
+u1c_s20_r25,overall,ar_ddk,ar_dd,7,0,5,2,0.1167,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1c_s20_r25,overall,ar_dds,ar_dd,7,2,2,3,-0.0641,D19 O1drone,RM_070703 RM_070704,D17 D18 SionnaRT15
+u1c_s20_r25,overall,ar_dds,ar_sel,7,6,0,1,-1.2108,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,overall,ar_dds,model,7,4,1,2,-2.0022,D19 O1drone RM_070703 RM_070704,D18,D17 SionnaRT15
+u1c_s20_r25,overall,ar_dds_fq10,ar_dds,7,0,5,2,0.0721,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1c_s20_r25,overall,ar_dds_fq25,ar_dds,7,0,6,1,0.1080,,D17 D18 D19 O1drone RM_070703 SionnaRT15,RM_070704
+u1c_s20_r25,overall,ar_dds_fq50,ar_dds,7,0,3,4,0.1825,,RM_070703 RM_070704 SionnaRT15,D17 D18 D19 O1drone
+u1c_s20_r25,overall,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,overall,ar_dds_nz16,ar_dds,7,0,1,6,0.0036,,RM_070704,D17 D18 D19 O1drone RM_070703 SionnaRT15
+u1c_s20_r25,overall,ar_ext,ar_sel,7,7,0,0,-1.0831,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,ar_fix,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,overall,ar_pad_g100,ar_sel,7,0,7,0,180.4180,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1c_s20_r25,overall,ar_pad_g90,ar_sel,7,0,7,0,102.7265,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1c_s20_r25,overall,ar_pad_g99,ar_sel,7,0,7,0,160.7096,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1c_s20_r25,overall,ar_sel,model,7,3,3,1,-0.7914,O1drone RM_070703 RM_070704,D17 D18 D19,SionnaRT15
+u1c_s20_r25,overall,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,overall,ar_sel_nz16,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,overall,ar_sel_s,ar_sel,7,2,3,2,0.0431,D19 O1drone,RM_070703 RM_070704 SionnaRT15,D17 D18
+u1c_s20_r25,overall,ar_vp,ar_pad_g100,7,7,0,0,-181.2507,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,ar_vp,ar_sel,7,6,1,0,-0.8327,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,O1drone,
+u1c_s20_r25,overall,blend_ar_hold_fit,model,7,4,3,0,-0.8209,O1drone RM_070703 RM_070704 SionnaRT15,D17 D18 D19,
+u1c_s20_r25,overall,blend_auto_fit,ar_auto,7,7,0,0,-0.8447,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_auto_fit,model,7,7,0,0,-2.7829,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_auto_w16,ar_auto,7,7,0,0,-0.7895,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_auto_w16,model,7,7,0,0,-2.7277,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dd_fit,ar_dd,7,7,0,0,-0.8447,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dd_fit,blend_fit,7,6,0,1,-0.7066,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,overall,blend_dd_fit,model,7,7,0,0,-2.7829,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dd_w16,ar_dd,7,7,0,0,-0.7895,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dd_w16,model,7,7,0,0,-2.7277,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dds_fit,ar_dds,7,7,0,0,-0.7257,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dds_fit,blend_dd_fit,7,1,5,1,0.0550,O1drone,D17 D18 D19 RM_070703 RM_070704,SionnaRT15
+u1c_s20_r25,overall,blend_dds_fit,blend_fit,7,6,0,1,-0.6517,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,overall,blend_dds_fit,blend_hold_fit,7,7,0,0,-1.9028,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dds_fit,blend_holddd_fit,7,6,0,1,-1.5189,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,overall,blend_dds_fit,model,7,7,0,0,-2.7279,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dds_fit,model_gain_fit,7,7,0,0,-2.6458,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dds_holddd_fit,model,7,5,1,1,-2.1540,D19 O1drone RM_070703 RM_070704 SionnaRT15,D18,D17
+u1c_s20_r25,overall,blend_dds_nz16,blend_holddd_nz16,7,7,0,0,-1.6324,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dds_nz16,model,7,7,0,0,-2.6547,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dds_nz16,model_gain_w16,7,7,0,0,-2.5769,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,overall,blend_dds_nz_fit,blend_holddd_nz_fit,7,6,0,1,-1.5189,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,overall,blend_dds_nz_fit,model,7,7,0,0,-2.7279,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_dds_w16,model,7,7,0,0,-2.6576,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_ext_fit,blend_fit,7,7,0,0,-0.6593,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_fit,ar_sel,7,7,0,0,-1.2849,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_fit,blend_hold_fit,7,7,0,0,-1.2511,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_fit,model,7,7,0,0,-2.0762,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_fit,model_gain_fit,7,7,0,0,-1.9941,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_hold_fit,model,7,7,0,0,-0.8251,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_holddd_fit,model,7,7,0,0,-1.2090,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_holddd_nz16,model,7,6,0,1,-1.0224,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1c_s20_r25,overall,blend_holddd_nz_fit,model,7,7,0,0,-1.2090,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_nz16,blend_hold_w16,7,7,0,0,-1.3500,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_nz16,model,7,7,0,0,-2.0646,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_nz16,model_gain_w16,7,7,0,0,-1.9868,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,overall,blend_nz_fit,model,7,7,0,0,-2.0762,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_w16,ar_sel,7,7,0,0,-1.2732,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,blend_w16,model,7,7,0,0,-2.0646,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,hold_dd,hold,7,7,0,0,-0.8463,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,overall,model,hold,7,5,1,1,-7.3459,D17 D18 D19 O1drone SionnaRT15,RM_070703,RM_070704
+u1c_s20_r25,overall,model_gain_fit,model,7,3,0,4,-0.0821,D18 RM_070703 RM_070704,,D17 D19 O1drone SionnaRT15
+u1c_s20_r25,step1,ar_auto,model,7,6,0,1,-3.4404,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,ar_dd,ar_sel,7,5,0,2,-0.8646,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1c_s20_r25,step1,ar_dd,model,7,6,0,1,-3.4404,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,ar_ddk,ar_dd,7,4,1,2,-0.8818,D17 D18 O1drone RM_070703,RM_070704,D19 SionnaRT15
+u1c_s20_r25,step1,ar_dds,ar_dd,7,0,5,2,-0.1347,,D17 D18 O1drone RM_070703 RM_070704,D19 SionnaRT15
+u1c_s20_r25,step1,ar_dds,ar_sel,7,5,0,2,-0.9993,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1c_s20_r25,step1,ar_dds,model,7,6,0,1,-3.5750,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,ar_dds_fq10,ar_dds,7,5,0,2,-0.2450,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1c_s20_r25,step1,ar_dds_fq25,ar_dds,7,4,2,1,-0.0847,D17 D18 D19 O1drone,RM_070703 SionnaRT15,RM_070704
+u1c_s20_r25,step1,ar_dds_fq50,ar_dds,7,0,3,4,0.2646,,RM_070703 RM_070704 SionnaRT15,D17 D18 D19 O1drone
+u1c_s20_r25,step1,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,step1,ar_dds_nz16,ar_dds,7,0,1,6,0.0177,,RM_070704,D17 D18 D19 O1drone RM_070703 SionnaRT15
+u1c_s20_r25,step1,ar_ext,ar_sel,7,7,0,0,-1.1795,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,ar_fix,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,step1,ar_pad_g100,ar_sel,7,0,7,0,24.4371,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1c_s20_r25,step1,ar_pad_g90,ar_sel,7,0,7,0,14.7424,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1c_s20_r25,step1,ar_pad_g99,ar_sel,7,0,7,0,21.3954,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1c_s20_r25,step1,ar_sel,model,7,5,1,1,-2.5758,D17 D19 O1drone RM_070703 RM_070704,D18,SionnaRT15
+u1c_s20_r25,step1,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,step1,ar_sel_nz16,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,step1,ar_sel_s,ar_sel,7,0,6,1,0.0710,,D17 D18 O1drone RM_070703 RM_070704 SionnaRT15,D19
+u1c_s20_r25,step1,ar_vp,ar_pad_g100,7,7,0,0,-25.4837,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,ar_vp,ar_sel,7,4,1,2,-1.0466,D17 D18 D19 SionnaRT15,RM_070704,O1drone RM_070703
+u1c_s20_r25,step1,blend_ar_hold_fit,model,7,5,1,1,-2.6223,D17 D19 O1drone RM_070703 RM_070704,D18,SionnaRT15
+u1c_s20_r25,step1,blend_auto_fit,ar_auto,7,7,0,0,-0.9808,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_auto_fit,model,7,6,0,1,-4.4212,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_auto_w16,ar_auto,7,7,0,0,-0.9532,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_auto_w16,model,7,6,0,1,-4.3936,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_dd_fit,ar_dd,7,7,0,0,-0.9808,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_dd_fit,blend_fit,7,5,0,2,-0.6018,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1c_s20_r25,step1,blend_dd_fit,model,7,6,0,1,-4.4212,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_dd_w16,ar_dd,7,7,0,0,-0.9532,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_dd_w16,model,7,6,0,1,-4.3936,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_dds_fit,ar_dds,7,7,0,0,-0.9129,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_dds_fit,blend_dd_fit,7,0,5,2,-0.0668,,D17 D19 O1drone RM_070703 RM_070704,D18 SionnaRT15
+u1c_s20_r25,step1,blend_dds_fit,blend_fit,7,5,1,1,-0.6685,D17 D18 D19 O1drone RM_070704,RM_070703,SionnaRT15
+u1c_s20_r25,step1,blend_dds_fit,blend_hold_fit,7,6,0,1,-3.2094,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_dds_fit,blend_holddd_fit,7,6,0,1,-2.4622,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_dds_fit,model,7,7,0,0,-4.4879,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_dds_fit,model_gain_fit,7,7,0,0,-4.4579,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_dds_holddd_fit,model,7,6,0,1,-3.8038,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_dds_nz16,blend_holddd_nz16,7,6,0,1,-2.4536,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_dds_nz16,model,7,6,0,1,-4.4261,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_dds_nz16,model_gain_w16,7,6,0,1,-4.4056,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,step1,blend_dds_nz_fit,blend_holddd_nz_fit,7,6,0,1,-2.4622,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_dds_nz_fit,model,7,7,0,0,-4.4879,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_dds_w16,model,7,6,0,1,-4.4412,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_ext_fit,blend_fit,7,7,0,0,-0.7122,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_fit,ar_sel,7,7,0,0,-1.2436,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_fit,blend_hold_fit,7,6,0,1,-2.5408,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_fit,model,7,7,0,0,-3.8194,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_fit,model_gain_fit,7,7,0,0,-3.7894,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_hold_fit,model,7,7,0,0,-1.2785,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_holddd_fit,model,7,7,0,0,-2.0256,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_holddd_nz16,model,7,6,0,1,-1.9725,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1c_s20_r25,step1,blend_holddd_nz_fit,model,7,7,0,0,-2.0256,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_nz16,blend_hold_w16,7,6,0,1,-2.5275,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r25,step1,blend_nz16,model,7,7,0,0,-3.7833,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_nz16,model_gain_w16,7,7,0,0,-3.7628,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r25,step1,blend_nz_fit,model,7,7,0,0,-3.8194,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_w16,ar_sel,7,7,0,0,-1.2076,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,blend_w16,model,7,7,0,0,-3.7833,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,hold_dd,hold,7,7,0,0,-1.3679,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r25,step1,model,hold,7,5,2,0,-6.2244,D17 D18 D19 O1drone SionnaRT15,RM_070703 RM_070704,
+u1c_s20_r25,step1,model_gain_fit,model,7,5,1,1,-0.0300,D17 D18 RM_070703 RM_070704 SionnaRT15,O1drone,D19
+u1c_s20_r50,overall,ar_auto,model,7,2,3,2,1.3741,RM_070703 RM_070704,D17 D18 D19,O1drone SionnaRT15
+u1c_s20_r50,overall,ar_dd,ar_sel,7,6,0,1,1.1188,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,overall,ar_dd,model,7,2,3,2,1.3741,RM_070703 RM_070704,D17 D18 D19,O1drone SionnaRT15
+u1c_s20_r50,overall,ar_ddk,ar_dd,7,0,5,2,2.3723,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1c_s20_r50,overall,ar_dds,ar_dd,7,4,2,1,-2.1383,D17 D18 D19 O1drone,RM_070703 RM_070704,SionnaRT15
+u1c_s20_r50,overall,ar_dds,ar_sel,7,7,0,0,-1.0195,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,ar_dds,model,7,4,3,0,-0.7641,O1drone RM_070703 RM_070704 SionnaRT15,D17 D18 D19,
+u1c_s20_r50,overall,ar_dds_fq10,ar_dds,7,0,5,2,0.0992,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1c_s20_r50,overall,ar_dds_fq25,ar_dds,7,0,5,2,0.0649,,D17 D18 D19 O1drone RM_070704,RM_070703 SionnaRT15
+u1c_s20_r50,overall,ar_dds_fq50,ar_dds,7,0,2,5,0.0475,,RM_070703 SionnaRT15,D17 D18 D19 O1drone RM_070704
+u1c_s20_r50,overall,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,overall,ar_dds_nz16,ar_dds,7,0,2,5,0.0474,,D18 SionnaRT15,D17 D19 O1drone RM_070703 RM_070704
+u1c_s20_r50,overall,ar_ext,ar_sel,7,7,0,0,-0.8092,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,ar_fix,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,overall,ar_pad_g100,ar_sel,7,0,4,3,inf,,D19 O1drone RM_070703 RM_070704,D17 D18 SionnaRT15
+u1c_s20_r50,overall,ar_pad_g90,ar_sel,7,0,7,0,inf,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1c_s20_r50,overall,ar_pad_g99,ar_sel,7,0,7,0,inf,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1c_s20_r50,overall,ar_sel,model,7,2,4,1,0.2553,RM_070703 RM_070704,D17 D18 D19 O1drone,SionnaRT15
+u1c_s20_r50,overall,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,overall,ar_sel_nz16,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,overall,ar_sel_s,ar_sel,7,4,2,1,-0.0737,D17 D18 D19 O1drone,RM_070703 RM_070704,SionnaRT15
+u1c_s20_r50,overall,ar_vp,ar_pad_g100,7,4,0,3,-inf,D19 O1drone RM_070703 RM_070704,,D17 D18 SionnaRT15
+u1c_s20_r50,overall,ar_vp,ar_sel,7,7,0,0,-0.8257,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_ar_hold_fit,model,7,2,4,1,0.2072,RM_070703 RM_070704,D17 D18 D19 O1drone,SionnaRT15
+u1c_s20_r50,overall,blend_auto_fit,ar_auto,7,7,0,0,-1.8209,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_auto_fit,model,7,6,0,1,-0.4468,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,overall,blend_auto_w16,ar_auto,7,7,0,0,-1.6563,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_auto_w16,model,7,6,0,1,-0.2822,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,overall,blend_dd_fit,ar_dd,7,7,0,0,-1.8209,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_dd_fit,blend_fit,7,6,0,1,0.8603,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,overall,blend_dd_fit,model,7,6,0,1,-0.4468,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,overall,blend_dd_w16,ar_dd,7,7,0,0,-1.6563,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_dd_w16,model,7,6,0,1,-0.2822,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,overall,blend_dds_fit,ar_dds,7,7,0,0,-0.9151,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_dds_fit,blend_dd_fit,7,4,2,1,-1.2325,D18 D19 O1drone SionnaRT15,RM_070703 RM_070704,D17
+u1c_s20_r50,overall,blend_dds_fit,blend_fit,7,5,0,2,-0.3722,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1c_s20_r50,overall,blend_dds_fit,blend_hold_fit,7,7,0,0,-1.0869,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_dds_fit,blend_holddd_fit,7,6,0,1,-0.9112,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,overall,blend_dds_fit,model,7,7,0,0,-1.6793,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_dds_fit,model_gain_fit,7,7,0,0,-1.5820,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_dds_holddd_fit,model,7,4,3,0,-0.7930,O1drone RM_070703 RM_070704 SionnaRT15,D17 D18 D19,
+u1c_s20_r50,overall,blend_dds_nz16,blend_holddd_nz16,7,7,0,0,-0.9585,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_dds_nz16,model,7,7,0,0,-1.6333,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_dds_nz16,model_gain_w16,7,7,0,0,-1.5585,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,overall,blend_dds_nz_fit,blend_holddd_nz_fit,7,6,0,1,-0.9112,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,overall,blend_dds_nz_fit,model,7,7,0,0,-1.6793,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_dds_w16,model,7,7,0,0,-1.6444,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_ext_fit,blend_fit,7,7,0,0,-0.4041,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_fit,ar_sel,7,7,0,0,-1.5624,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_fit,blend_hold_fit,7,7,0,0,-0.7147,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_fit,model,7,7,0,0,-1.3070,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_fit,model_gain_fit,7,7,0,0,-1.2098,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_hold_fit,model,7,7,0,0,-0.5924,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_holddd_fit,model,7,7,0,0,-0.7681,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_holddd_nz16,model,7,7,0,0,-0.6749,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_holddd_nz_fit,model,7,7,0,0,-0.7681,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_nz16,blend_hold_w16,7,7,0,0,-0.7265,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_nz16,model,7,7,0,0,-1.2537,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_nz16,model_gain_w16,7,7,0,0,-1.1789,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,overall,blend_nz_fit,model,7,7,0,0,-1.3070,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_w16,ar_sel,7,7,0,0,-1.5090,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,blend_w16,model,7,7,0,0,-1.2537,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,hold_dd,hold,7,7,0,0,-0.4675,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,overall,model,hold,7,6,0,1,-6.1222,D17 D18 D19 O1drone RM_070704 SionnaRT15,,RM_070703
+u1c_s20_r50,overall,model_gain_fit,model,7,7,0,0,-0.0972,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,ar_auto,model,7,6,0,1,-3.7679,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,step1,ar_dd,ar_sel,7,5,0,2,-1.0068,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1c_s20_r50,step1,ar_dd,model,7,6,0,1,-3.7679,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,step1,ar_ddk,ar_dd,7,4,1,2,-0.0764,D17 D18 O1drone RM_070703,D19,RM_070704 SionnaRT15
+u1c_s20_r50,step1,ar_dds,ar_dd,7,0,4,3,-0.1613,,D17 D19 RM_070703 RM_070704,D18 O1drone SionnaRT15
+u1c_s20_r50,step1,ar_dds,ar_sel,7,5,0,2,-1.1681,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1c_s20_r50,step1,ar_dds,model,7,6,0,1,-3.9292,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,step1,ar_dds_fq10,ar_dds,7,6,0,1,-0.2427,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,step1,ar_dds_fq25,ar_dds,7,5,1,1,-0.1343,D17 D18 D19 O1drone RM_070704,SionnaRT15,RM_070703
+u1c_s20_r50,step1,ar_dds_fq50,ar_dds,7,0,2,5,0.1515,,RM_070703 SionnaRT15,D17 D18 D19 O1drone RM_070704
+u1c_s20_r50,step1,ar_dds_nz,ar_dds,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,step1,ar_dds_nz16,ar_dds,7,2,1,4,0.0032,D18 RM_070703,SionnaRT15,D17 D19 O1drone RM_070704
+u1c_s20_r50,step1,ar_ext,ar_sel,7,6,0,1,-0.8629,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1c_s20_r50,step1,ar_fix,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,step1,ar_pad_g100,ar_sel,7,0,7,0,23.1500,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1c_s20_r50,step1,ar_pad_g90,ar_sel,7,0,7,0,14.0091,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1c_s20_r50,step1,ar_pad_g99,ar_sel,7,0,7,0,19.0006,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,
+u1c_s20_r50,step1,ar_sel,model,7,5,1,1,-2.7611,D17 D19 O1drone RM_070703 RM_070704,D18,SionnaRT15
+u1c_s20_r50,step1,ar_sel_nz,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,step1,ar_sel_nz16,ar_sel,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,step1,ar_sel_s,ar_sel,7,1,4,2,0.0423,O1drone,D17 D19 RM_070703 RM_070704,D18 SionnaRT15
+u1c_s20_r50,step1,ar_vp,ar_pad_g100,7,7,0,0,-24.0103,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,ar_vp,ar_sel,7,6,0,1,-0.8603,D17 D18 D19 O1drone RM_070703 SionnaRT15,,RM_070704
+u1c_s20_r50,step1,blend_ar_hold_fit,model,7,5,1,1,-2.7721,D17 D19 O1drone RM_070703 RM_070704,D18,SionnaRT15
+u1c_s20_r50,step1,blend_auto_fit,ar_auto,7,7,0,0,-1.0017,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_auto_fit,model,7,7,0,0,-4.7696,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_auto_w16,ar_auto,7,7,0,0,-0.8724,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_auto_w16,model,7,6,0,1,-4.6404,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,step1,blend_dd_fit,ar_dd,7,7,0,0,-1.0017,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_dd_fit,blend_fit,7,5,0,2,-0.6978,D17 D18 D19 O1drone RM_070704,,RM_070703 SionnaRT15
+u1c_s20_r50,step1,blend_dd_fit,model,7,7,0,0,-4.7696,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_dd_w16,ar_dd,7,7,0,0,-0.8724,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_dd_w16,model,7,6,0,1,-4.6404,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,step1,blend_dds_fit,ar_dds,7,7,0,0,-0.9194,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_dds_fit,blend_dd_fit,7,0,3,4,-0.0790,,D19 RM_070703 RM_070704,D17 D18 O1drone SionnaRT15
+u1c_s20_r50,step1,blend_dds_fit,blend_fit,7,5,1,1,-0.7769,D17 D18 D19 O1drone RM_070704,RM_070703,SionnaRT15
+u1c_s20_r50,step1,blend_dds_fit,blend_hold_fit,7,7,0,0,-3.2766,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_dds_fit,blend_holddd_fit,7,6,0,1,-2.4505,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,step1,blend_dds_fit,model,7,7,0,0,-4.8486,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_dds_fit,model_gain_fit,7,7,0,0,-4.7455,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_dds_holddd_fit,model,7,7,0,0,-4.0964,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_dds_nz16,blend_holddd_nz16,7,6,0,1,-2.4466,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,step1,blend_dds_nz16,model,7,7,0,0,-4.8048,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_dds_nz16,model_gain_w16,7,7,0,0,-4.7181,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_dds_nz_fit,blend_dds_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,step1,blend_dds_nz_fit,blend_holddd_nz_fit,7,6,0,1,-2.4505,D17 D18 D19 O1drone RM_070703 RM_070704,,SionnaRT15
+u1c_s20_r50,step1,blend_dds_nz_fit,model,7,7,0,0,-4.8486,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_dds_w16,model,7,7,0,0,-4.7923,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_ext_fit,blend_fit,7,5,0,2,-0.5590,D17 D18 D19 O1drone RM_070703,,RM_070704 SionnaRT15
+u1c_s20_r50,step1,blend_fit,ar_sel,7,7,0,0,-1.3107,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_fit,blend_hold_fit,7,7,0,0,-2.4997,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_fit,model,7,7,0,0,-4.0717,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_fit,model_gain_fit,7,7,0,0,-3.9687,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_hold_fit,model,7,7,0,0,-1.5720,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_holddd_fit,model,7,7,0,0,-2.3982,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_holddd_nz16,model,7,6,0,1,-2.3582,D17 D18 D19 RM_070703 RM_070704 SionnaRT15,,O1drone
+u1c_s20_r50,step1,blend_holddd_nz_fit,model,7,7,0,0,-2.3982,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_nz16,blend_hold_w16,7,7,0,0,-2.5032,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_nz16,model,7,7,0,0,-4.0634,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_nz16,model_gain_w16,7,7,0,0,-3.9767,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_nz_fit,blend_fit,7,0,0,7,0.0000,,,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15
+u1c_s20_r50,step1,blend_nz_fit,model,7,7,0,0,-4.0717,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_w16,ar_sel,7,7,0,0,-1.3023,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,blend_w16,model,7,7,0,0,-4.0634,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,hold_dd,hold,7,7,0,0,-1.4310,D17 D18 D19 O1drone RM_070703 RM_070704 SionnaRT15,,
+u1c_s20_r50,step1,model,hold,7,5,2,0,-5.8220,D17 D18 D19 O1drone SionnaRT15,RM_070703 RM_070704,
+u1c_s20_r50,step1,model_gain_fit,model,7,6,0,1,-0.1031,D17 D19 O1drone RM_070703 RM_070704 SionnaRT15,,D18
+u3_s20_r50,overall,ar_auto,model,18,0,18,0,1.7107,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3_s20_r50,overall,ar_dd,ar_sel,18,15,1,2,-0.8140,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9,D10,D13 D5
+u3_s20_r50,overall,ar_dd,model,18,0,18,0,1.7107,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3_s20_r50,overall,ar_ddk,ar_dd,18,1,13,4,0.1522,D3,D1 D11 D12 D14 D15 D16 D17 D18 D2 D4 D6 D7 D9,D10 D13 D5 D8
+u3_s20_r50,overall,ar_dds,ar_dd,18,11,3,4,-0.3893,D10 D11 D13 D14 D16 D17 D18 D2 D5 D6 D9,D12 D3 D8,D1 D15 D4 D7
+u3_s20_r50,overall,ar_dds,ar_sel,18,18,0,0,-1.2033,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,ar_dds,model,18,2,15,1,1.3214,D10 D13,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9,D5
+u3_s20_r50,overall,ar_dds_fq10,ar_dds,18,0,13,5,0.0612,,D1 D10 D11 D13 D14 D15 D17 D18 D2 D5 D6 D7 D9,D12 D16 D3 D4 D8
+u3_s20_r50,overall,ar_dds_fq25,ar_dds,18,0,15,3,0.0413,,D1 D10 D11 D13 D14 D15 D17 D18 D2 D3 D5 D6 D7 D8 D9,D12 D16 D4
+u3_s20_r50,overall,ar_dds_fq50,ar_dds,18,0,4,14,0.0325,,D12 D3 D4 D8,D1 D10 D11 D13 D14 D15 D16 D17 D18 D2 D5 D6 D7 D9
+u3_s20_r50,overall,ar_dds_nz,ar_dds,18,0,0,18,0.0000,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3_s20_r50,overall,ar_dds_nz16,ar_dds,18,0,4,14,0.0216,,D17 D18 D2 D5,D1 D10 D11 D12 D13 D14 D15 D16 D3 D4 D6 D7 D8 D9
+u3_s20_r50,overall,ar_ext,ar_sel,18,10,0,8,-0.7961,D1 D12 D15 D17 D2 D3 D4 D6 D7 D8,,D10 D11 D13 D14 D16 D18 D5 D9
+u3_s20_r50,overall,ar_fix,ar_sel,18,0,0,18,0.0900,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3_s20_r50,overall,ar_pad_g100,ar_sel,18,0,9,9,inf,,D11 D12 D15 D16 D17 D3 D4 D7 D8,D1 D10 D13 D14 D18 D2 D5 D6 D9
+u3_s20_r50,overall,ar_pad_g90,ar_sel,18,0,18,0,inf,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3_s20_r50,overall,ar_pad_g99,ar_sel,18,0,9,9,inf,,D11 D12 D15 D16 D17 D3 D4 D7 D8,D1 D10 D13 D14 D18 D2 D5 D6 D9
+u3_s20_r50,overall,ar_sel,model,18,0,18,0,2.5247,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3_s20_r50,overall,ar_sel_nz,ar_sel,18,0,0,18,0.0140,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3_s20_r50,overall,ar_sel_nz16,ar_sel,18,0,0,18,0.0136,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3_s20_r50,overall,ar_sel_s,ar_sel,18,13,3,2,-0.2029,D1 D10 D11 D13 D14 D16 D17 D18 D2 D5 D6 D7 D9,D12 D3 D8,D15 D4
+u3_s20_r50,overall,ar_vp,ar_pad_g100,18,9,0,9,-inf,D11 D12 D15 D16 D17 D3 D4 D7 D8,,D1 D10 D13 D14 D18 D2 D5 D6 D9
+u3_s20_r50,overall,ar_vp,ar_sel,18,9,4,5,-0.5941,D1 D12 D15 D17 D3 D4 D6 D7 D8,D14 D18 D5 D9,D10 D11 D13 D16 D2
+u3_s20_r50,overall,blend_ar_hold_fit,model,18,0,18,0,2.4267,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3_s20_r50,overall,blend_auto_fit,ar_auto,18,18,0,0,-2.1988,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_auto_fit,model,18,18,0,0,-0.4880,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_auto_w16,ar_auto,18,18,0,0,-2.1379,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_auto_w16,model,18,17,0,1,-0.4271,D1 D10 D11 D12 D13 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D14
+u3_s20_r50,overall,blend_dd_fit,ar_dd,18,18,0,0,-2.1988,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dd_fit,blend_fit,18,17,1,0,-0.1443,D1 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,D10,
+u3_s20_r50,overall,blend_dd_fit,model,18,18,0,0,-0.4880,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dd_w16,ar_dd,18,18,0,0,-2.1379,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dd_w16,model,18,17,0,1,-0.4271,D1 D10 D11 D12 D13 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D14
+u3_s20_r50,overall,blend_dds_fit,ar_dds,18,18,0,0,-1.9262,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dds_fit,blend_dd_fit,18,11,0,7,-0.1167,D10 D13 D14 D16 D18 D2 D3 D5 D6 D8 D9,,D1 D11 D12 D15 D17 D4 D7
+u3_s20_r50,overall,blend_dds_fit,blend_fit,18,18,0,0,-0.2610,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dds_fit,blend_hold_fit,18,18,0,0,-0.4829,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dds_fit,blend_holddd_fit,18,18,0,0,-0.4696,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dds_fit,model,18,18,0,0,-0.6048,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dds_fit,model_gain_fit,18,18,0,0,-0.4943,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dds_holddd_fit,model,18,3,14,1,1.2819,D10 D13 D5,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8,D9
+u3_s20_r50,overall,blend_dds_nz16,blend_holddd_nz16,18,18,0,0,-0.4595,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dds_nz16,model,18,17,0,1,-0.5463,D1 D10 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D11
+u3_s20_r50,overall,blend_dds_nz16,model_gain_w16,18,18,0,0,-0.4592,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dds_nz_fit,blend_dds_fit,18,0,0,18,0.0000,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3_s20_r50,overall,blend_dds_nz_fit,blend_holddd_nz_fit,18,18,0,0,-0.4696,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dds_nz_fit,model,18,18,0,0,-0.6048,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_dds_w16,model,18,17,0,1,-0.5515,D1 D10 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D11
+u3_s20_r50,overall,blend_ext_fit,blend_fit,18,16,0,2,-0.2353,D1 D10 D11 D12 D13 D15 D16 D17 D2 D3 D4 D5 D6 D7 D8 D9,,D14 D18
+u3_s20_r50,overall,blend_fit,ar_sel,18,18,0,0,-2.8684,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_fit,blend_hold_fit,18,18,0,0,-0.2219,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_fit,model,18,18,0,0,-0.3437,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_fit,model_gain_fit,18,18,0,0,-0.2333,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_hold_fit,model,18,18,0,0,-0.1219,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_holddd_fit,model,18,18,0,0,-0.1351,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_holddd_nz16,model,18,14,1,3,-0.0867,D1 D12 D13 D14 D15 D16 D18 D2 D3 D4 D5 D6 D7 D8,D11,D10 D17 D9
+u3_s20_r50,overall,blend_holddd_nz_fit,model,18,18,0,0,-0.1351,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_nz16,blend_hold_w16,18,17,0,1,-0.2131,D1 D10 D11 D12 D13 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D14
+u3_s20_r50,overall,blend_nz16,model,18,16,0,2,-0.2894,D1 D10 D12 D13 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D11 D14
+u3_s20_r50,overall,blend_nz16,model_gain_w16,18,17,1,0,-0.2023,D1 D10 D11 D12 D13 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,D14,
+u3_s20_r50,overall,blend_nz_fit,blend_fit,18,0,1,17,0.0108,,D10,D1 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3_s20_r50,overall,blend_nz_fit,model,18,18,0,0,-0.3330,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_w16,ar_sel,18,18,0,0,-2.8106,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,blend_w16,model,18,16,0,2,-0.2859,D1 D10 D12 D13 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D11 D14
+u3_s20_r50,overall,hold_dd,hold,18,18,0,0,-0.0976,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,model,hold,18,18,0,0,-9.8122,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,overall,model_gain_fit,model,18,17,0,1,-0.1105,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D8 D9,,D7
+u3_s20_r50,step1,ar_auto,model,18,14,2,2,-1.6290,D1 D10 D11 D13 D14 D16 D17 D18 D2 D4 D5 D6 D7 D9,D12 D8,D15 D3
+u3_s20_r50,step1,ar_dd,ar_sel,18,10,7,1,-0.4951,D1 D11 D13 D14 D15 D18 D2 D5 D6 D9,D10 D12 D16 D17 D4 D7 D8,D3
+u3_s20_r50,step1,ar_dd,model,18,14,2,2,-1.6290,D1 D10 D11 D13 D14 D16 D17 D18 D2 D4 D5 D6 D7 D9,D12 D8,D15 D3
+u3_s20_r50,step1,ar_ddk,ar_dd,18,11,4,3,-0.8342,D1 D11 D12 D15 D16 D17 D3 D4 D6 D7 D8,D13 D14 D18 D5,D10 D2 D9
+u3_s20_r50,step1,ar_dds,ar_dd,18,4,12,2,-0.4579,D10 D13 D14 D5,D1 D12 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8,D11 D9
+u3_s20_r50,step1,ar_dds,ar_sel,18,11,6,1,-0.9530,D1 D10 D11 D13 D14 D15 D18 D2 D5 D6 D9,D12 D16 D17 D4 D7 D8,D3
+u3_s20_r50,step1,ar_dds,model,18,14,2,2,-2.0869,D1 D10 D11 D13 D14 D16 D17 D18 D2 D4 D5 D6 D7 D9,D12 D8,D15 D3
+u3_s20_r50,step1,ar_dds_fq10,ar_dds,18,12,2,4,-0.3912,D1 D11 D12 D15 D16 D17 D18 D2 D4 D6 D7 D9,D10 D13,D14 D3 D5 D8
+u3_s20_r50,step1,ar_dds_fq25,ar_dds,18,11,3,4,-0.2317,D1 D11 D14 D15 D16 D17 D18 D2 D6 D7 D9,D13 D3 D8,D10 D12 D4 D5
+u3_s20_r50,step1,ar_dds_fq50,ar_dds,18,0,4,14,0.2563,,D12 D3 D4 D8,D1 D10 D11 D13 D14 D15 D16 D17 D18 D2 D5 D6 D7 D9
+u3_s20_r50,step1,ar_dds_nz,ar_dds,18,0,0,18,0.0000,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3_s20_r50,step1,ar_dds_nz16,ar_dds,18,3,1,14,-0.0573,D12 D17 D2,D18,D1 D10 D11 D13 D14 D15 D16 D3 D4 D5 D6 D7 D8 D9
+u3_s20_r50,step1,ar_ext,ar_sel,18,17,0,1,-1.1777,D1 D10 D11 D12 D13 D14 D15 D16 D17 D2 D3 D4 D5 D6 D7 D8 D9,,D18
+u3_s20_r50,step1,ar_fix,ar_sel,18,3,0,15,-0.1698,D10 D13 D5,,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9
+u3_s20_r50,step1,ar_pad_g100,ar_sel,18,0,18,0,18.5303,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3_s20_r50,step1,ar_pad_g90,ar_sel,18,0,18,0,10.5178,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3_s20_r50,step1,ar_pad_g99,ar_sel,18,0,18,0,14.5090,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3_s20_r50,step1,ar_sel,model,18,13,4,1,-1.1339,D1 D10 D11 D13 D14 D16 D17 D18 D2 D4 D5 D7 D9,D12 D15 D6 D8,D3
+u3_s20_r50,step1,ar_sel_nz,ar_sel,18,0,1,17,0.1428,,D10,D1 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3_s20_r50,step1,ar_sel_nz16,ar_sel,18,1,1,16,0.0890,D5,D13,D1 D10 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9
+u3_s20_r50,step1,ar_sel_s,ar_sel,18,2,9,7,0.0015,D10 D13,D1 D12 D15 D2 D3 D4 D6 D7 D8,D11 D14 D16 D17 D18 D5 D9
+u3_s20_r50,step1,ar_vp,ar_pad_g100,18,18,0,0,-19.4087,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,ar_vp,ar_sel,18,14,0,4,-0.8784,D1 D11 D12 D14 D15 D16 D17 D2 D3 D4 D6 D7 D8 D9,,D10 D13 D18 D5
+u3_s20_r50,step1,blend_ar_hold_fit,model,18,13,4,1,-1.1372,D1 D10 D11 D13 D14 D16 D17 D18 D2 D4 D5 D7 D9,D12 D15 D6 D8,D3
+u3_s20_r50,step1,blend_auto_fit,ar_auto,18,18,0,0,-1.5632,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_auto_fit,model,18,18,0,0,-3.1922,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_auto_w16,ar_auto,18,16,0,2,-1.4995,D1 D10 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9,,D13 D5
+u3_s20_r50,step1,blend_auto_w16,model,18,18,0,0,-3.1284,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dd_fit,ar_dd,18,18,0,0,-1.5632,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dd_fit,blend_fit,18,10,7,1,-0.3433,D1 D11 D13 D14 D15 D18 D2 D5 D6 D9,D10 D12 D16 D17 D4 D7 D8,D3
+u3_s20_r50,step1,blend_dd_fit,model,18,18,0,0,-3.1922,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dd_w16,ar_dd,18,16,0,2,-1.4995,D1 D10 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9,,D13 D5
+u3_s20_r50,step1,blend_dd_w16,model,18,18,0,0,-3.1284,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dds_fit,ar_dds,18,17,0,1,-1.5042,D1 D10 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D13
+u3_s20_r50,step1,blend_dds_fit,blend_dd_fit,18,7,6,5,-0.3990,D10 D12 D13 D14 D3 D5 D8,D1 D16 D17 D18 D6 D7,D11 D15 D2 D4 D9
+u3_s20_r50,step1,blend_dds_fit,blend_fit,18,11,6,1,-0.7423,D1 D10 D11 D13 D14 D15 D18 D2 D5 D6 D9,D12 D16 D17 D4 D7 D8,D3
+u3_s20_r50,step1,blend_dds_fit,blend_hold_fit,18,18,0,0,-2.9627,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dds_fit,blend_holddd_fit,18,18,0,0,-2.8828,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dds_fit,model,18,18,0,0,-3.5911,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dds_fit,model_gain_fit,18,18,0,0,-3.5304,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dds_holddd_fit,model,18,14,2,2,-2.0869,D1 D10 D11 D13 D14 D16 D17 D18 D2 D4 D5 D6 D7 D9,D12 D8,D15 D3
+u3_s20_r50,step1,blend_dds_nz16,blend_holddd_nz16,18,18,0,0,-2.8795,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dds_nz16,model,18,18,0,0,-3.5583,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dds_nz16,model_gain_w16,18,18,0,0,-3.5266,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dds_nz_fit,blend_dds_fit,18,0,0,18,0.0000,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3_s20_r50,step1,blend_dds_nz_fit,blend_holddd_nz_fit,18,18,0,0,-2.8828,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dds_nz_fit,model,18,18,0,0,-3.5911,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_dds_w16,model,18,18,0,0,-3.5273,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_ext_fit,blend_fit,18,17,0,1,-0.7800,D1 D10 D11 D12 D13 D14 D15 D16 D17 D2 D3 D4 D5 D6 D7 D8 D9,,D18
+u3_s20_r50,step1,blend_fit,ar_sel,18,18,0,0,-1.7149,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_fit,blend_hold_fit,18,18,0,0,-2.2204,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_fit,model,18,18,0,0,-2.8488,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_fit,model_gain_fit,18,18,0,0,-2.7881,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_hold_fit,model,18,18,0,0,-0.6284,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_holddd_fit,model,18,18,0,0,-0.7084,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_holddd_nz16,model,18,16,0,2,-0.6788,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D10 D13
+u3_s20_r50,step1,blend_holddd_nz_fit,model,18,18,0,0,-0.7084,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_nz16,blend_hold_w16,18,18,0,0,-2.1081,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_nz16,model,18,18,0,0,-2.7071,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_nz16,model_gain_w16,18,18,0,0,-2.6754,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_nz_fit,blend_fit,18,0,1,17,0.1012,,D10,D1 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3_s20_r50,step1,blend_nz_fit,model,18,18,0,0,-2.7477,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_w16,ar_sel,18,18,0,0,-1.6463,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,blend_w16,model,18,18,0,0,-2.7802,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,hold_dd,hold,18,17,1,0,-0.2952,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D8 D9,D7,
+u3_s20_r50,step1,model,hold,18,18,0,0,-9.2780,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3_s20_r50,step1,model_gain_fit,model,18,12,2,4,-0.0607,D1 D10 D12 D13 D15 D2 D3 D4 D5 D6 D7 D8,D16 D17,D11 D14 D18 D9
+u3b_s20_r50,overall,ar_auto,model,18,4,13,1,1.1582,D10 D13 D2 D9,D1 D11 D12 D14 D15 D16 D17 D18 D3 D4 D6 D7 D8,D5
+u3b_s20_r50,overall,ar_dd,ar_sel,18,15,1,2,-0.8140,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9,D10,D13 D5
+u3b_s20_r50,overall,ar_dd,model,18,4,13,1,1.1582,D10 D13 D2 D9,D1 D11 D12 D14 D15 D16 D17 D18 D3 D4 D6 D7 D8,D5
+u3b_s20_r50,overall,ar_ddk,ar_dd,18,1,13,4,0.1522,D3,D1 D11 D12 D14 D15 D16 D17 D18 D2 D4 D6 D7 D9,D10 D13 D5 D8
+u3b_s20_r50,overall,ar_dds,ar_dd,18,11,3,4,-0.3893,D10 D11 D13 D14 D16 D17 D18 D2 D5 D6 D9,D12 D3 D8,D1 D15 D4 D7
+u3b_s20_r50,overall,ar_dds,ar_sel,18,18,0,0,-1.2033,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,ar_dds,model,18,5,12,1,0.7689,D10 D13 D2 D5 D9,D1 D11 D12 D15 D16 D17 D18 D3 D4 D6 D7 D8,D14
+u3b_s20_r50,overall,ar_dds_fq10,ar_dds,18,0,13,5,0.0612,,D1 D10 D11 D13 D14 D15 D17 D18 D2 D5 D6 D7 D9,D12 D16 D3 D4 D8
+u3b_s20_r50,overall,ar_dds_fq25,ar_dds,18,0,15,3,0.0413,,D1 D10 D11 D13 D14 D15 D17 D18 D2 D3 D5 D6 D7 D8 D9,D12 D16 D4
+u3b_s20_r50,overall,ar_dds_fq50,ar_dds,18,0,4,14,0.0325,,D12 D3 D4 D8,D1 D10 D11 D13 D14 D15 D16 D17 D18 D2 D5 D6 D7 D9
+u3b_s20_r50,overall,ar_dds_nz,ar_dds,18,0,0,18,0.0000,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3b_s20_r50,overall,ar_dds_nz16,ar_dds,18,0,4,14,0.0216,,D17 D18 D2 D5,D1 D10 D11 D12 D13 D14 D15 D16 D3 D4 D6 D7 D8 D9
+u3b_s20_r50,overall,ar_ext,ar_sel,18,10,0,8,-0.7961,D1 D12 D15 D17 D2 D3 D4 D6 D7 D8,,D10 D11 D13 D14 D16 D18 D5 D9
+u3b_s20_r50,overall,ar_fix,ar_sel,18,0,0,18,0.0900,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3b_s20_r50,overall,ar_pad_g100,ar_sel,18,0,9,9,inf,,D11 D12 D15 D16 D17 D3 D4 D7 D8,D1 D10 D13 D14 D18 D2 D5 D6 D9
+u3b_s20_r50,overall,ar_pad_g90,ar_sel,18,0,18,0,inf,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3b_s20_r50,overall,ar_pad_g99,ar_sel,18,0,9,9,inf,,D11 D12 D15 D16 D17 D3 D4 D7 D8,D1 D10 D13 D14 D18 D2 D5 D6 D9
+u3b_s20_r50,overall,ar_sel,model,18,2,13,3,1.9722,D10 D13,D1 D11 D12 D14 D15 D16 D17 D18 D3 D4 D6 D7 D8,D2 D5 D9
+u3b_s20_r50,overall,ar_sel_nz,ar_sel,18,0,0,18,0.0140,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3b_s20_r50,overall,ar_sel_nz16,ar_sel,18,0,0,18,0.0136,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3b_s20_r50,overall,ar_sel_s,ar_sel,18,13,3,2,-0.2029,D1 D10 D11 D13 D14 D16 D17 D18 D2 D5 D6 D7 D9,D12 D3 D8,D15 D4
+u3b_s20_r50,overall,ar_vp,ar_pad_g100,18,9,0,9,-inf,D11 D12 D15 D16 D17 D3 D4 D7 D8,,D1 D10 D13 D14 D18 D2 D5 D6 D9
+u3b_s20_r50,overall,ar_vp,ar_sel,18,9,4,5,-0.5941,D1 D12 D15 D17 D3 D4 D6 D7 D8,D14 D18 D5 D9,D10 D11 D13 D16 D2
+u3b_s20_r50,overall,blend_ar_hold_fit,model,18,3,13,2,1.8741,D10 D13 D5,D1 D11 D12 D14 D15 D16 D17 D18 D3 D4 D6 D7 D8,D2 D9
+u3b_s20_r50,overall,blend_auto_fit,ar_auto,18,18,0,0,-1.9716,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_auto_fit,model,18,18,0,0,-0.8135,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_auto_w16,ar_auto,18,18,0,0,-1.9035,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_auto_w16,model,18,18,0,0,-0.7453,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dd_fit,ar_dd,18,18,0,0,-1.9716,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dd_fit,blend_fit,18,15,1,2,-0.1510,D1 D11 D12 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,D10,D13 D14
+u3b_s20_r50,overall,blend_dd_fit,model,18,18,0,0,-0.8135,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dd_w16,ar_dd,18,18,0,0,-1.9035,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dd_w16,model,18,18,0,0,-0.7453,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_fit,ar_dds,18,18,0,0,-1.7803,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_fit,blend_dd_fit,18,10,4,4,-0.1980,D10 D13 D14 D16 D17 D18 D2 D3 D5 D9,D1 D15 D4 D7,D11 D12 D6 D8
+u3b_s20_r50,overall,blend_dds_fit,blend_fit,18,18,0,0,-0.3489,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_fit,blend_hold_fit,18,18,0,0,-0.9873,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_fit,blend_holddd_fit,18,18,0,0,-0.9852,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_fit,model,18,18,0,0,-1.0114,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_fit,model_gain_fit,18,18,0,0,-0.9154,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_holddd_fit,model,18,5,11,2,0.7294,D10 D13 D2 D5 D9,D1 D11 D12 D15 D16 D17 D3 D4 D6 D7 D8,D14 D18
+u3b_s20_r50,overall,blend_dds_nz16,blend_holddd_nz16,18,18,0,0,-0.9476,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_nz16,model,18,18,0,0,-0.9512,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_nz16,model_gain_w16,18,18,0,0,-0.8766,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_nz_fit,blend_dds_fit,18,0,0,18,0.0000,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3b_s20_r50,overall,blend_dds_nz_fit,blend_holddd_nz_fit,18,18,0,0,-0.9852,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_nz_fit,model,18,18,0,0,-1.0114,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_dds_w16,model,18,18,0,0,-0.9607,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_ext_fit,blend_fit,18,16,0,2,-0.2745,D1 D10 D12 D13 D14 D15 D16 D17 D2 D3 D4 D5 D6 D7 D8 D9,,D11 D18
+u3b_s20_r50,overall,blend_fit,ar_sel,18,18,0,0,-2.6347,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_fit,blend_hold_fit,18,18,0,0,-0.6383,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_fit,model,18,18,0,0,-0.6625,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_fit,model_gain_fit,18,17,1,0,-0.5665,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D4 D5 D6 D7 D8 D9,D3,
+u3b_s20_r50,overall,blend_hold_fit,model,18,18,0,0,-0.0242,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_holddd_fit,model,18,18,0,0,-0.0262,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_holddd_nz16,model,18,7,3,8,-0.0036,D1 D14 D16 D18 D2 D4 D8,D12 D6 D9,D10 D11 D13 D15 D17 D3 D5 D7
+u3b_s20_r50,overall,blend_holddd_nz_fit,model,18,18,0,0,-0.0262,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_nz16,blend_hold_w16,18,17,0,1,-0.5672,D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D1
+u3b_s20_r50,overall,blend_nz16,model,18,17,0,1,-0.5700,D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D1
+u3b_s20_r50,overall,blend_nz16,model_gain_w16,18,15,1,2,-0.4954,D10 D11 D12 D13 D15 D16 D17 D18 D2 D4 D5 D6 D7 D8 D9,D3,D1 D14
+u3b_s20_r50,overall,blend_nz_fit,blend_fit,18,0,1,17,0.0360,,D10,D1 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3b_s20_r50,overall,blend_nz_fit,model,18,18,0,0,-0.6265,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_w16,ar_sel,18,18,0,0,-2.5560,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,blend_w16,model,18,17,0,1,-0.5839,D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D1
+u3b_s20_r50,overall,hold_dd,hold,18,18,0,0,-0.0976,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,model,hold,18,18,0,0,-9.2597,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,overall,model_gain_fit,model,18,18,0,0,-0.0961,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,ar_auto,model,18,13,4,1,-2.3248,D1 D10 D11 D13 D14 D16 D17 D18 D2 D5 D6 D7 D9,D12 D15 D3 D8,D4
+u3b_s20_r50,step1,ar_dd,ar_sel,18,10,7,1,-0.4951,D1 D11 D13 D14 D15 D18 D2 D5 D6 D9,D10 D12 D16 D17 D4 D7 D8,D3
+u3b_s20_r50,step1,ar_dd,model,18,13,4,1,-2.3248,D1 D10 D11 D13 D14 D16 D17 D18 D2 D5 D6 D7 D9,D12 D15 D3 D8,D4
+u3b_s20_r50,step1,ar_ddk,ar_dd,18,11,4,3,-0.8342,D1 D11 D12 D15 D16 D17 D3 D4 D6 D7 D8,D13 D14 D18 D5,D10 D2 D9
+u3b_s20_r50,step1,ar_dds,ar_dd,18,4,12,2,-0.4579,D10 D13 D14 D5,D1 D12 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8,D11 D9
+u3b_s20_r50,step1,ar_dds,ar_sel,18,11,6,1,-0.9530,D1 D10 D11 D13 D14 D15 D18 D2 D5 D6 D9,D12 D16 D17 D4 D7 D8,D3
+u3b_s20_r50,step1,ar_dds,model,18,13,4,1,-2.7827,D1 D10 D11 D13 D14 D16 D17 D18 D2 D5 D6 D7 D9,D12 D15 D3 D8,D4
+u3b_s20_r50,step1,ar_dds_fq10,ar_dds,18,12,2,4,-0.3912,D1 D11 D12 D15 D16 D17 D18 D2 D4 D6 D7 D9,D10 D13,D14 D3 D5 D8
+u3b_s20_r50,step1,ar_dds_fq25,ar_dds,18,11,3,4,-0.2317,D1 D11 D14 D15 D16 D17 D18 D2 D6 D7 D9,D13 D3 D8,D10 D12 D4 D5
+u3b_s20_r50,step1,ar_dds_fq50,ar_dds,18,0,4,14,0.2563,,D12 D3 D4 D8,D1 D10 D11 D13 D14 D15 D16 D17 D18 D2 D5 D6 D7 D9
+u3b_s20_r50,step1,ar_dds_nz,ar_dds,18,0,0,18,0.0000,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3b_s20_r50,step1,ar_dds_nz16,ar_dds,18,3,1,14,-0.0573,D12 D17 D2,D18,D1 D10 D11 D13 D14 D15 D16 D3 D4 D5 D6 D7 D8 D9
+u3b_s20_r50,step1,ar_ext,ar_sel,18,17,0,1,-1.1777,D1 D10 D11 D12 D13 D14 D15 D16 D17 D2 D3 D4 D5 D6 D7 D8 D9,,D18
+u3b_s20_r50,step1,ar_fix,ar_sel,18,3,0,15,-0.1698,D10 D13 D5,,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9
+u3b_s20_r50,step1,ar_pad_g100,ar_sel,18,0,18,0,18.5303,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3b_s20_r50,step1,ar_pad_g90,ar_sel,18,0,18,0,10.5178,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3b_s20_r50,step1,ar_pad_g99,ar_sel,18,0,18,0,14.5090,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,
+u3b_s20_r50,step1,ar_sel,model,18,13,4,1,-1.8297,D1 D10 D11 D13 D14 D16 D17 D18 D2 D4 D5 D7 D9,D12 D15 D3 D8,D6
+u3b_s20_r50,step1,ar_sel_nz,ar_sel,18,0,1,17,0.1428,,D10,D1 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3b_s20_r50,step1,ar_sel_nz16,ar_sel,18,1,1,16,0.0890,D5,D13,D1 D10 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9
+u3b_s20_r50,step1,ar_sel_s,ar_sel,18,2,9,7,0.0015,D10 D13,D1 D12 D15 D2 D3 D4 D6 D7 D8,D11 D14 D16 D17 D18 D5 D9
+u3b_s20_r50,step1,ar_vp,ar_pad_g100,18,18,0,0,-19.4087,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,ar_vp,ar_sel,18,14,0,4,-0.8784,D1 D11 D12 D14 D15 D16 D17 D2 D3 D4 D6 D7 D8 D9,,D10 D13 D18 D5
+u3b_s20_r50,step1,blend_ar_hold_fit,model,18,13,4,1,-1.8330,D1 D10 D11 D13 D14 D16 D17 D18 D2 D4 D5 D7 D9,D12 D15 D3 D8,D6
+u3b_s20_r50,step1,blend_auto_fit,ar_auto,18,17,0,1,-1.6564,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9,,D5
+u3b_s20_r50,step1,blend_auto_fit,model,18,18,0,0,-3.9812,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_auto_w16,ar_auto,18,15,0,3,-1.5910,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9,,D10 D13 D5
+u3b_s20_r50,step1,blend_auto_w16,model,18,18,0,0,-3.9158,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dd_fit,ar_dd,18,17,0,1,-1.6564,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9,,D5
+u3b_s20_r50,step1,blend_dd_fit,blend_fit,18,10,6,2,-0.3312,D1 D11 D13 D14 D15 D18 D2 D5 D6 D9,D10 D16 D17 D4 D7 D8,D12 D3
+u3b_s20_r50,step1,blend_dd_fit,model,18,18,0,0,-3.9812,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dd_w16,ar_dd,18,15,0,3,-1.5910,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9,,D10 D13 D5
+u3b_s20_r50,step1,blend_dd_w16,model,18,18,0,0,-3.9158,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dds_fit,ar_dds,18,15,0,3,-1.6540,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9,,D10 D13 D5
+u3b_s20_r50,step1,blend_dds_fit,blend_dd_fit,18,7,8,3,-0.4555,D10 D12 D13 D14 D3 D5 D8,D1 D16 D17 D18 D2 D4 D6 D7,D11 D15 D9
+u3b_s20_r50,step1,blend_dds_fit,blend_fit,18,11,5,2,-0.7867,D1 D10 D11 D13 D14 D15 D18 D2 D5 D6 D9,D16 D17 D4 D7 D8,D12 D3
+u3b_s20_r50,step1,blend_dds_fit,blend_hold_fit,18,18,0,0,-4.1290,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dds_fit,blend_holddd_fit,18,18,0,0,-4.1197,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dds_fit,model,18,18,0,0,-4.4367,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dds_fit,model_gain_fit,18,18,0,0,-4.1608,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dds_holddd_fit,model,18,13,4,1,-2.7827,D1 D10 D11 D13 D14 D16 D17 D18 D2 D5 D6 D7 D9,D12 D15 D3 D8,D4
+u3b_s20_r50,step1,blend_dds_nz16,blend_holddd_nz16,18,18,0,0,-4.1229,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dds_nz16,model,18,18,0,0,-4.4201,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dds_nz16,model_gain_w16,18,18,0,0,-4.1646,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dds_nz_fit,blend_dds_fit,18,0,0,18,0.0000,,,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3b_s20_r50,step1,blend_dds_nz_fit,blend_holddd_nz_fit,18,18,0,0,-4.1197,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dds_nz_fit,model,18,18,0,0,-4.4367,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_dds_w16,model,18,18,0,0,-4.3799,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_ext_fit,blend_fit,18,17,0,1,-0.8298,D1 D10 D11 D12 D13 D14 D15 D16 D17 D2 D3 D4 D5 D6 D7 D8 D9,,D18
+u3b_s20_r50,step1,blend_fit,ar_sel,18,18,0,0,-1.8203,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_fit,blend_hold_fit,18,18,0,0,-3.3423,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_fit,model,18,18,0,0,-3.6500,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_fit,model_gain_fit,18,18,0,0,-3.3741,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_hold_fit,model,18,15,0,3,-0.3077,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D5 D7 D8 D9,,D10 D13 D6
+u3b_s20_r50,step1,blend_holddd_fit,model,18,15,0,3,-0.3170,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D5 D7 D8 D9,,D10 D13 D6
+u3b_s20_r50,step1,blend_holddd_nz16,model,18,14,0,4,-0.2973,D1 D11 D12 D14 D16 D17 D18 D2 D3 D4 D6 D7 D8 D9,,D10 D13 D15 D5
+u3b_s20_r50,step1,blend_holddd_nz_fit,model,18,15,0,3,-0.3170,D1 D11 D12 D14 D15 D16 D17 D18 D2 D3 D4 D5 D7 D8 D9,,D10 D13 D6
+u3b_s20_r50,step1,blend_nz16,blend_hold_w16,18,18,0,0,-3.2184,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_nz16,model,18,18,0,0,-3.5058,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_nz16,model_gain_w16,18,18,0,0,-3.2503,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_nz_fit,blend_fit,18,0,1,17,0.1414,,D10,D1 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9
+u3b_s20_r50,step1,blend_nz_fit,model,18,18,0,0,-3.5086,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,blend_w16,ar_sel,18,17,0,1,-1.7718,D1 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,D10
+u3b_s20_r50,step1,blend_w16,model,18,18,0,0,-3.6015,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,hold_dd,hold,18,17,1,0,-0.2952,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D8 D9,D7,
+u3b_s20_r50,step1,model,hold,18,18,0,0,-8.5823,D1 D10 D11 D12 D13 D14 D15 D16 D17 D18 D2 D3 D4 D5 D6 D7 D8 D9,,
+u3b_s20_r50,step1,model_gain_fit,model,18,14,1,3,-0.2759,D1 D10 D11 D12 D13 D14 D15 D18 D2 D3 D5 D6 D7 D8,D17,D16 D4 D9
