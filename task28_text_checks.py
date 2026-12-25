@@ -1,10 +1,10 @@
-"""Task 28, item 4, updated in Task 37 and Task 37b: static checks of version 7.1 of the letter (no LaTeX is installed on this machine, so nothing is compiled).
+"""Task 28, item 4, updated in Tasks 37, 37b and 37c: static checks of version 7.2 of the letter (no LaTeX is installed on this machine, so nothing is compiled).
 
     python task28_text_checks.py
 
 Reads (never modifies): paper/body_v6.tex, paper/table_wifo_v6.tex, paper/table_wifo2_v6.tex, paper/main_v6.tex, paper/main_review_v6.tex, paper/refs.bib,
 paper/refs_v6.bib, paper/figs/*.pdf, paper/backup_before_task28/ (old title and running head, old file names).
-Writes: results/task28_text_checks_v7_1.csv  (check_id, check, status, detail); status is pass, fail or info (information that is not a pass/fail criterion).
+Writes: results/task28_text_checks_v7_2.csv  (check_id, check, status, detail); status is pass, fail or info (information that is not a pass/fail criterion).
 The file is not overwritten: the script stops if it exists with other content.
 """
 import csv
@@ -15,7 +15,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = os.path.join(HERE, "paper")
-OUT = os.path.join(HERE, "results", "task28_text_checks_v7_1.csv")
+OUT = os.path.join(HERE, "results", "task28_text_checks_v7_2.csv")
 
 
 def rd(name, base=P):
