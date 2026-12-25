@@ -1,4 +1,4 @@
-"""Task 28 (extended in Task 33 and Task 37), items 2 and 3: audit of every number, count, range and set name in version 7.0 of the letter (paper/body_v6.tex, abstract to
+"""Task 28 (extended in Task 33, Task 37 and Task 37b), items 2 and 3: audit of every number, count, range and set name in version 7.1 of the letter (paper/body_v6.tex, abstract to
 acknowledgment, and the captions of paper/table_wifo_v6.tex and paper/table_wifo2_v6.tex), and the four statements of item 3.
 
     python task28_audit.py            # --dry: compute and print, write nothing; --show: print every row
@@ -6,10 +6,10 @@ acknowledgment, and the captions of paper/table_wifo_v6.tex and paper/table_wifo
 Reads (never modifies): paper/body_v6.tex, paper/table_wifo_v6.tex, paper/table_wifo2_v6.tex, results/task27_{counts,pairs,distribution,autocorr}.csv,
 results/task27_table_wifo{,2}_v6_values.csv, results/task27_fig_{gap_vs_hold,per_step}_values.csv, results/kaggle_task25_{cells,diffs,rate,rate_diffs,rate_steps,sgcs,gains,roots,
 gram_diag,nz_choices,orders,weights,sets,steps,ext_orders}.csv, results/task34_vp_{rate,rate_diffs,sgcs}.csv, results/task36_{nmse,diffs,antenna_copies}.csv, results/task38_{nmse,nmse_diffs}.csv,
-results/task37_numbers.csv, results/final_text_audit_v5_1.csv (claims unchanged from version 5.1), results/final_text_audit_v6_5.csv (for the column change_vs_v6_5),
+results/task37_numbers.csv, results/final_text_audit_v5_1.csv (claims unchanged from version 5.1), results/final_text_audit_v7_0.csv (for the column change_vs_v7_0),
 kaggle/task25_outputs.zip (meta of the 78 unit files and the per-sample errors).
-Writes: results/final_text_audit_v7_0.csv        one row per claim: id, location, sentence, claim, kind, value_in_text, value_from_files, source, match, origin, note, change_vs_v6_5
-        results/task28_statements_v7_0.csv       evidence for the four statements (a) to (d)
+Writes: results/final_text_audit_v7_1.csv        one row per claim: id, location, sentence, claim, kind, value_in_text, value_from_files, source, match, origin, note, change_vs_v7_0
+        results/task28_statements_v7_1.csv       evidence for the four statements (a) to (d)
 Neither file is overwritten: the script stops if one exists with other content. The text is not edited.
 
 Rules. NMSE in dB on the test half; better / tied / worse are the verdicts of the project's bootstrap rule (wider of the paired and the circular-block 95 % interval, 2,000
@@ -22,6 +22,10 @@ AR-N = ar_dds_nz; the unit files hold per-sample errors of ar_dds_nz and ar_dds,
 (rates exist for ar_dds only) of AR-N is read from the ar_dds rows.
 Version 7.0 (Task 37): many numbers were first computed by task37_numbers.py (results/task37_numbers.csv, keys). For every claim that names such a KEY, this script computes the
 value a second time from the underlying files with its own code and requires text, second computation and KEY to print identically; the row says so in value_from_files.
+Version 7.1 (Task 37b): seven wordings of version 7.0 were softened (abstract; IV-B "per set and setting"; IV-C "50 to 90%"; IV-D "better ... in three of the 10 cases" and "a complex gain common
+to the antennas, which matters little for precoding"; Conclusion "mostly gone" and "mainly"). The one new number, "50 to 90%", is computed in row R3-08e: for each of the eight measured cells (groups u1_*,
+released inputs) 100 x (step-1 NMSE of WiFo-2 minus that of Ctrl) / (step-1 NMSE of WiFo-2 minus that of Blend-N), in dB, from the pooled values (task27_distribution.csv, 6 decimals) and a second time
+from the per-sample errors of the unit files at full precision; the smallest and the largest, rounded half up to whole percent, must print 50 and 90. The column change_vs_v7_0 compares with the audit of 7.0.
 The rows about other papers are "external" (source of v7_0_changes.txt in the note), never "match". The measured sets RM_070703 (RMC8) and RM_070704 (RMC9) are single-antenna links stored
 as four identical antennas (Task 36); they are left out of every multi-user rate claim.
 """
@@ -42,9 +46,9 @@ sys.path.insert(0, HERE)
 import task15b_core as t15          # noqa: E402  (bootstrap indices and the verdict rule, for the second computations that need a verdict)
 
 R, P = "results", "paper"
-OUT = os.path.join(R, "final_text_audit_v7_0.csv")          # Task 37: version 7.0 of the text; the files of Tasks 28 to 33 are kept as they are
-OUT_PREV = os.path.join(R, "final_text_audit_v6_5.csv")
-OUT_ST = os.path.join(R, "task28_statements_v7_0.csv")
+OUT = os.path.join(R, "final_text_audit_v7_1.csv")          # Task 37b: version 7.1 of the text; the files of Tasks 28 to 37 are kept as they are
+OUT_PREV = os.path.join(R, "final_text_audit_v7_0.csv")
+OUT_ST = os.path.join(R, "task28_statements_v7_1.csv")
 ZIP = os.path.join("kaggle", "task25_outputs.zip")
 
 
@@ -494,14 +498,37 @@ add("ABS-05", "WiFo-2 is mostly ahead at 10~dB and always on both measured sets"
     (s10["better"], s10["tied"], s10["worse"]) == (1, 2, 11) and mc["worse"] == 8 and mco["worse"] == 8 and vcount(man_)["worse"] == 8 and t36_vp_av["worse"] == 8 and t36_an_av["worse"] == 8
     and kd("measured.released.step1.vp_minus_wifo2")["worse"] == 8 and kd("measured.released.step1.arn_minus_wifo2")["worse"] == 8,
     "'mostly' = 11 of 14 at 10 dB, with the exceptions of 1 better and 2 tied; 'always on both measured sets' = all 8 cases, as released and with the copies averaged; the comparison is with VP (the subject of the abstract's sentence)", "recomputed")
+# Version 7.1: the share of the step-1 gain of Blend-N over WiFo-2 that Ctrl reaches, in each of the eight measured cells (released inputs), 100 x (WiFo-2 - Ctrl) / (WiFo-2 - Blend-N) in dB.
+# Primary: the pooled values of task27_distribution.csv (6 decimals); second computation: the pooled values from the per-sample errors of the unit files (float64).
+def _unit_pooled(unit, method):
+    a_ = np.load(io.BytesIO(zf.read(f"task25/units/{unit}.npz")), allow_pickle=False)
+    return float(10 * np.log10((np.asarray(a_["e1." + method], np.float64) / np.asarray(a_["pow1"], np.float64)).mean()))
+
+
+SHARE, SHARE2, _SH_VALS = {}, {}, {}
+for _u in UNITS.itertuples():
+    if _u.group in U1 and PAPER[_u.set] in MEASURED:
+        _m, _c, _b = (pooled(_u.group, _u.set, k, "step1") for k in ("model", "blend_holddd_nz_fit", "blend_dds_nz_fit"))
+        _m2, _c2, _b2 = (_unit_pooled(_u.unit, k) for k in ("model", "blend_holddd_nz_fit", "blend_dds_nz_fit"))
+        SHARE[_u.unit], SHARE2[_u.unit] = 100 * (_m - _c) / (_m - _b), 100 * (_m2 - _c2) / (_m2 - _b2)
+        _SH_VALS[_u.unit] = (_m, _c, _b)
+_share, _share2 = pd.Series(SHARE), pd.Series(SHARE2)
+_share_pooled = 100 * sum(v[0] - v[1] for v in _SH_VALS.values()) / sum(v[0] - v[2] for v in _SH_VALS.values())
+# the Gain control (WiFo-2 times one fitted real gain per step) on the same cells, in the same units: its share of the Blend-N gain (information for the note of R3-08e)
+_GSH = {u_.unit: 100 * (_SH_VALS[u_.unit][0] - pooled(u_.group, u_.set, "model_gain_fit", "step1")) / (_SH_VALS[u_.unit][0] - _SH_VALS[u_.unit][2]) for u_ in UNITS.itertuples() if u_.unit in _SH_VALS}
+_gsh_rm03 = [v for k_, v in _GSH.items() if "RM_070703" in k_]
+_gsh_rm04 = [v for k_, v in _GSH.items() if "RM_070704" in k_]
 bl = Pq("blend_dds_nz_fit", "model", "step1", U1)
 bc = vcount(bl)
 _bcm = Pq("blend_dds_nz_fit", "blend_holddd_nz_fit", "step1", U1)
 _bcm = _bcm[_bcm.name.isin(MEASURED)]
-add("ABS-06", "Blending with a noise-aware predictor helps; on measured sets controls show the gain is denoising", "qualitative", "Blend-N helps; on measured sets the gain is denoising",
-    f"Blend-N better than WiFo-2 at step 1 in {bc['better']} of 28 cases (ties {bc['tied']}, worse {bc['worse']}); on the measured sets Blend-N leads Ctrl by at most {_bcm.a_minus_b_db.abs().max():.4f} dB (Ctrl = a denoised hold, no extrapolation), "
-    f"which is the range of the rows R3-06 to R3-08",
-    bl.attrs["src"], bc["better"] == 26 and bc["worse"] == 0 and fmt(_bcm.a_minus_b_db.abs().max(), 2) == "0.18", "see rows R3-06 to R3-08 and R3-04/R3-05 (the other sets)", "recomputed")
+add("ABS-06", "Blending with a noise-aware predictor helps; on measured sets its gain is mostly denoising", "qualitative", "Blend-N helps; on measured sets most of its gain is denoising (Ctrl, a denoised hold)",
+    f"Blend-N better than WiFo-2 at step 1 in {bc['better']} of 28 cases (ties {bc['tied']}, worse {bc['worse']}); on the eight measured cells Ctrl reaches {_share.min():.2f} to {_share.max():.2f}% of the step-1 gain of Blend-N over WiFo-2 "
+    f"({_share_pooled:.1f}% pooled over the eight cells; more than half in {int((_share > 50).sum())} of 8 cells, and {_share.idxmin()} at {_share.min():.2f}%; Ctrl = the last sample after the delay-domain scaling, no extrapolation); Blend-N leads Ctrl by at most {_bcm.a_minus_b_db.abs().max():.4f} dB; "
+    f"rows R3-06 to R3-08e",
+    bl.attrs["src"] + "; task27_distribution.csv (pooled_db, step 1)", "match (qualitative)" if (bc["better"] == 26 and bc["worse"] == 0 and fmt(_bcm.a_minus_b_db.abs().max(), 2) == "0.18" and _share_pooled > 50 and fmt(_share.min(), 0) == "50") else "mismatch",
+    f"rule used for 'mostly': Ctrl reaches more than half of the gain of Blend-N pooled over the eight measured cells ({_share_pooled:.1f}%) and, rounded to whole percent, at least 50% in every cell. In one cell the unrounded share is {_share.min():.2f}%, just under half "
+    f"({_share.idxmin()}); 7 of the 8 cells are above 50%. The sentence says 'on measured sets' (the two single-antenna sets) and 'its gain' = the gain of Blend-N over WiFo-2 at step 1", "recomputed (changed in 7.1)")
 external("INT-02b", "although the first preprint of \\cite{wifo2} (arXiv:2511.22222v1) has it ahead of WiFo-2 on a ray-traced set at 20~dB",
          "the first preprint of WiFo-2 has PAD ahead of WiFo-2 on a ray-traced set at 20 dB", "arXiv:2511.22222v1, Table 5 (high masking ratio, 20 dB), time-domain prediction, the SionnaRT set (RTC3 here): PAD -20.145 dB, WiFo-2 -19.016 dB; "
          "in Table 4 of the same preprint (low ratio, 10 dB) WiFo-2 is ahead of PAD (source: v7_0_changes.txt, item B2)", "statement about another paper; not derivable from results/", "new in version 7.0 (B2)")
@@ -891,9 +918,9 @@ rng("R2-F6f", "falls by 0.16 to 0.93~dB on RMC8, RMC9 and RTC3", "0.16", "0.93",
 second_range(_ntk[_ntk.set.isin(_lowrank)].d, "task38_nmse.csv (vp_tk_step1_db - ar_vp_step1_db)")
 if not bool((_lr.a_minus_b_db < 0).all()):
     ROWS[-1]["match"] = "mismatch"
-add("R2-F6g", "with their number chosen per set on noisy data", "design", "the number of singular values is chosen per cell (set and setting) on the noisy future of the selection half",
+add("R2-F6g", "with their number chosen per set and setting on noisy data", "design", "the number of singular values is chosen per cell (set and setting) on the noisy future of the selection half",
     f"task38_nmse.csv chosen_rank: one rank per unit, between {int(t38n.chosen_rank.min())} and {int(t38n.chosen_rank.max())}; ranks per cell L - 1 = {sorted(set(t38n.ranks))}; task38_vp_rank.py docstring: 'One rank per cell is chosen WITHOUT CLEAN DATA: the r with the lowest mean noisy overall error ratio on the selection half'",
-    "task38_nmse.csv; task38_vp_rank.py (docstring)", "match", "design statement checked against the code and the output file (the text says 'per set'; the choice is per set and setting)", "recomputed (new in 7.0, item F6)")
+    "task38_nmse.csv; task38_vp_rank.py (docstring)", "match", "design statement checked against the code and the output file (the text now says 'per set and setting', which is the unit of the choice: one rank per cell)", "recomputed (changed in 7.1)")
 mm = [u for u in UNITS.itertuples() if u.group in U1 and PAPER[u.set] in MEASURED]
 best_pt = all(pooled(u.group, u.set, "model", "step1") < min(pooled(u.group, u.set, m, "step1") for m in ("hold", "ar_vp", "ar_dds_nz")) for u in mm)
 mvp = Pq("ar_vp", "model", "step1", U1)
@@ -967,12 +994,21 @@ bcm = bc4[bc4.name.isin(MEASURED)]
 rng("R3-06", "On the two measured sets Blend-N gains 0.12 to 0.40~dB", "0.12", "0.40", bm.a_minus_b_db, bm.attrs["src"] + ", the 8 measured cases", " dB", key="measured.released.step1.blend_minus_wifo2")
 rng("R3-07", "and Ctrl 0.07 to 0.37~dB", "0.07", "0.37", cm.a_minus_b_db, cm.attrs["src"] + ", the 8 measured cases", " dB", key="measured.released.step1.ctrl_minus_wifo2")
 add("R3-08a", "so that Blend-N leads Ctrl by only", "sign", "Blend-N has the lower NMSE (leads)", f"a - b for Blend-N minus Ctrl on the 8 measured cases: max {bcm.a_minus_b_db.max():+.4f}, verdicts {vcount(bcm)}", bcm.attrs["src"], bool((bcm.a_minus_b_db < 0).all()), "")
-_gain_b, _gain_c = -bm.set_index("unit").a_minus_b_db, -cm.set_index("unit").a_minus_b_db
-_share = (_gain_c / _gain_b)
 rng("R3-08", "by only 0.02 to 0.18~dB", "0.02", "0.18", bcm.a_minus_b_db, bcm.attrs["src"] + ", the 8 measured cases", unit=" dB",
-    note=f"information on the clause after the colon ('nearly all of the gain is denoising of the last sample'): Ctrl, a denoised hold without extrapolation, reaches {100 * _share.min():.0f} to {100 * _share.max():.0f}% of the step-1 gain of Blend-N over WiFo-2 in the 8 cases "
-         f"({100 * _gain_c.sum() / _gain_b.sum():.0f}% pooled; {100 * _share[[u for u in _share.index if u.endswith('r50')]].min():.0f} to {100 * _share[[u for u in _share.index if u.endswith('r50')]].max():.0f}% at L_f = 8, "
-         f"{100 * _share[[u for u in _share.index if u.endswith('r25')]].min():.0f} to {100 * _share[[u for u in _share.index if u.endswith('r25')]].max():.0f}% at L_f = 4); the wording 'nearly all' is stronger than these shares (flagged in the report)")
+    note="the share of the gain that Ctrl reaches is in row R3-08e")
+_sh_lo, _sh_hi = fmt(_share.min(), 0), fmt(_share.max(), 0)
+_sh_lo2, _sh_hi2 = fmt(_share2.min(), 0), fmt(_share2.max(), 0)
+add("R3-08e", "50 to 90\\% of the gain is denoising of the last sample", "range (percent)", "50 to 90 %",
+    f"Ctrl gain / Blend-N gain over WiFo-2 at step 1, 100 x (WiFo-2 - Ctrl) / (WiFo-2 - Blend-N) in dB, per measured cell (8 cells, released inputs), pooled values task27_distribution.csv: "
+    + "; ".join(f"{u.replace('u1_', '').replace('RM_0707', 'RM')}: {v:.4f}" for u, v in _share.items())
+    + f"; smallest {_share.min():.4f} -> {_sh_lo}, largest {_share.max():.4f} -> {_sh_hi}; second computation from the per-sample errors (float64): smallest {_share2.min():.4f} -> {_sh_lo2}, largest {_share2.max():.4f} -> {_sh_hi2}; "
+    f"largest difference between the two computations {float((_share - _share2).abs().max()):.1e} percentage points; pooled over the eight cells {_share_pooled:.1f}%",
+    "task27_distribution.csv (pooled_db, step1, groups u1_*, sets RM_070703 and RM_070704; methods model, blend_holddd_nz_fit, blend_dds_nz_fit); kaggle/task25_outputs.zip (e1 / pow1)",
+    (_sh_lo, _sh_hi, _sh_lo2, _sh_hi2) == ("50", "90", "50", "90") and len(_share) == 8 and bool((_share - _share2).abs().max() < 1e-2),
+    f"'the gain' = the step-1 gain of Blend-N over WiFo-2, 'denoising of the last sample' = Ctrl (the last observed sample after the delay-domain scaling, one fitted weight per step); rounded half up to whole percent. "
+    f"The smallest unrounded share is {_share.min():.2f}% ({_share.idxmin()}), {_share.min() - 49.5:.2f} points above the rounding boundary 49.5, i.e. just under half before rounding; the other seven cells are at {sorted(round(v, 1) for v in _share if v != _share.min())}%. "
+    f"Caution on the word 'denoising': Ctrl is a blend, so its gain also contains the effect of one fitted weight per step; the Gain control (WiFo-2 times one fitted real gain per step, no hold) reaches {min(_gsh_rm03):.0f} to {max(_gsh_rm03):.0f}% of the Blend-N gain on RMC8 and {min(_gsh_rm04):.0f} to {max(_gsh_rm04):.0f}% on RMC9 in the same four cells each (new in 7.1)",
+    "recomputed (new in 7.1)")
 # item G1: the same three differences with the four copies averaged. Primary: task36_diffs.csv; second computation: differences of task36_nmse.csv
 tb, tc, tbc = T36("averaged", "blend_dds_nz_fit", "model"), T36("averaged", "blend_holddd_nz_fit", "model"), T36("averaged", "blend_dds_nz_fit", "blend_holddd_nz_fit")
 rng("R3-08b", "with the copies averaged: 0.18 to 0.52", "0.18", "0.52", tb.a_minus_b_db, "task36_diffs.csv: blend_dds_nz_fit - model, input averaged, step 1, the 8 cases", " dB", key="task36.averaged.step1.blend_minus_wifo2")
@@ -1209,9 +1245,11 @@ second_range(_vp_over2, "task34_vp_rate.csv / kaggle_task25_rate_steps.csv (step
 nm20 = Pq("ar_vp", "ar_dds_nz", "step1", U1_20)
 nm20 = nm20[nm20.set.isin(MULTI)]
 cn20 = vcount(nm20)
-count("R4-16c", "although at 20~dB its one-step NMSE there is lower in three of the 10 cases", 3, cn20["better"], 10, len(nm20), nm20.attrs["src"],
-      note=f"VP minus AR-N in NMSE at 20 dB, the five multi-antenna sets: better {cn20['better']}, tied {cn20['tied']}, worse {cn20['worse']}; 'lower' is read as the verdict better; the point value of VP is below that of AR-N in {int((nm20.a_minus_b_db < 0).sum())} cases",
+count("R4-16c", "although at 20~dB it is better there in one-step NMSE in three of the 10 cases", 3, cn20["better"], 10, len(nm20), nm20.attrs["src"],
+      note=f"VP minus AR-N in NMSE (ar_vp against ar_dds_nz, step 1, 20 dB, the five multi-antenna sets, both horizons): {cn20['better']} better, {cn20['tied']} tied, {cn20['worse']} worse; the text says 'better', which is the verdict (the point value of VP is below that of AR-N in {int((nm20.a_minus_b_db < 0).sum())} cases, two of them tied); 'there' = on the WiFo-2 sets (changed in 7.1)",
       key="nmse.step1.ar_vp_vs_arn.wifo2_multi_antenna.20dB", key_verdict="better")
+if (cn20["better"], cn20["tied"], cn20["worse"]) != (3, 2, 5) or k_counts("nmse.step1.ar_vp_vs_arn.wifo2_multi_antenna.20dB") != cn20:
+    ROWS[-1]["match"] = "mismatch"
 # item H11: SGCS
 sg_v = vsgcs[(vsgcs.method == "ar_vp") & vsgcs.group.isin(U1) & vsgcs.set.isin(MULTI)]
 sg_a = sgcs[(sgcs.method == "ar_dds") & sgcs.group.isin(U1) & sgcs.set.isin(MULTI)]
@@ -1239,11 +1277,15 @@ add("R4-17", "SGCS 0.977, against 0.964 for WiFo-2", "value", "0.977 (hold); 0.9
     "kaggle_task25_sgcs.csv: u1_s20_r50, O1drone, step 1, methods hold and model; results/task37_numbers.csv", fmt(sg("hold"), 3) == "0.977" and fmt(sg("model"), 3) == "0.964" and kv("sgcs.step1.hold.DEC3.s20_r50") == "0.977" and kv("sgcs.step1.model.DEC3.s20_r50") == "0.964", "")
 _hold_lin = 10 ** (pooled("u1_s20_r50", "O1drone", "hold", "step1") / 10)
 _left = (1 - sg("hold")) / _hold_lin
-add("R4-17b", "its error is mostly a phase rotation common to the antennas, which precoding ignores", "interpretation", "most of the error energy of hold on DEC3 is a common complex gain of the antenna vector",
+add("R4-17b", "its error is mostly a complex gain common to the antennas, which matters little for precoding", "interpretation",
+    "most of the error energy of hold on DEC3 is a common complex gain of the antenna vector, and it matters little for the precoder (high SGCS, less rate loss than WiFo-2)",
     f"SGCS is invariant to a common complex factor on the predicted channel vector (all antennas); 1 - SGCS of hold = {1 - sg('hold'):.4f} is the share of the channel power left after the best common complex gain, against the step-1 NMSE of hold {_hold_lin:.4f} (linear): "
-    f"about {100 * _left:.0f}% of the error energy would remain after such a gain (the rest, {100 * (1 - _left):.0f}%, is a common complex gain)", "kaggle_task25_sgcs.csv; task27_distribution.csv (hold step 1)",
-    "match (interpretation)" if _left < 0.5 else "mismatch", "this is an approximate decomposition (SGCS is a mean over samples and subcarriers, the NMSE a pooled ratio); the SGCS is invariant to a complex scalar per subcarrier (gate G21 of task25_core.py), so the decomposition is per subcarrier and antenna-common; that the common factor is a phase rotation and not an amplitude is not measured separately; "
-    "that precoding ignores it is a property of the zero-forcing precoder of the sentence (a common phase of a user's channel estimate does not change the rate)", "recomputed (item H12; interpretation)")
+    f"about {100 * _left:.0f}% of the error energy would remain after such a gain (the rest, {100 * (1 - _left):.0f}%, is a common complex gain); precoding quality: SGCS of hold {sg('hold'):.3f} against {sg('model'):.3f} for WiFo-2, "
+    f"rate loss at step 1 of hold {dec['hold']:.4f} against {dec['model']:.4f} for WiFo-2 (row R4-17a)", "kaggle_task25_sgcs.csv; task27_distribution.csv (hold step 1); kaggle_task25_rate_steps.csv",
+    "match (interpretation)" if (_left < 0.5 and sg("hold") > sg("model") and dec["hold"] < dec["model"]) else "mismatch",
+    "'complex gain' is what the SGCS is invariant to (a complex scalar per sample and subcarrier, common to the antennas; gate G21 of task25_core.py), so the decomposition is per subcarrier and antenna-common; it is approximate (SGCS is a mean over samples and subcarriers, the NMSE a pooled ratio); "
+    "the new wording does not say 'phase', which the SGCS cannot separate from the amplitude; 'matters little for precoding' is read from the two numbers of the sentence (hold has the higher SGCS and the lower rate loss than WiFo-2 although its NMSE is 11.6 dB higher), "
+    "not from a separate experiment", "recomputed (changed in 7.1; interpretation)")
 
 # =============================================================================================== CONCLUSION AND LIMITATIONS
 add("CON-01", "at 20~dB it beats WiFo on 16 of its 18 test sets and WiFo-2 on 14 of those sets and on four of its own seven", "count", "16 of 18; 14 of those; 4 of its 7", f"{c3['better']} of 18; {c3b['better']} of 18; {c1a['better']} of 7 (r25: {c1b['better']} of 7)",
@@ -1252,11 +1294,12 @@ add("CON-02", "lowers the one-step error in 26 of 28 cases and the rate loss in 
     f"error: {bc['better']} better, {bc['tied']} tied of {len(bn1)}; rate loss (Blend-N minus WiFo-2, gamma 10 dB, largest U, the five multi-antenna sets): {crb['better']} better of {len(rb)}; {keyfmt('rate.step1.blend_vs_wifo2.g10_Umax')}",
     bn1.attrs["src"] + " ; " + rb.attrs["src"], bc["better"] == 26 and crb["better"] == 20 and len(rb) == 20 and k_counts("rate.step1.blend_vs_wifo2.g10_Umax")["better"] == 20, "", "recomputed")
 _bc16 = vcount(bc4s)
-add("CON-03", "the AR part contributes only on the simulated and DeepMIMO sets; on the measured sets a denoised hold does almost as well", "qualitative", "AR part contributes on DEC3, QC17-QC19 only; on RMC8 and RMC9 Ctrl is almost as good as Blend-N",
+add("CON-03", "the AR part contributes mainly on the simulated and DeepMIMO sets; on the measured sets a denoised hold does almost as well", "qualitative", "AR part contributes mainly on DEC3, QC17-QC19 ('the simulated and DeepMIMO sets'); on RMC8 and RMC9 Ctrl is almost as good as Blend-N",
     f"Blend-N better than Ctrl in {_bc16['better']} of {len(bc4s)} cases on DEC3 and QC17-QC19 (by 0.56 to 7.82 dB); tied with Ctrl on RTC3 ({cbt['tied']} of {len(rt_b)}); on the two measured sets Blend-N leads Ctrl by {bcm.a_minus_b_db.abs().min():.2f} to {bcm.a_minus_b_db.abs().max():.2f} dB "
-    f"(with the copies averaged at most {max(abs(x) for x in T36diff('averaged', 'blend_dds_nz_fit', 'blend_holddd_nz_fit')):.2f} dB); Ctrl reaches {100 * _share.min():.0f} to {100 * _share.max():.0f}% of the step-1 gain of Blend-N over WiFo-2 on the measured sets",
-    "rows R3-05, R3-05b, R3-08, R3-08d, R3-13", "match (qualitative)" if (_bc16["better"] == 16 and cbt["tied"] == 4 and bool((bcm.a_minus_b_db < 0).all())) else "mismatch",
-    "'only on the simulated and DeepMIMO sets' summarises 16 of 16 better on DEC3 and QC17-QC19 and 4 of 4 tied on RTC3; 'almost as well' = the measured-set lead of Blend-N over Ctrl is 0.02 to 0.18 dB", "recomputed")
+    f"(Blend-N better than Ctrl in {vcount(bcm)['better']} of {len(bcm)} measured cases: the AR part still adds a little there; with the copies averaged at most {max(abs(x) for x in T36diff('averaged', 'blend_dds_nz_fit', 'blend_holddd_nz_fit')):.2f} dB); Ctrl reaches {_share.min():.0f} to {_share.max():.0f}% of the step-1 gain of Blend-N over WiFo-2 on the measured sets (row R3-08e)",
+    "rows R3-05, R3-05b, R3-08, R3-08d, R3-08e, R3-13", "match (qualitative)" if (_bc16["better"] == 16 and cbt["tied"] == 4 and bool((bcm.a_minus_b_db < 0).all()) and vcount(bcm)["better"] == 8) else "mismatch",
+    "'mainly on the simulated and DeepMIMO sets' summarises 16 of 16 better on DEC3 and QC17-QC19 (by 0.56 to 7.82 dB) against 8 of 8 better on the two measured sets by only 0.02 to 0.18 dB; 'simulated' is read as QuaDRiGa (QC17-QC19 and the WiFo sets) "
+    "and 'DeepMIMO' as DEC3; RTC3 is a ray-traced simulated set, and there Blend-N is tied with Ctrl in 4 of 4 cases, so the AR part adds nothing on it ('mainly' leaves room for this); 'almost as well' = the measured-set lead of Blend-N over Ctrl is 0.02 to 0.18 dB (changed in 7.1)", "recomputed")
 ar10 = Pq("ar_dds_nz", "model", "step1", U1_10)
 ar10v = Pq("ar_dds_nz", "ar_vp", "step1", U1_10)
 c_ar10, c_ar10v = vcount(ar10), vcount(ar10v)
@@ -1266,10 +1309,10 @@ add("CON-04", "the models are mostly ahead over the full horizon. WiFo-2 is also
     f"AR-N vs VP {c_ar10v['better']}/{c_ar10v['tied']}/{c_ar10v['worse']} (better/tied/worse), AR-N vs WiFo-2 {c_ar10['better']}/{c_ar10['tied']}/{c_ar10['worse']}",
     "task27_pairs.csv and kaggle_task25_diffs.csv (ar_vp - model, ar_dds - model, ar_vp - ar_dds_nz; read from ar_dds where identical)", vcount(ovu)["worse"] == 23 and s10["worse"] == 11 and c_ar10["worse"] == 8 and c_ar10v["better"] == 13,
     "AR-N is better than VP in 13 of 14 cases at 10 dB but still worse than WiFo-2 in 8 of 14: the gap is closed in part", "recomputed")
-add("CON-06", "That lead is gone within a few steps", "qualitative", "VP's one-step lead over the models is gone within a few steps (item E3, I1)",
+add("CON-06", "That lead is mostly gone within a few steps", "qualitative", "VP's one-step lead over the models is mostly gone within a few steps (item E3, I1)",
     f"number of the 18 sets on which VP has the lower NMSE, steps 1 to 8: WiFo {LW[:8]}, WiFo-2 {LW2[:8]}; at step 4: {LW[3]} and {LW2[3]} of 18 (at most one in six); WiFo from step 6 on: {LW[5:]}; WiFo-2 still leads VP's count of {LW2[7]} at step 8 and {LW2[8]} of 9 sets at step 9",
     "kaggle_task25_steps.csv (rows R1-18b, R1-18c)", "match (qualitative)" if (LW[3] <= 3 and LW2[3] <= 3 and LW[2] < LW[0] / 4 and LW2[2] < LW2[0] / 2 and all(v == 0 for v in LW[5:])) else "mismatch",
-    "rule used: 'gone' = VP has the lower NMSE on at most one set in six (3 of 18) from step 4 on, for both models; with WiFo-2, VP still has the lower NMSE on two of the 18 sets at steps 6 to 8", "recomputed (new in 7.0, item I1)")
+    "rule used: 'mostly gone' = VP has the lower NMSE on at most one set in six (3 of 18) from step 4 on, for both models; with WiFo-2, VP still has the lower NMSE on two of the 18 sets at steps 6 to 8 (the word 'mostly' covers these), against 14 at step 1", "recomputed (changed in 7.1)")
 add("CON-07", "In multi-user rate that variant, not VP, is the stronger classical reference", "qualitative", "AR-N loses less rate than VP (and than WiFo-2 at 20 dB); VP does not",
     f"VP loses more rate than AR-N in {n_worse} of {len(va) + len(va18)} set-setting pairs (20 WiFo-2 cases and 18 WiFo sets); AR-N loses less rate than WiFo-2 in {can['better']} of {len(an_r)} cases at 20 dB, VP in {cvp20['better']} of {len(vp20)}",
     "rows R4-13, R4-15, R4-16a", "match (qualitative)" if (n_worse == 33 and can["better"] == 10 and cvp20["better"] == 6) else "mismatch", "'that variant' = AR-N, the noise-aware AR of the previous sentence", "recomputed (new in 7.0, items I2, H9)")
@@ -1282,7 +1325,7 @@ add("CON-05", "and ahead in every case on the two measured sets", "qualitative",
     meas.attrs["src"] + " ; " + ar_m.attrs["src"], mc["worse"] == 8 and mco["worse"] == 8 and vcount(ar_m)["worse"] == 8 and vcount(ar_mo)["worse"] == 8,
     "the subject is WiFo-2 (previous sentence of the paragraph: 'WiFo-2 is also mostly ahead at 10 dB')", "recomputed")
 external("COD-01", "The code and the per-sample results are available at \\url{https://github.com/Sakshamraina07/ECE-Letter}", "code and per-sample results are available at https://github.com/Sakshamraina07/ECE-Letter",
-         "task28_text_checks_v7_0.csv rows C08, C08a (URL string); the repository holds version 6.5 (commit 2ec6707c633aa1dee50815b38d45833a7236abe9, pushed in Task 33); the commit of version 7.0 is local and is pushed only on the user's word",
+         "task28_text_checks_v7_1.csv rows C08, C08a (URL string); the pushed repository holds version 6.5 (commit 2ec6707c633aa1dee50815b38d45833a7236abe9, pushed in Task 33); the commits of versions 7.0 and 7.1 are local and are pushed only on the user's word",
          "statement about a repository; the URL string is checked in the static checks, the contents of the repository (code, per-sample results) are checked in the release folder, not in results/", "carried from version 6.5")
 external("LIM-01", "Only two of the 25 sets are measured", "two of 25 sets are measured (RMC8, RMC9)", "header of final_text_from_planning_v6.tex (naming map); count of sets in kaggle_task25_cells.csv: "
          f"{len(set(cells.set))} distinct set names in the 78 units (18 WiFo sets + 7 WiFo-2 sets)", "'measured' is external", "carried from version 5.1 (CON-06)")
@@ -1517,7 +1560,7 @@ ST.append(["d", "AR-N loses less rate than WiFo-2 in all ten cases at 20 dB, and
            f"VP minus AR-N: {cva['better']} better, {cva['tied']} tied, {cva['worse']} worse on the 20 WiFo-2 cases, {cva18['better']} / {cva18['tied']} / {cva18['worse']} on the 18 WiFo sets", an_r.attrs["src"] + " ; " + va.attrs["src"]])
 
 # ----------------------------------------------------------------------------- write
-HEAD_ = ["id", "location", "sentence", "claim", "kind", "value_in_text", "value_from_files", "source", "match", "origin", "note", "change_vs_v6_5"]
+HEAD_ = ["id", "location", "sentence", "claim", "kind", "value_in_text", "value_from_files", "source", "match", "origin", "note", "change_vs_v7_0"]
 
 
 def csv_text(head, rows):
@@ -1549,10 +1592,10 @@ for r in ROWS:
 prev = pd.read_csv(OUT_PREV, keep_default_na=False).set_index("id")
 for r in ROWS:
     if r["id"] not in prev.index:
-        r["change_vs_v6_5"] = "new row"
+        r["change_vs_v7_0"] = "new row"
         continue
     o = prev.loc[r["id"]]
-    r["change_vs_v6_5"] = ("sentence changed" if re.sub(r"\s+", " ", str(o.sentence)) != re.sub(r"\s+", " ", r["sentence"]) else
+    r["change_vs_v7_0"] = ("sentence changed" if re.sub(r"\s+", " ", str(o.sentence)) != re.sub(r"\s+", " ", r["sentence"]) else
                              "result changed" if o.match != r["match"] else
                              "values changed" if (str(o.value_in_text) != str(r["value_in_text"]) or str(o.value_from_files) != str(r["value_from_files"])) else "unchanged")
 REMOVED = [i for i in prev.index if i not in {r["id"] for r in ROWS}]
@@ -1570,7 +1613,7 @@ else:
 
 from collections import Counter
 cnt = Counter(r["match"] for r in ROWS)
-print(f"\nAUDIT rows: {len(ROWS)}; by match: {dict(cnt)}; change vs v6.5: {dict(Counter(r['change_vs_v6_5'] for r in ROWS))}; removed ids: {REMOVED}")
+print(f"\nAUDIT rows: {len(ROWS)}; by match: {dict(cnt)}; change vs v7.0: {dict(Counter(r['change_vs_v7_0'] for r in ROWS))}; removed ids: {REMOVED}")
 print("\nMISMATCHES")
 for r in ROWS:
     if r["match"] == "mismatch":
