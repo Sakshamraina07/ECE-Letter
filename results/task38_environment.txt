@@ -1,0 +1,12 @@
+Task 38 run environment (planning chat's cloud workspace, 25 Dec 2026)
+platform: Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39
+python: 3.13.18
+numpy: 2.5.3
+h5py: 3.16.0
+psutil: 7.2.2
+cpu cores: 2; no GPU; no model is run
+code: clone of https://github.com/Sakshamraina07/ECE-Letter at commit 2ec6707c633aa1dee50815b38d45833a7236abe9, plus task34_vp_rate.py and task38_vp_rank.py
+unit files: kaggle/task25_outputs.zip of that commit, unpacked (task25/units, 78 files)
+test files: the 25 pinned test files, as for Task 34 (size and sha256 equal to the tables of README.md)
+command: python task38_vp_rank.py --data DATA --units task25/units --vp-groups task34_out/task34_vp_groups.npz --out OUT
+result: 46 cells, all checks passed, 22.0 min

@@ -1,9 +1,9 @@
-"""Task 27, item G: the two figures of version 6 of the letter.
+"""Task 27, item G: the two figures of the letter (this file: version 7.0 of the text, Task 37).
 
     python task27_figures.py
 
 Reads (never modifies): results/task27_pairs.csv (ar_vp - model, step 1, with the verdict of the project's bootstrap rule), results/task27_distribution.csv (pooled_db),
-    results/kaggle_task25_steps.csv, results/kaggle_task25_rate_steps.csv.
+    results/kaggle_task25_steps.csv, results/kaggle_task25_rate_steps.csv, results/task34_vp_rate_steps.csv (rate loss of ar_vp per step, Task 34).
 Writes: paper/figs/fig_gap_vs_hold_v6.{pdf,png}   3.5 x 2.2 in
         paper/figs/fig_per_step_v6.{pdf,png}      3.5 x 2.9 in
         results/task27_fig_gap_vs_hold_values.csv, results/task27_fig_per_step_values.csv   (every plotted value)
@@ -12,10 +12,12 @@ A results/ file that already exists is left alone: the script stops unless the n
 fig_gap_vs_hold_v6: one point per cell with history = horizon at 20 dB (groups u3_s20_r50: WiFo on 18 sets; u3b_s20_r50: WiFo-2 on the same 18 sets; u1_s20_r50: WiFo-2 on 7 sets).
     x = step-1 NMSE of hold (dB); y = step-1 NMSE of VP (ar_vp) minus that of the model (dB); below zero VP is better. Filled marker = verdict better or worse,
     open marker = tied (wider of the paired and the circular-block 95 % interval, 2,000 resamples, seed 1234).
-fig_per_step_v6: RMC8 (RM_070703) and QC17 (D17), group u1_s20_r50. Top: NMSE per step of hold, ar_vp, ar_dds_nz, model, blend_holddd_nz_fit, blend_dds_nz_fit.
-    Bottom: multi-user rate loss per step at gamma 10 dB (kaggle_task25_rate_steps.csv, rate_loss_10db), largest user count of the set, for ar_dds, model, blend_holddd_nz_fit,
-    blend_dds_nz_fit. The unit files hold no rate for ar_dds_nz, so the AR-N curve of the bottom row is ar_dds (the noise-aware AR of Task 20, order and q selected on the clean future).
-Style: that of task22_figures.py (Times serif, 7 pt, thin lines, inward ticks, light grid); the colours of the five hues validated there (blue WiFo-2, orange AR alone, magenta blend,
+fig_per_step_v6, group u1_s20_r50. Top: NMSE per step of hold, ar_vp, ar_dds_nz, model, blend_holddd_nz_fit, blend_dds_nz_fit on RMC8 (RM_070703) and QC17 (D17).
+    Bottom: multi-user rate loss per step at gamma 10 dB, largest user count of the set, on DEC3 (O1drone) and QC17 (D17), for ar_vp (task34_vp_rate_steps.csv) and for ar_dds,
+    model, blend_holddd_nz_fit, blend_dds_nz_fit (kaggle_task25_rate_steps.csv, rate_loss_10db). The unit files hold no rate for ar_dds_nz, so the AR-N curve of the bottom
+    row is ar_dds (the same predictor in every cell). Version 7.0: the bottom row no longer shows RMC8, a single-antenna link stored as four identical antennas (Task 36),
+    for which a multi-user rate is not defined; it gains the VP curve; the lettering is 8 pt and the panel names of the top row are at the lower right.
+Style: that of task22_figures.py (Times serif, 8 pt since version 7, thin lines, inward ticks, light grid); the colours of the five hues validated there (blue WiFo-2, orange AR alone, magenta blend,
 green noise-aware blend, violet noise-aware AR; scripts/validate_palette.js of the dataviz skill passes the order blue, orange, magenta, green, violet, and the pair blue, orange used for the gap
 figure), grey for hold. Shape carries the rest: open marker = predictor alone, filled = blend, circle = standard, triangle = noise-aware.
 """
@@ -42,6 +44,7 @@ pairs = pd.read_csv(os.path.join(R, "task27_pairs.csv"))
 dist = pd.read_csv(os.path.join(R, "task27_distribution.csv"))
 steps = pd.read_csv(os.path.join(R, "kaggle_task25_steps.csv"))
 rsteps = pd.read_csv(os.path.join(R, "kaggle_task25_rate_steps.csv"))
+vsteps = pd.read_csv(os.path.join(R, "task34_vp_rate_steps.csv"))          # rate loss of ar_vp per step (Task 34), gamma 10 dB
 PAPER = {"RM_070703": "RMC8", "RM_070704": "RMC9", "SionnaRT15": "RTC3", "O1drone": "DEC3", "D17": "QC17", "D18": "QC18", "D19": "QC19"}
 MEASURED = ("RM_070703", "RM_070704")
 
@@ -78,27 +81,36 @@ if len(PTS) != 43:
     stop(f"{len(PTS)} points in Fig. 1, expected 43")
 
 # ----------------------------------------------------------------------------- Fig. 2 data
-PANELS = (("RM_070703", "RMC8"), ("D17", "QC17"))
+# version 7: the rate row shows two multi-antenna sets. The measured sets are single-antenna links stored as four identical antennas (Task 36), so a
+# multi-user rate is not defined for them; the rate row also gains the VP curve (Task 34).
+PANELS_TOP = (("RM_070703", "RMC8"), ("D17", "QC17"))
+PANELS_BOT = (("O1drone", "DEC3"), ("D17", "QC17"))
 G2 = "u1_s20_r50"
 TOP = (("hold", "Hold"), ("ar_vp", "VP"), ("ar_dds_nz", "AR-N"), ("model", "WiFo-2"), ("blend_holddd_nz_fit", "Ctrl"), ("blend_dds_nz_fit", "Blend-N"))
-BOT = (("ar_dds", "AR-N"), ("model", "WiFo-2"), ("blend_holddd_nz_fit", "Ctrl"), ("blend_dds_nz_fit", "Blend-N"))
+BOT = (("ar_vp", "VP"), ("ar_dds", "AR-N"), ("model", "WiFo-2"), ("blend_holddd_nz_fit", "Ctrl"), ("blend_dds_nz_fit", "Blend-N"))
 rows2, NM, RL, USERS = [], {}, {}, {}
-for d, nm in PANELS:
-    sub = rsteps[(rsteps.group == G2) & (rsteps.set == d)]
-    U = int(max(sub.users))
-    USERS[d] = U
+for d, nm in PANELS_TOP:
     for m, _ in TOP:
         a = steps[(steps.group == G2) & (steps.set == d) & (steps.method == m)].sort_values("step")
         if a.step.tolist() != list(range(1, 9)):
             stop(f"steps of {d} {m} are not 1..8")
         NM[(d, m)] = a.nmse_db.to_numpy(float)
         rows2 += [[nm, d, "nmse_db", m, k + 1, f"{NM[(d, m)][k]:.4f}", "", "kaggle_task25_steps.csv", G2] for k in range(8)]
+for d, nm in PANELS_BOT:
+    sub = rsteps[(rsteps.group == G2) & (rsteps.set == d)]
+    U = int(max(sub.users))
+    USERS[d] = U
     for m, _ in BOT:
-        b = sub[(sub.users == U) & (sub.method == m)].sort_values("step")
+        if m == "ar_vp":
+            b = vsteps[(vsteps.group == G2) & (vsteps.set == d) & (vsteps.users == U) & (vsteps.gamma_db == 10) & (vsteps.method == m)].sort_values("step")
+            col, src = "rate_loss", "task34_vp_rate_steps.csv"
+        else:
+            b = sub[(sub.users == U) & (sub.method == m)].sort_values("step")
+            col, src = "rate_loss_10db", "kaggle_task25_rate_steps.csv"
         if b.step.tolist() != list(range(1, 9)):
             stop(f"rate steps of {d} {m} are not 1..8")
-        RL[(d, m)] = b.rate_loss_10db.to_numpy(float)
-        rows2 += [[nm, d, "rate_loss_gamma10_bit_s_Hz_per_user", m, k + 1, f"{RL[(d, m)][k]:.6f}", U, "kaggle_task25_rate_steps.csv", G2] for k in range(8)]
+        RL[(d, m)] = b[col].to_numpy(float)
+        rows2 += [[nm, d, "rate_loss_gamma10_bit_s_Hz_per_user", m, k + 1, f"{RL[(d, m)][k]:.6f}", U, src, G2] for k in range(8)]
 
 # ----------------------------------------------------------------------------- CSVs (new files only)
 written = []
@@ -143,8 +155,8 @@ COL = {"model": "#1b64be", "ar_vp": "#d9541e", "blend_holddd_nz_fit": "#a3217a",
        "hold": "#707070", "wifo": "#d9541e"}
 plt.rcParams.update({
     "font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"], "mathtext.fontset": "stix",
-    "font.size": 7, "axes.labelsize": 7.5, "xtick.labelsize": 6.5, "ytick.labelsize": 6.5,
-    "legend.fontsize": 6.5, "axes.linewidth": 0.5, "lines.linewidth": 1.0, "lines.markersize": 3.0,
+    "font.size": 8, "axes.labelsize": 8, "xtick.labelsize": 8, "ytick.labelsize": 8,
+    "legend.fontsize": 8, "axes.linewidth": 0.5, "lines.linewidth": 1.0, "lines.markersize": 3.0,
     "xtick.major.width": 0.5, "ytick.major.width": 0.5, "xtick.major.size": 2, "ytick.major.size": 2,
     "xtick.direction": "in", "ytick.direction": "in", "grid.color": GRID, "grid.linewidth": 0.4,
     "text.color": INK, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK, "axes.edgecolor": INK,
@@ -201,8 +213,8 @@ plt.close(fig)
 # ----------------------------------------------------------------------------- Fig. 2
 fig, axes = plt.subplots(2, 2, figsize=(3.5, 2.9), sharex=True)
 hh = {}
-for j, (d, nm) in enumerate(PANELS):
-    for i, (store, ylab, meths) in enumerate(((NM, "NMSE (dB)", TOP), (RL, "Rate loss (bit/s/Hz)", BOT))):
+for i, (store, ylab, meths, panels) in enumerate(((NM, "NMSE (dB)", TOP, PANELS_TOP), (RL, "Rate loss (bit/s/Hz)", BOT, PANELS_BOT))):
+    for j, (d, nm) in enumerate(panels):
         ax = axes[i, j]
         for m, lab in meths:
             st = dict(STYLE[m])
@@ -216,7 +228,10 @@ for j, (d, nm) in enumerate(PANELS):
         ax.tick_params(pad=1.5)
         if j == 0:
             ax.set_ylabel(ylab, labelpad=1.5)
-        ax.text(0.06, 0.94, nm if i == 0 else nm + f", $U={USERS[d]}$", transform=ax.transAxes, ha="left", va="top", fontsize=7, fontweight="bold")
+        if i == 0:                                            # top row: lower right, clear of the curves
+            ax.text(0.94, 0.06, nm, transform=ax.transAxes, ha="right", va="bottom", fontsize=8, fontweight="bold")
+        else:
+            ax.text(0.06, 0.94, nm + f", $U={USERS[d]}$", transform=ax.transAxes, ha="left", va="top", fontsize=8, fontweight="bold")
         if i == 1:
             ax.set_xlabel("Future step")
 fig.legend(handles=[hh[lab] for _, lab in TOP], loc="upper center", ncol=6, frameon=False, bbox_to_anchor=(0.54, 1.008), handlelength=1.2, columnspacing=0.6,

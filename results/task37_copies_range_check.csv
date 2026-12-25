@@ -1,0 +1,10 @@
+set,kind,tensor_shape,first_sample,last_sample,samples_read,samples_with_identical_antennas,data_nonzero,bytes_transferred_so_far_for_this_file
+RM_070703,measured,2000x2x16x4x64,0,63,64,64,True,2162923
+RM_070703,measured,2000x2x16x4x64,968,1031,64,64,True,4260075
+RM_070703,measured,2000x2x16x4x64,1936,1999,64,64,True,6357227
+RM_070704,measured,2000x2x16x4x64,0,63,64,64,True,2162923
+RM_070704,measured,2000x2x16x4x64,968,1031,64,64,True,4260075
+RM_070704,measured,2000x2x16x4x64,1936,1999,64,64,True,6357227
+D17,control,2000x2x16x8x64,0,4,5,0,True,393451
+D17,control,2000x2x16x8x64,998,1002,5,0,True,721131
+D17,control,2000x2x16x8x64,1995,1999,5,0,True,1048811

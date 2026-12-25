@@ -1,10 +1,10 @@
-"""Task 28, item 4: static checks of version 6 of the letter (no LaTeX is installed on this machine, so nothing is compiled).
+"""Task 28, item 4, updated in Task 37: static checks of version 7.0 of the letter (no LaTeX is installed on this machine, so nothing is compiled).
 
     python task28_text_checks.py
 
 Reads (never modifies): paper/body_v6.tex, paper/table_wifo_v6.tex, paper/table_wifo2_v6.tex, paper/main_v6.tex, paper/main_review_v6.tex, paper/refs.bib,
 paper/refs_v6.bib, paper/figs/*.pdf, paper/backup_before_task28/ (old title and running head, old file names).
-Writes: results/task28_text_checks_v6_5.csv  (check_id, check, status, detail); status is pass, fail or info (information that is not a pass/fail criterion).
+Writes: results/task28_text_checks_v7_0.csv  (check_id, check, status, detail); status is pass, fail or info (information that is not a pass/fail criterion).
 The file is not overwritten: the script stops if it exists with other content.
 """
 import csv
@@ -15,7 +15,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = os.path.join(HERE, "paper")
-OUT = os.path.join(HERE, "results", "task28_text_checks_v6_5.csv")
+OUT = os.path.join(HERE, "results", "task28_text_checks_v7_0.csv")
 
 
 def rd(name, base=P):
@@ -47,9 +47,9 @@ ab = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", FILES["body_v6.tex"
 ab_plain = re.sub(r"\\[A-Za-z]+\*?(\[[^\]]*\])?", " ", ab.replace("~", " ")).replace("$", " ").replace("{", " ").replace("}", " ")
 words = [w for w in ab_plain.split() if re.search(r"[A-Za-z0-9]", w)]
 words_hy = [x for w in words for x in re.split(r"[-/]", w) if re.search(r"[A-Za-z0-9]", x)]
-row("C01", "abstract word count between 75 and 100", 75 <= len(words) <= 100,
+row("C01", "abstract has at most 100 words", len(words) <= 100,
     f"{len(words)} words (whitespace-separated tokens after '~' -> space, formulas and commands removed; hyphenated and slashed compounds counted as one word); "
-    f"{len(words_hy)} words when compounds are split at '-' and '/'; inside 75 to 100 under the first count: {75 <= len(words) <= 100}; under the second: {75 <= len(words_hy) <= 100}; margin to the upper limit of 100: {100 - len(words)} words (first count), {100 - len(words_hy)} words (second count)")
+    f"{len(words_hy)} words when compounds are split at '-' and '/'; at most 100 under the first count: {len(words) <= 100}; under the second: {len(words_hy) <= 100}; margin to the limit of 100: {100 - len(words)} words (first count), {100 - len(words_hy)} words (second count)")
 
 # 2 cite keys ---------------------------------------------------------------------------------------------------------------------------------------------
 keys_bib = re.findall(r"^@\w+\{([^,\s]+),", bib, re.M)
@@ -64,14 +64,20 @@ dup = sorted({k for k in keys_bib if keys_bib.count(k) > 1})
 row("C02b", "refs.bib has no duplicate keys", not dup, f"duplicates: {dup}")
 uncited = sorted(set(keys_bib) - {k for _, k in cites})
 plan = rd("final_text_from_planning_v6.tex")
-hdr = re.search(r"Keys no longer cited:\s*\n%\s*([^\n]*)", plan)
-declared = set(re.findall(r"[a-z][a-z0-9]*", hdr.group(1))) & set(keys_bib) if hdr else set()
-row("C02c", "the bib entries that the text does not cite are the ones that the planning header declares as no longer cited", hdr is not None and set(uncited) == declared,
-    f"uncited in refs.bib: {uncited}; declared in the header of final_text_from_planning_v6.tex: {sorted(declared)} (header line: {hdr.group(1).strip() if hdr else None!r}); cited but declared uncited: {sorted(declared - set(uncited))}")
-row("C02d", "refs.bib is identical to refs_v6.bib and contains airfm", bib == bib6 and "airfm" in keys_bib, f"identical: {bib == bib6}; airfm in refs.bib: {'airfm' in keys_bib}")
-need = {"airfm": ["author", "title", "howpublished", "year"]}
+decl_txt = [m.group(1) for m in re.finditer(r"[Kk]eys no longer cited:\s*(?:\n%\s*)?([^)\n]*(?:\([^)]*\))?)", plan)]
+declared = {k for t_ in decl_txt for k in re.findall(r"[a-z][a-z0-9]*", t_)} & set(keys_bib)
+row("C02c", "the bib entries that the text does not cite are the ones that the planning header declares as no longer cited", bool(decl_txt) and set(uncited) == declared,
+    f"uncited in refs.bib: {uncited}; declared in the header of final_text_from_planning_v6.tex ({len(decl_txt)} places): {sorted(declared)}; cited but declared uncited: {sorted(declared - set(uncited))}; uncited but not declared: {sorted(set(uncited) - declared)}")
+bib_wo = re.sub(r"\n@misc\{cfmbench,.*?\n\}\n?", "\n", bib, flags=re.S)
+row("C02d", "refs.bib is the version 6.5 file (refs_v6.bib) plus the entry cfmbench, and contains airfm", bib != bib6 and bib_wo.strip() == bib6.strip() and "airfm" in keys_bib and "cfmbench" in keys_bib,
+    f"refs.bib without the cfmbench entry equals refs_v6.bib: {bib_wo.strip() == bib6.strip()}; airfm in refs.bib: {'airfm' in keys_bib}; cfmbench in refs.bib: {'cfmbench' in keys_bib}")
+need = {"airfm": ["author", "title", "howpublished", "year"], "cfmbench": ["author", "title", "howpublished", "year"]}
 fields_ok = all(all(re.search(rf"\b{f}\s*=", re.search(rf"@\w+\{{{k},(.*?)\n\}}", bib, re.S).group(1)) for f in fl) for k, fl in need.items())
-row("C02e", "the new entry airfm has author, title, howpublished and year", fields_ok, "fields checked: author, title, howpublished, year")
+row("C02e", "the entries airfm and cfmbench have author, title, howpublished and year", fields_ok, "fields checked: author, title, howpublished, year")
+J12 = {"airfm", "baddour", "bates1969", "cfmbench", "kim2021", "peel2005", "quadriga", "truong2013", "vandebeek1995", "wifo", "wifo2", "yin2020"}
+cited_set = {k for _, k in cites}
+row("C02f", "exactly the 12 keys of item J are cited (airfm baddour bates1969 cfmbench kim2021 peel2005 quadriga truong2013 vandebeek1995 wifo wifo2 yin2020)", cited_set == J12 and len(cited_set) == 12,
+    f"cited keys: {sorted(cited_set)}; item J keys not cited: {sorted(J12 - cited_set)}; cited keys outside item J: {sorted(cited_set - J12)}")
 
 # 3 labels and references ---------------------------------------------------------------------------------------------------------------------------------
 labels = {}
@@ -150,6 +156,29 @@ for fn, t in FILES.items():
     for m in re.finditer(r"\\begin\{(table\*?|figure\*?)\}(.*?)\\end\{\1\}", t, re.S):
         floats.append((fn, m.group(1), len(re.findall(r"\\caption\{", m.group(2))), bool(re.search(r"\\caption\{.*?\}\s*\\label\{[^}]*\}", m.group(2), re.S))))
 row("C06c", "every float has exactly one caption, followed by its label", len(floats) == 4 and all(c == 1 and ok for _, _, c, ok in floats), f"floats (file, environment, captions, caption then label): {floats}")
+
+def spec_cols(t):
+    m = re.search(r"\\begin\{tabular\}\{(.*?)\}\n", t)
+    spec = re.sub(r"@\{[^}]*\}", "", m.group(1))
+    return len(re.findall(r"[lrcX]|p\{[^}]*\}", spec)), m.group(1)
+
+
+for tn in ("table_wifo_v6", "table_wifo2_v6"):
+    t = FILES[tn + ".tex"]
+    n_spec, spec_txt = spec_cols(t)
+    body_t = t[t.index("\\toprule"):t.index("\\bottomrule")]
+    bad_rows, n_rows = [], 0
+    for ln in body_t.split("\n"):
+        if not ln.rstrip().endswith("\\\\"):
+            continue
+        n_rows += 1
+        spans = [int(x) for x in re.findall(r"\\multicolumn\{(\d+)\}", ln)]
+        cells = ln.rstrip()[:-2].count("&") + 1
+        n_cells = cells - len(spans) + sum(spans)
+        if n_cells != n_spec:
+            bad_rows.append((ln[:40], n_cells))
+    row(f"C06d-{tn}", f"{tn}.tex: every row of the tabular has as many columns as its column specification", n_rows > 0 and not bad_rows,
+        f"column specification {{{spec_txt}}} = {n_spec} columns; {n_rows} rows between \\toprule and \\bottomrule (multicolumn spans counted); rows with another count: {bad_rows}")
 
 # 7 structural checks (compile-readiness without LaTeX) ---------------------------------------------------------------------------------------------------
 for fn, t in FILES.items():

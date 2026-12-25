@@ -1,10 +1,11 @@
-"""Task 27, item F: Table I and Table II of version 6 of the letter.
+"""Task 27, item F: Table I and Table II of the letter (this file: version 7.0 of the text, Task 37).
 
     python task27_tables.py            # writes the two .tex files and the two value files
     python task27_tables.py --dry      # computes and checks, prints the tables, writes nothing
 
 Reads (never modifies): results/task27_distribution.csv (pooled_db = 10 log10 of the mean per-sample ratio over the test half, 6 decimals, written by
-task27_numbers.py from the per-sample arrays of kaggle/task25_outputs.zip), results/kaggle_task25_cells.csv (cross-check of those values), results/kaggle_task25_rate.csv.
+task27_numbers.py from the per-sample arrays of kaggle/task25_outputs.zip), results/kaggle_task25_cells.csv (cross-check of those values), results/kaggle_task25_rate.csv,
+results/task34_vp_rate.csv (the rate loss of ar_vp, Task 34; same columns).
 Writes: paper/table_wifo_v6.tex    (label tab:wifo,  single column, 18 WiFo sets, 20 dB, step-1 NMSE)
         paper/table_wifo2_v6.tex   (label tab:wifo2, table*, 7 WiFo-2 sets, history = horizon = 8)
         results/task27_table_wifo_v6_values.csv, results/task27_table_wifo2_v6_values.csv   (every printed cell with its source)
@@ -15,6 +16,9 @@ Blend-N = blend_dds_nz_fit. NMSE in dB (two decimals, rounded half up on the sto
 per user (three decimals) from kaggle_task25_rate.csv, gamma 10 dB, step 1, the largest user count stored for the set.
 Table I: WiFo from the u3 cells, everything else from the u3b cells; Hold, VP and AR-N must be identical in the two. Bold = lowest of VP, AR-N, WiFo, WiFo-2 in the row.
 Table II: bold = lowest of the single predictors shown in the block (VP, AR-N, WiFo-2); no bold in the rate block.
+Version 7.0: the rate block is VP, AR-N, WiFo-2, Ctrl, Blend-N (AR-N from the ar_dds rows: the unit files hold no rate for ar_dds_nz, and ar_dds is the same predictor
+in every cell); RM_070703 and RM_070704 get "--" there, because they are single-antenna links stored as four identical antennas (Task 36); the 10 dB block has no Ctrl
+column and the table no Source column; the captions are shorter.
 """
 import csv
 import io
@@ -37,6 +41,8 @@ def stop(msg):
 dist = pd.read_csv(os.path.join(R, "task27_distribution.csv"), dtype={"pooled_db": str})
 cells = pd.read_csv(os.path.join(R, "kaggle_task25_cells.csv"))
 rate = pd.read_csv(os.path.join(R, "kaggle_task25_rate.csv"), dtype=str)
+rate_vp = pd.read_csv(os.path.join(R, "task34_vp_rate.csv"), dtype=str)          # the rate loss of ar_vp (Task 34), same columns
+rate = pd.concat([rate, rate_vp], ignore_index=True)
 POOL = {(r.group, r.set, r.method, r.statistic): r.pooled_db for r in dist.itertuples()}
 
 # cross-check of the 6-decimal values against the 4-decimal cell file (every row of the distribution file)
@@ -102,12 +108,15 @@ for d in SETS18:
 W2 = [("RMC8", "RM_070703", "meas."), ("RMC9", "RM_070704", "meas."), ("RTC3", "SionnaRT15", "ray tr."), ("DEC3", "O1drone", "ray tr."),
       ("QC17", "D17", "sim."), ("QC18", "D18", "sim."), ("QC19", "D19", "sim.")]
 G20, G10 = "u1_s20_r50", "u1_s10_r50"
-LAB = {"hold": "Hold", "ar_vp": "VP", "ar_dds_nz": "AR-N", "model": "WiFo-2", "blend_holddd_nz_fit": "Ctrl", "blend_dds_nz_fit": "Blend-N"}
+LAB = {"hold": "Hold", "ar_vp": "VP", "ar_dds_nz": "AR-N", "ar_dds": "AR-N", "model": "WiFo-2", "blend_holddd_nz_fit": "Ctrl", "blend_dds_nz_fit": "Blend-N"}
 SINGLE = ("ar_vp", "ar_dds_nz", "model")
 BLOCKS_II = (("s20_step1", G20, "step1", ("hold", "ar_vp", "ar_dds_nz", "model", "blend_holddd_nz_fit", "blend_dds_nz_fit")),
              ("s20_horizon", G20, "overall", ("ar_vp", "model", "blend_dds_nz_fit")),
-             ("s10_step1", G10, "step1", ("ar_dds_nz", "model", "blend_holddd_nz_fit", "blend_dds_nz_fit")))
-RATE_M = ("model", "blend_holddd_nz_fit", "blend_dds_nz_fit")
+             ("s10_step1", G10, "step1", ("ar_dds_nz", "model", "blend_dds_nz_fit")))
+# version 7: VP and AR-N join the rate block (the unit files hold no rate for ar_dds_nz; ar_dds is the same predictor in every cell), and the two
+# measured sets get no rate: they are single-antenna links stored as four identical antennas (Task 36), so users cannot be separated in space
+RATE_M = ("ar_vp", "ar_dds", "model", "blend_holddd_nz_fit", "blend_dds_nz_fit")
+NO_RATE = ("RM_070703", "RM_070704")
 GAMMA = 10
 rows_II, vals_II, near_II = [], [], []
 for name, d, src in W2:
@@ -127,6 +136,9 @@ for name, d, src in W2:
         stop(f"no rate rows for {G20} {d}")
     U = users[0]
     for m in RATE_M:
+        if d in NO_RATE:
+            printed.append(("rate", m, None, False))
+            continue
         x = rate[(rate.group == G20) & (rate.set == d) & (rate.users == str(U)) & (rate.gamma_db.astype(float) == GAMMA) & (rate.method == m)]
         if len(x) != 1:
             stop(f"rate row count {len(x)} for {G20} {d} U={U} {m}")
@@ -138,11 +150,12 @@ for name, d, src in W2:
 
 # ----------------------------------------------------------------------------- tex
 CAP_I = (r"WiFo and WiFo-2 on the 18 WiFo test sets: step-1 NMSE (dB) on the test half, 20~dB observation noise, history and horizon of equal length. "
-         r"VP is the vector Prony predictor, AR-N the noise-aware joint AR, and Blend-N combines AR-N with WiFo-2. "
+         r"Blend-N combines AR-N with WiFo-2. "
          r"Lowest value among VP, AR-N, WiFo and WiFo-2 in bold.")
 CAP_II = (r"WiFo-2 on its seven zero-shot time-domain test sets, 8 observed and 8 predicted samples: NMSE (dB) on the test half and multi-user rate loss one step ahead "
-          r"(bit/s/Hz per user, $\gamma=10$~dB, 20~dB observation noise). Ctrl is the same blend as Blend-N with the denoised hold in place of AR-N. "
-          r"Lowest value among the single predictors (VP, AR-N, WiFo-2) of each NMSE group in bold.")
+          r"(bit/s/Hz per user, $\gamma=10$~dB, 20~dB observation noise). "
+          r"Lowest value among the single predictors (VP, AR-N, WiFo-2) of each NMSE group in bold. RMC8 and RMC9 are single-antenna measurements stored as four "
+          r"identical antennas, so no multi-user rate is given for them.")
 
 
 def table_I():
@@ -158,18 +171,18 @@ def table_I():
 
 def table_II():
     L = ["% Written by task27_tables.py from results/task27_distribution.csv (groups u1_s20_r50, u1_s10_r50) and results/kaggle_task25_rate.csv "
-         "(u1_s20_r50, gamma 10 dB, step 1, largest user count). Do not edit by hand.",
-         r"\begin{table*}[t]", r"\centering", r"\caption{" + CAP_II + "}", r"\label{tab:wifo2}", r"\footnotesize", r"\setlength{\tabcolsep}{2.8pt}",
+         "and results/task34_vp_rate.csv (u1_s20_r50, gamma 10 dB, step 1, largest user count). Do not edit by hand.",
+         r"\begin{table*}[t]", r"\centering", r"\caption{" + CAP_II + "}", r"\label{tab:wifo2}", r"\footnotesize", r"\setlength{\tabcolsep}{2.4pt}",
          # shrink only: scaled down to \textwidth when wider (single-column review version), never scaled up
          r"\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%",
-         r"\begin{tabular}{@{}ll" + "r" * 16 + r"@{}}", r"\toprule",
-         r" & & \multicolumn{6}{c}{20 dB, step 1} & \multicolumn{3}{c}{20 dB, full horizon} & \multicolumn{4}{c}{10 dB, step 1} & \multicolumn{3}{c}{Rate loss, 20 dB, step 1}\\",
-         r"\cmidrule(lr){3-8}\cmidrule(lr){9-11}\cmidrule(lr){12-15}\cmidrule(l){16-18}"]
+         r"\begin{tabular}{@{}l" + "r" * 17 + r"@{}}", r"\toprule",
+         r" & \multicolumn{6}{c}{20 dB, step 1} & \multicolumn{3}{c}{20 dB, full horizon} & \multicolumn{3}{c}{10 dB, step 1} & \multicolumn{5}{c}{Rate loss, 20 dB, step 1}\\",
+         r"\cmidrule(lr){2-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}\cmidrule(l){14-18}"]
     heads = [LAB[m] for _, _, _, meths in BLOCKS_II for m in meths] + [LAB[m] for m in RATE_M]
-    L.append("Set & Source & " + " & ".join(heads) + r"\\")
+    L.append("Set & " + " & ".join(heads) + r"\\")          # version 7: no Source column (Section II gives the sources)
     L.append(r"\midrule")
     for name, src, printed in rows_II:
-        L.append(f"{name} & {src} & " + " & ".join(tex_num(s, b) for _, _, s, b in printed) + r"\\")
+        L.append(f"{name} & " + " & ".join("--" if s is None else tex_num(s, b) for _, _, s, b in printed) + r"\\")
     L += [r"\bottomrule", r"\end{tabular}%", r"}", r"\end{table*}"]
     return "\n".join(L) + "\n"
 
@@ -224,7 +237,7 @@ for d, printed, best in rows_I:
     print("  " + d.ljust(4) + "".join((s + ("*" if i == best else " ")).rjust(9) for i, s in enumerate(printed)))
 print("TABLE II (printed values; * = bold; groups: 20 dB step 1 | 20 dB full horizon | 10 dB step 1 | rate loss)")
 for name, src, printed in rows_II:
-    print("  " + name.ljust(5) + " ".join((s + ("*" if b else " ")).rjust(7) for _, _, s, b in printed))
+    print("  " + name.ljust(5) + " ".join((("--" if s is None else s) + ("*" if b else " ")).rjust(7) for _, _, s, b in printed))
 print("\nNEAR-TIES for bold (two lowest of the bolded set within half a unit of the last printed digit):")
 for r in near_I:
     print("  Table I", r)

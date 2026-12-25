@@ -1,0 +1,15 @@
+model initialized!
+16:31:06 WiFo-2 Base-Dense on the CPU, float32, 16462336 parameters, torch 2.15.0+cu132, 2 threads
+16:31:06 RM_070703 (2000, 2, 16, 4, 64): the 4 antennas are bit-identical in 2000 of 2000 samples
+/home/claude/rel/ECE-Letter/task36_measured_copies.py:163: RuntimeWarning: overflow encountered in cast
+  if not (np.isfinite(np.float32(arr_r[key])).all() and np.isfinite(np.float32(arr_r["eo." + m])).all()):
+16:34:59 u1_RM_070703_s20_r50     WiFo-2 step 1: -21.78 dB released (-21.78 in Task 25), -21.80 dB with the copies averaged; AR-N (p, q): (4, 'q25') released, (4, 'q50') averaged; 233 s
+16:38:59 u1_RM_070703_s20_r25     WiFo-2 step 1: -21.73 dB released (-21.73 in Task 25), -21.75 dB with the copies averaged; AR-N (p, q): (6, 'q10') released, (6, 'q10') averaged; 240 s
+16:42:36 u1_RM_070703_s10_r50     WiFo-2 step 1: -21.11 dB released (-21.11 in Task 25), -21.24 dB with the copies averaged; AR-N (p, q): (4, 'q25') released, (4, 'q25') averaged; 217 s
+16:45:50 u1_RM_070703_s10_r25     WiFo-2 step 1: -21.15 dB released (-21.15 in Task 25), -21.28 dB with the copies averaged; AR-N (p, q): (6, 'q10') released, (6, 'q10') averaged; 194 s
+16:45:50 RM_070704 (2000, 2, 16, 4, 64): the 4 antennas are bit-identical in 2000 of 2000 samples
+16:49:16 u1_RM_070704_s20_r50     WiFo-2 step 1: -16.52 dB released (-16.52 in Task 25), -16.52 dB with the copies averaged; AR-N (p, q): (4, 'q50') released, (4, 'q50') averaged; 205 s
+16:53:23 u1_RM_070704_s20_r25     WiFo-2 step 1: -16.46 dB released (-16.46 in Task 25), -16.47 dB with the copies averaged; AR-N (p, q): (6, 'q25') released, (6, 'q25') averaged; 247 s
+16:56:51 u1_RM_070704_s10_r50     WiFo-2 step 1: -16.25 dB released (-16.25 in Task 25), -16.31 dB with the copies averaged; AR-N (p, q): (4, 'q50') released, (4, 'q50') averaged; 209 s
+17:05:11 u1_RM_070704_s10_r25     WiFo-2 step 1: -16.26 dB released (-16.26 in Task 25), -16.29 dB with the copies averaged; AR-N (p, q): (6, 'q25') released, (6, 'q50') averaged; 500 s
+17:05:11 8 cells; released-input check: 384 rows, 0 outside the limits (none of them a reported method); 34.1 min

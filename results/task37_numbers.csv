@@ -1,0 +1,141 @@
+key,value,detail
+selfcheck.ar_vp_minus_model.rows,156,all verdicts equal to task27_pairs.csv; largest difference 5.0e-05 dB
+steps.ar_vp_lower_than_wifo.18sets,16 8 3 1 1 0 0 0 0 0 0 0,sets with the lower NMSE at steps 1(of 18) 2(of 18) 3(of 18) 4(of 18) 5(of 18) 6(of 18) 7(of 18) 8(of 18) 9(of 9) 10(of 9) 11(of 9) 12(of 9)
+steps.ar_dds_nz_lower_than_wifo.18sets,14 10 8 5 5 3 1 1 0 0 0 0,sets with the lower NMSE at steps 1(of 18) 2(of 18) 3(of 18) 4(of 18) 5(of 18) 6(of 18) 7(of 18) 8(of 18) 9(of 9) 10(of 9) 11(of 9) 12(of 9)
+steps.ar_vp_lower_than_wifo2.18sets,14 8 5 3 3 2 2 2 1 0 0 0,sets with the lower NMSE at steps 1(of 18) 2(of 18) 3(of 18) 4(of 18) 5(of 18) 6(of 18) 7(of 18) 8(of 18) 9(of 9) 10(of 9) 11(of 9) 12(of 9)
+steps.ar_dds_nz_lower_than_wifo2.18sets,14 11 8 7 5 5 4 5 6 5 5 3,sets with the lower NMSE at steps 1(of 18) 2(of 18) 3(of 18) 4(of 18) 5(of 18) 6(of 18) 7(of 18) 8(of 18) 9(of 9) 10(of 9) 11(of 9) 12(of 9)
+steps.ar_vp_lower_than_wifo2.own7sets.s20_r50,4 3 2 1 0 1 1 1,steps 1 to 8 of 7 sets
+hold.step1.four_lowest_sets,D3;D8;D12;D15,NMSE -19.21 -18.40 -16.23 -14.54; fifth D1 -12.40
+nmse.step1.ar_vp_vs_wifo.18sets,"16 better, 1 tied, 1 worse",tied D12; worse D15
+nmse.step1.ar_vp_vs_wifo2.18sets,"14 better, 0 tied, 4 worse",tied ; worse D3;D8;D12;D15
+nmse.step1.ar_vp_not_better_than_a_model.sets,D3;D8;D12;D15,union over WiFo and WiFo-2
+nmse.step1.ar_vp_vs_wifo.on_wifo2_sets.20dB,"13 better, 1 tied, 0 worse",14 cases; tied QC18
+measured.released.step1.vp_minus_wifo2,0.98 to 5.10,"0 better, 0 tied, 8 worse (Task 25 unit files)"
+measured.released.step1.arn_minus_wifo2,0.50 to 3.04,"0 better, 0 tied, 8 worse (Task 25 unit files)"
+measured.released.step1.blend_minus_wifo2,-0.40 to -0.12,"8 better, 0 tied, 0 worse (Task 25 unit files)"
+measured.released.step1.ctrl_minus_wifo2,-0.37 to -0.07,"8 better, 0 tied, 0 worse (Task 25 unit files)"
+measured.released.step1.blend_minus_ctrl,-0.18 to -0.02,"8 better, 0 tied, 0 worse (Task 25 unit files)"
+task36.identical_antennas,RMC8 2000 of 2000; RMC9 2000 of 2000,samples whose four antennas are bit-identical
+task36.released_check.model_free.max_rel_per_sample,5.94e-08,48 rows (limit 2e-6)
+task36.released_check.with_model.max_abs_db,0.0050,"331 rows, CPU float32 here against GPU bfloat16 in Task 25 (limit 0.05 dB)"
+task36.released.step1.vp_minus_wifo2,0.97 to 5.10,"0 better, 0 tied, 8 worse (8 cases)"
+task36.released.step1.arn_minus_wifo2,0.51 to 3.04,"0 better, 0 tied, 8 worse (8 cases)"
+task36.released.step1.hold_minus_wifo2,3.42 to 11.71,"0 better, 0 tied, 8 worse (8 cases)"
+task36.released.step1.blend_minus_wifo2,-0.40 to -0.12,"8 better, 0 tied, 0 worse (8 cases)"
+task36.released.step1.ctrl_minus_wifo2,-0.37 to -0.07,"8 better, 0 tied, 0 worse (8 cases)"
+task36.released.step1.blend_minus_ctrl,-0.18 to -0.02,"8 better, 0 tied, 0 worse (8 cases)"
+task36.released.step1.gain_minus_wifo2,-0.21 to 0.00,"6 better, 2 tied, 0 worse (8 cases)"
+task36.released.step1.vp_minus_arn,-0.38 to 2.06,"1 better, 1 tied, 6 worse (8 cases)"
+task36.released.overall.vp_minus_wifo2,0.94 to 4.87,"0 better, 0 tied, 8 worse"
+task36.averaged.step1.vp_minus_wifo2,0.36 to 3.52,"0 better, 0 tied, 8 worse (8 cases)"
+task36.averaged.step1.arn_minus_wifo2,0.36 to 1.69,"0 better, 0 tied, 8 worse (8 cases)"
+task36.averaged.step1.hold_minus_wifo2,2.50 to 6.80,"0 better, 0 tied, 8 worse (8 cases)"
+task36.averaged.step1.blend_minus_wifo2,-0.52 to -0.18,"8 better, 0 tied, 0 worse (8 cases)"
+task36.averaged.step1.ctrl_minus_wifo2,-0.40 to -0.11,"8 better, 0 tied, 0 worse (8 cases)"
+task36.averaged.step1.blend_minus_ctrl,-0.24 to -0.01,"7 better, 1 tied, 0 worse (8 cases)"
+task36.averaged.step1.gain_minus_wifo2,-0.20 to 0.00,"6 better, 2 tied, 0 worse (8 cases)"
+task36.averaged.step1.vp_minus_arn,-1.02 to 2.03,"1 better, 0 tied, 7 worse (8 cases)"
+task36.averaged.overall.vp_minus_wifo2,0.48 to 3.21,"0 better, 0 tied, 8 worse"
+task36.released.step1.wifo2_output_averaged_minus_wifo2,-0.18 to -0.06,"8 better, 0 tied, 0 worse (WiFo-2's own output averaged over the copies)"
+task36.step1.change_when_copies_averaged.wifo2,-0.13 to -0.00,"averaged minus released, dB; largest magnitude 0.13"
+task36.step1.change_when_copies_averaged.vp,-2.35 to -0.04,"averaged minus released, dB; largest magnitude 2.35"
+task36.step1.change_when_copies_averaged.arn,-1.56 to 0.01,"averaged minus released, dB; largest magnitude 1.56"
+task36.step1.change_when_copies_averaged.hold,-5.04 to -0.74,"averaged minus released, dB; largest magnitude 5.04"
+task36.step1.change_when_copies_averaged.blend,-0.28 to -0.02,"averaged minus released, dB; largest magnitude 0.28"
+task36.step1.change_when_copies_averaged.ctrl,-0.22 to -0.01,"averaged minus released, dB; largest magnitude 0.22"
+nmse.step1.blend_vs_ar_vp.with_wifo2.18sets,"15 better, 1 tied, 2 worse",tied D17; worse D7;D16
+nmse.overall.blend_vs_ar_vp.with_wifo2.18sets,"18 better, 0 tied, 0 worse",tied ; worse 
+nmse.step1.blend_vs_ar_vp.with_wifo.18sets,"15 better, 2 tied, 1 worse",tied D7;D17; worse D16
+nmse.overall.blend_vs_ar_vp.with_wifo.18sets,"18 better, 0 tied, 0 worse",tied ; worse 
+nmse.step1.blend_vs_ar_vp.wifo2_sets.28cases,"27 better, 1 tied, 0 worse",tied RTC3 u1_s20_r25
+ext.order_is_the_largest.set_setting_pairs,32 of 46,units: 53 of 78
+ext.ar_vp_minus_ar_ext.where_largest_order.max_abs_db,0.0002,step 1; ar_ext is vector Prony in these units
+nmse.step1.blend_vs_blend_ext.with_wifo.18sets,"7 better, 2 tied, 9 worse","18 cells, -1.39 to 1.88 dB; Blend-N worse: D1;D3;D4;D7;D8;D11;D12;D16;D17"
+nmse.overall.blend_vs_blend_ext.with_wifo.18sets,"7 better, 3 tied, 8 worse","18 cells, -0.35 to 0.19 dB; Blend-N worse: D1;D3;D4;D6;D7;D8;D16;D17"
+nmse.step1.blend_vs_blend_with_vp.with_wifo.18sets,"2 better, 0 tied, 9 worse",only the 11 cells where ar_ext is vector Prony
+nmse.step1.blend_vs_blend_ext.with_wifo2.18sets,"7 better, 2 tied, 9 worse","18 cells, -1.40 to 2.26 dB; Blend-N worse: D1;D3;D4;D7;D8;D11;D12;D16;D17"
+nmse.overall.blend_vs_blend_ext.with_wifo2.18sets,"7 better, 3 tied, 8 worse","18 cells, -0.70 to 0.25 dB; Blend-N worse: D1;D4;D6;D7;D8;D12;D16;D17"
+nmse.step1.blend_vs_blend_with_vp.with_wifo2.18sets,"2 better, 0 tied, 9 worse",only the 11 cells where ar_ext is vector Prony
+nmse.step1.blend_vs_blend_ext.wifo2_sets.20dB,"7 better, 2 tied, 5 worse","14 cells, -2.19 to 2.61 dB; Blend-N worse: RMC8@s20_r50;QC17@s20_r50;RMC8@s20_r25;QC17@s20_r25;RTC3@s20_r25"
+nmse.overall.blend_vs_blend_ext.wifo2_sets.20dB,"6 better, 1 tied, 7 worse","14 cells, -2.19 to 1.60 dB; Blend-N worse: RMC8@s20_r50;QC17@s20_r50;QC19@s20_r50;RMC8@s20_r25;QC17@s20_r25;RTC3@s20_r25;QC19@s20_r25"
+nmse.step1.blend_vs_blend_with_vp.wifo2_sets.20dB,"4 better, 2 tied, 4 worse",only the 10 cells where ar_ext is vector Prony
+nmse.step1.blend_vs_blend_ext.wifo2_sets.10dB,"13 better, 1 tied, 0 worse","14 cells, -2.49 to 0.01 dB; Blend-N worse: "
+nmse.overall.blend_vs_blend_ext.wifo2_sets.10dB,"14 better, 0 tied, 0 worse","14 cells, -1.52 to -0.02 dB; Blend-N worse: "
+nmse.step1.blend_vs_blend_with_vp.wifo2_sets.10dB,"10 better, 1 tied, 0 worse",only the 11 cells where ar_ext is vector Prony
+rate.multi_antenna_wifo2_sets,RTC3;DEC3;QC17;QC18;QC19,5 sets x 2 noise levels x 2 horizons = 20 cases; primary U RTC3=4 DEC3=4 QC17=4 QC18=4 QC19=4; RMC8=2 RMC9=2
+rate.s20_r50.wifo2_loss_percent_of_perfect,3.06 to 12.96,"step 1, gamma 10 dB, 5 sets"
+rate.s20_r50.blend_lowers_wifo2_loss_by_percent,40.15 to 81.62,5 sets
+rate.s20_r50.ctrl_lowers_wifo2_loss_by_percent,1.24 to 27.94,5 sets
+rate.step1.blend_vs_wifo2.g10_Umax,"20 better, 0 tied, 0 worse",20 cases
+rate.step1.blend_vs_ctrl.g10_Umax,"20 better, 0 tied, 0 worse",20 cases
+rate.step1.ctrl_vs_wifo2.g10_Umax,"17 better, 2 tied, 1 worse",20 cases
+rate.step1.blend_vs_wifo2.g0_Umax,"20 better, 0 tied, 0 worse",20 cases
+rate.step1.blend_vs_ctrl.g0_Umax,"20 better, 0 tied, 0 worse",20 cases
+rate.step1.ctrl_vs_wifo2.g0_Umax,"17 better, 2 tied, 1 worse",20 cases
+rate.step1.blend_vs_wifo2.g20_Umax,"20 better, 0 tied, 0 worse",20 cases
+rate.step1.blend_vs_ctrl.g20_Umax,"20 better, 0 tied, 0 worse",20 cases
+rate.step1.ctrl_vs_wifo2.g20_Umax,"17 better, 1 tied, 2 worse",20 cases
+rate.step1.blend_vs_wifo2.g10_U2,"20 better, 0 tied, 0 worse",20 cases
+rate.step1.blend_vs_ctrl.g10_U2,"20 better, 0 tied, 0 worse",20 cases
+rate.step1.ctrl_vs_wifo2.g10_U2,"18 better, 2 tied, 0 worse",20 cases
+rate.step1.arn_vs_wifo2.20dB,"10 better, 0 tied, 0 worse",10 cases
+rate.step1.ar_vp_vs_wifo2.20dB,"6 better, 0 tied, 4 worse",10 cases; better DEC3;QC17;QC19
+rate.step1.arn_vs_wifo2.10dB,"4 better, 2 tied, 4 worse",10 cases
+rate.step1.ar_vp_vs_wifo2.10dB,"0 better, 0 tied, 10 worse",10 cases; better 
+rate.step1.ar_vp_vs_wifo.18sets,"14 better, 1 tied, 3 worse",tied D3; worse D8;D12;D15
+rate.18sets.blend_lowers_wifo_loss_by_percent,36.11 to 72.05,18 sets
+rate.step1.blend_vs_wifo.18sets,"18 better, 0 tied, 0 worse",
+rate.step1.ar_vp_vs_wifo2.18sets,"13 better, 0 tied, 5 worse",tied ; worse D3;D6;D8;D12;D15
+rate.18sets.blend_lowers_wifo2_loss_by_percent,22.78 to 84.79,18 sets
+rate.step1.blend_vs_wifo2.18sets,"18 better, 0 tied, 0 worse",
+rate.step1.ar_vp_vs_arn.wifo2_sets,"0 better, 0 tied, 20 worse",20 cases
+rate.step1.ar_vp_vs_arn.18sets,"3 better, 2 tied, 13 worse",better D7;D16;D17; tied D4;D8
+rate.step1.ar_vp_vs_arn.pairs_worse,33 of 38,set-setting pairs
+rate.step1.ar_vp_loss_over_arn_loss.wifo2_sets,1.278 to 4.854,20 cases
+nmse.step1.ar_vp_vs_arn.wifo2_multi_antenna.20dB,"3 better, 2 tied, 5 worse",10 cases; better QC17 u1_s20_r50;QC17 u1_s20_r25;RTC3 u1_s20_r25
+sgcs.step1.ar_vp_below_arn.wifo2_multi_antenna,20 of 20,cases
+sgcs.mean_over_steps.ar_vp_below_arn.wifo2_multi_antenna,16 of 20,cases
+rate.step1.wifo2_vs_hold.DEC3.s20_r50,"0 better, 0 tied, 1 worse",WiFo-2 minus hold 0.1095 bit/s/Hz
+sgcs.step1.hold.DEC3.s20_r50,0.977,
+sgcs.step1.model.DEC3.s20_r50,0.964,
+nmse.step1.hold_minus_wifo2.DEC3.s20_r50,11.62,dB
+rate.perfect_step1.RTC3.s20_r50,0.994,bit/s/Hz per user (low; the cause was not examined)
+robust.median.sign_of_ar_vp_minus_model.step1,74 of 78,units where the per-sample median and the pooled NMSE order VP and the model alike
+robust.median.ar_vp_lower_than_wifo.18sets,"16 by the median, 16 pooled","of 18 sets, step 1"
+robust.median.ar_vp_lower_than_wifo2.18sets,"13 by the median, 14 pooled","of 18 sets, step 1"
+robust.median.ar_vp_lower_than_wifo2.own7sets.s20_r50,"4 by the median, 4 pooled","of 7 sets, step 1"
+robust.median.ar_vp_lower_than_wifo2.own7sets.s20_r25,"4 by the median, 4 pooled","of 7 sets, step 1"
+robust.all_resamples.step1.ar_vp_vs_wifo.18sets,"16 better, 2 tied, 0 worse","verdict only if all 4,000 resamples agree in sign"
+robust.all_resamples.step1.ar_vp_vs_wifo2.18sets,"13 better, 1 tied, 4 worse","verdict only if all 4,000 resamples agree in sign"
+robust.all_resamples.step1.ar_vp_vs_wifo2.own7sets.s20_r50,"3 better, 1 tied, 3 worse","verdict only if all 4,000 resamples agree in sign"
+robust.all_resamples.step1.ar_vp_vs_wifo2.own7sets.s20_r25,"4 better, 0 tied, 3 worse","verdict only if all 4,000 resamples agree in sign"
+robust.all_resamples.step1.ar_vp_vs_wifo2.own7sets.s10_r50,"0 better, 1 tied, 6 worse","verdict only if all 4,000 resamples agree in sign"
+robust.all_resamples.step1.ar_vp_vs_wifo2.own7sets.s10_r25,"0 better, 2 tied, 5 worse","verdict only if all 4,000 resamples agree in sign"
+check.task36_nmse_csv_from_arrays,120 rows,largest difference 4.9e-05 dB
+check.task36_diffs_csv_from_arrays,272 rows,all verdicts equal; largest difference of a value or interval end 5.0e-05 dB
+check.task34_rate_csv_from_arrays,414 rows,largest difference 5.0e-09 bit/s/Hz
+check.task34_diffs_csv_from_arrays,1656 rows,ar_vp minus model and ar_vp minus ar_dds; all verdicts equal; largest difference 5.0e-09 bit/s/Hz
+task38.checks,"46 cells, all passed",full rank reproduces the stored ar_vp errors to a relative 5.9e-08
+task38.vp_tk.full_rank_chosen,20 of 46,"cells where the rank chosen on noisy data is L - 1, i.e. vp_tk is ar_vp"
+task38.step1.vp_tk_minus_ar_vp.quadriga_and_deepmimo_sets,-0.10 to 0.02,"34 cells; 12 better, 22 tied, 0 worse; largest magnitude 0.10 dB"
+task38.step1.vp_tk_minus_ar_vp.RMC8_RMC9_RTC3,-0.93 to -0.16,"12 cells; 12 better, 0 tied, 0 worse; largest magnitude 0.93 dB"
+task38.step1.vp_tk.verdicts_against_the_model_that_differ_from_ar_vp,0 of 78,
+task38.overall.vp_tk.verdicts_against_the_model_that_differ_from_ar_vp,0 of 78,
+task38.step1.vp_tk_vs_arn.wifo2_sets.10dB,"0 better, 1 tied, 13 worse",14 cells
+task38.step1.vp_tk_vs_arn.wifo2_sets.20dB,"5 better, 2 tied, 7 worse",14 cells
+task38.step1.vp_tk_vs_arn.18sets,"8 better, 2 tied, 8 worse",18 cells
+task38.step1.vp_tk_minus_wifo2.measured,0.53 to 4.64,"0 better, 0 tied, 8 worse"
+task38.step1.vp_tk99_minus_ar_vp.quadriga_and_deepmimo_sets,0.00 to 0.00,"34 cells; 0 better, 34 tied, 0 worse; largest magnitude 0.00 dB"
+task38.step1.vp_tk99_minus_ar_vp.RMC8_RMC9_RTC3,0.00 to 0.00,"12 cells; 0 better, 12 tied, 0 worse; largest magnitude 0.00 dB"
+task38.step1.vp_tk99.verdicts_against_the_model_that_differ_from_ar_vp,0 of 78,
+task38.overall.vp_tk99.verdicts_against_the_model_that_differ_from_ar_vp,0 of 78,
+task38.step1.vp_tk99_vs_arn.wifo2_sets.10dB,"0 better, 1 tied, 13 worse",14 cells
+task38.step1.vp_tk99_vs_arn.wifo2_sets.20dB,"4 better, 3 tied, 7 worse",14 cells
+task38.step1.vp_tk99_vs_arn.18sets,"8 better, 2 tied, 8 worse",18 cells
+task38.step1.vp_tk99_minus_wifo2.measured,0.98 to 5.10,"0 better, 0 tied, 8 worse"
+task38.vp_tk99.cells_where_the_0.99_rule_removes_a_singular_value_in_any_test_sample,0 of 46,"Yin et al., Eq. (61)"
+task38.vp_tk99.mean_rank_over_history_minus_1,1.000 to 1.000,"mean rank kept by the 0.99 rule, as a share of L - 1, per unit"
+task38.rate.step1.vp_tk_vs_arn.pairs_worse,33 of 38,"WiFo-2 sets 0 better, 0 tied, 20 worse; 18 WiFo sets 3 better, 2 tied, 13 worse"
+task38.rate.step1.vp_tk_vs_wifo2.wifo2_sets.20dB,"6 better, 0 tied, 4 worse",10 cases
+task38.rate.step1.vp_tk_vs_wifo2.wifo2_sets.10dB,"0 better, 0 tied, 10 worse",10 cases
+check.task38_nmse_diffs_csv_from_arrays,624 rows,vp_tk and vp_tk99 minus model and minus ar_vp; all verdicts equal; largest difference 5.0e-05 dB

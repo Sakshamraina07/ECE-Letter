@@ -1,0 +1,21 @@
+Task 36 run environment (planning chat's cloud workspace, 25 Dec 2026)
+platform: Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39
+python: 3.13.18
+numpy: 2.5.3
+torch: 2.15.0+cu132 (CPU only, float32, 2 threads)
+timm: 1.0.32
+einops: 0.8.2
+h5py: 3.16.0
+psutil: 7.2.2
+pandas: 3.0.5
+joblib: 1.6.0
+cpu cores: 2; no GPU
+code: clone of https://github.com/Sakshamraina07/ECE-Letter at commit 2ec6707c633aa1dee50815b38d45833a7236abe9, plus task36_measured_copies.py
+WiFo-2 code: https://github.com/PKU-PCNI/WiFo-2 at commit f9a9368cffb05f66716404960b89b4bcf90db7e9
+WiFo-2 checkpoint: Base-dense/model_best.pkl of the pinned Hugging Face revision, 65,915,784 bytes, sha256 e097ba4a32511d78d244fceaba64d7e76f734bd09cd9d7c9e16c99d42c0d8a60 (16,462,336 parameters)
+unit files: kaggle/task25_outputs.zip of that commit, unpacked (task25/units)
+test files: RM_070703/X_test.pt and RM_070704/X_test.pt of pku-pcni-lab/WiFo-2 at revision d624bd7211a3c12c5599f3d0fdde16b0c452a414 (65,537,591 bytes each; size and sha256 equal to the table of README.md)
+command: python task36_measured_copies.py --data DATA --units task25/units --w2-code WiFo-2 --ckpt model_best.pkl --out OUT
+result: 8 cells; released-input check: 384 rows, 0 outside the limits; 34.1 min (the machine ran a second job at the same time; the first run took 27.5 min)
+note: timm here is 1.0.32, on Kaggle (Task 25) 0.9.2; the released-input check (WiFo-2 within 0.005 dB of Task 25 in every cell and statistic) covers the difference.
+note: a RuntimeWarning "overflow encountered in cast" appears once in the log. It comes from the float32 copy of a predictor of Task 25 that diverges and is not reported; the script marks such rows "not finite in float32".
