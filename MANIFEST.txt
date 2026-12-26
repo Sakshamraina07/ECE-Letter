@@ -2,15 +2,17 @@ MANIFEST of this folder: size in bytes, sha256, path (every file except MANIFEST
        165  5576defecae36a0c7c95fce8e41efe2c11903f23727cd20f163f8c0f6062d087  .gitattributes
         26  a9965694de263767d03bb4f912941429f827355bea68e7de9138ecfd8bbd60da  .gitignore
       1087  16aaa5d254b50b8d46df984538f9357ba2a193f9592a8f2975ffa2e82214a38d  LICENSE
-     13561  cd58098e53d259ac988f77a2f729f3e70aa7a84b854a8d6735fa59f2d001f7b4  README.md
+     14307  786589526d4278165c5cebbf044cf6c8a2478cdb751f6bf30377dd5e92120e16  README.md
      37347  248790e8377f7e1904cea54b7cc365f47284c5562be95aa1a25830d2d45bcae0  baselines_wifo.py
      17362  3b52fcdf4b385becd3d5c238b668998497fa3b86595166dfab81b7cb463b175f  build_kaggle_task07.py
+     15235  fd75618c925d2070ee6b3fdbb8b063ca4f798d5edf627a4abbdd30ddc270fa3f  build_kaggle_task15b.py
      13412  d5ad958cf787eb5e4b7da7f9e63e091bc3df12d13d9f7efa108c7ffad76eab5b  build_kaggle_task17.py
      20750  84db3a59b1454c94e051081d7948406a51cf47725cae756e4689d43642a9d75e  build_kaggle_task25.py
      23418  66a0985d4178f55c73ed5ef5f463051a4c833943958f08c8f805087500e319ea  fair_wifo.py
       2933  d5cccb9bdb4419c32e2932c068a6d94c576f662d607284e71303baab3f206328  finetune_pilot.py
       4043  533d92321d40ec433010aaf1ea85ac03231929bcb1e6167c0083e6ecfbe9171f  import_task25_results.py
-     30860  7b616534222f6f45c993a2affd32f106c94148a2ab0a935508209314a3f03461  kaggle/HOW_TO_RUN_task25.md
+     17891  601b4fb9354b0749a89720bc2fc900e16b46516eac2fbcc696a2f336f98e9383  kaggle/HOW_TO_RUN_task15b.md
+     31084  b1a5d630dbb956afdd3096540d9bf1dbb62b7d20dae0385df932a031b84bc334  kaggle/HOW_TO_RUN_task25.md
       7384  51ee8010ab207fbac799c296ae15921b252ebb24caee57b0ff3d343843e1927c  kaggle/run_task25_locally.py
      33601  e25a15d6cc7ffa279c92721a04f33e88d308652bc324f5798f276f809c20ec14  kaggle/task25_cells.py
      39959  e68023b34172bbbbc2c5397fa1673cff435cd4a0a39bcce5c8254c0c2d297dab  kaggle/task25_cells_tail.py
@@ -143,4 +145,4 @@ MANIFEST of this folder: size in bytes, sha256, path (every file except MANIFEST
       2772  9a57de01774dc61090a8aba59ed20691ffef5d3335c6398084d84770455f4cf1  task41_user_correlation.py
      30824  5de4b2ce54d2c9108561dae0b8f30152ea8e5892f8f6a05fd426d8bf45be3ad4  wifo_eval.py
       6356  b8071f7b96b26c97c19a1f025a4f2ba2f2abca88780aebca50f41cdfe43bed28  wifo_setup.py
-144 files, 57,682,050 bytes (55.01 MiB), not counting MANIFEST.txt
+146 files, 57,716,146 bytes (55.04 MiB), not counting MANIFEST.txt

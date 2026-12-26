@@ -1,5 +1,7 @@
 # Task 25, revision 25b, on Kaggle (control run on top of Task 20: hold blends, a gain on the model, longer AR orders, vector Prony, U3b; and, new in 25b, selection without clean data, fixed settings, PAD, SGCS): how to run it
 
+These are the authors' run notes, kept as they were used. `wireless-tsfm-code` is a private Kaggle dataset that you create yourself; its base folder `wireless_tsfm_code_task15b` is described in `HOW_TO_RUN_task15b.md`. The upload packages are not part of this repository (see the README).
+
 This is an add-on run, like Tasks 17 and 20. It reuses the `wireless_tsfm_code_task15b` folder that is already in your Kaggle dataset `wireless-tsfm-code` (the 82 MB zip with the Task 15b code and the WiFo-Base
 weights), so **you upload one small zip (138 KB), not the 82 MB again.** No earlier file or result is changed; every new file has a `task25` name. **Revision 25b replaces the first Task 25 build under the same file names: if you uploaded the first build, upload the new zip as a further new version of the dataset (part A) and import the notebook again (part B). A zip written by the first build is not accepted by `import_task25_results.py`.** The notebook has the conventions of Tasks 11c, 15b, 17 and 20:
 a switch `MODE = "TINY"` / `"FULL"`, units saved one by one and skipped when the notebook is run again, files found by name under `/kaggle/input` and checked by sha256, and a `STOP:` message that names the file or the gate.
@@ -77,7 +79,7 @@ Both are in this folder (`kaggle`). Hashes are of the files as built.
   - `task25_reference.json.gz` (93,635 bytes, sha256 e4253047ae17e82d292e319b4c5bd34fa78e109d8e6c72357f75196eaa8ef95f; decompressed sha256 57b6823d4542cc8da53a86e1be2936e01c042fd17dbc6fda6d222ecee1aed4b4): the pins of Task 15b (WiFo-2 and WiFo files), the sha256 of the ten code files, the Task 15b, Task 17 and Task 20 values of the 60 cells (gates G10, G11, G13, G14), and the time estimates.
 
 Everything else is found in the folder `wireless_tsfm_code_task15b` (already in your dataset) by sha256: `switching.py`, `finetune_pilot.py`, `wifo_eval.py`, `baselines_wifo.py`, `fair_wifo.py`, `task15b_core.py`, `task15b_bf16_force.py`, and the folder `WiFo/` with the official code and `wifo_base.pkl`.
-Kaggle's menus change from time to time. The labels below are those of `HOW_TO_RUN_task20.md`, which worked. If a button is not where the step says, look for the same word elsewhere on the page.
+Kaggle's menus change from time to time. If a button is not where the step says, look for the same word elsewhere on the page.
 
 ## A. Upload the add-on zip as a new version of the dataset `wireless-tsfm-code`
 

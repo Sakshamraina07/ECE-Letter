@@ -19,9 +19,10 @@ This repository matches the submitted text of the letter (December 2026).
 |---|---|
 | **Kaggle run** | |
 | `kaggle/task25_kaggle.ipynb`, `kaggle/task25_cells*.py`, `kaggle/task25_ref_cell.py` | The notebook and the sources of its cells |
-| `kaggle/HOW_TO_RUN_task25.md`, `kaggle/run_task25_locally.py` | Run notes; a small test mode on a laptop |
+| `kaggle/HOW_TO_RUN_task25.md`, `kaggle/HOW_TO_RUN_task15b.md`, `kaggle/run_task25_locally.py` | Run notes (the second describes the base package); a small test mode on a laptop |
 | `kaggle/task25_outputs.zip` | Archive of the full run: 78 units of per-sample errors, CSV files, status and environment files (no console log) |
 | `build_kaggle_task25.py`, `build_kaggle_task07.py`, `build_kaggle_task17.py`, `task17_timing.py` | Build the upload package |
+| `build_kaggle_task15b.py` | Builds the base package (the project code and the WiFo-Base checkpoint) |
 | `switching.py`, `finetune_pilot.py`, `wifo_setup.py`, `wifo_eval.py`, `baselines_wifo.py`, `fair_wifo.py`, `paper_results.py`, `task15b_core.py`, `task15b_bf16_force.py`, `task17_core.py`, `task20_core.py`, `task25_core.py` | Modules that the notebook and the other scripts import |
 | `import_task25_results.py` | Copies the CSV files of the archive to `results/` |
 | **Statistics** | |
@@ -60,9 +61,9 @@ python task41_numbers.py
 
 They read the unit files in `kaggle/task25_outputs.zip` and the files of the CPU computations, and recompute `results/task27_*.csv`, `results/task25_summary_*.csv`, `results/task37_numbers.csv` and `results/task41_numbers.csv` (221 rows) with `results/task41_pooled.csv`. Time on the test laptop: about 4 min in total.
 
-**(c) The experiments on Kaggle.** Follow `kaggle/HOW_TO_RUN_task25.md`: build the upload package, run `task25_kaggle.ipynb` with `MODE = "TINY"` and then `"FULL"` (one Tesla T4, 3.54 GPU hours for 78 units), and import the archive with `import_task25_results.py`.
+**(c) The experiments on Kaggle.** The run was made with `kaggle/task25_kaggle.ipynb` on one Tesla T4 (78 units, 3.54 GPU hours). The notebook needs an upload package with the code of this repository, the WiFo-Base checkpoint and a reference file. The packages are not included, because they contain third-party code and a checkpoint, and the builders (`build_kaggle_task*.py`) also read files of the authors' laptop that are not included; the builders are kept as the record of how the packages were made. `kaggle/HOW_TO_RUN_task15b.md` and `kaggle/HOW_TO_RUN_task25.md` are the authors' run notes. To rerun, assemble the package as they describe, run the notebook with `MODE = "TINY"` and then `"FULL"`, and import the archive with `import_task25_results.py`.
 
-**What cannot be rerun here.** The source of the letter is not included, so `task28_audit.py` and `task28_text_checks.py` cannot be rerun. The models need a GPU. The test sets and checkpoints are not redistributed; the CPU computations of `task34_vp_rate.py` to `task41_user_correlation.py` need the test files at the revisions below.
+**What cannot be rerun here.** The source of the letter is not included, so `task28_audit.py` and `task28_text_checks.py` cannot be rerun. The models need a GPU. The test sets and checkpoints are not redistributed; the CPU computations of `task34_vp_rate.py` to `task41_user_correlation.py` need the test files at the revisions below. The Kaggle upload packages cannot be rebuilt from this repository alone.
 
 ## Data, models and third-party code
 
