@@ -1,0 +1,5 @@
+02:56:11 D17         antennas  8, 1500 pairs: median correlation 0.3653, share above 0.9 0.0080, perfect-CSI rate 2.8885 bit/s/Hz
+02:56:11 D18         antennas 16, 1500 pairs: median correlation 0.3788, share above 0.9 0.0007, perfect-CSI rate 3.8986 bit/s/Hz
+02:56:12 D19         antennas 16, 1500 pairs: median correlation 0.2013, share above 0.9 0.0080, perfect-CSI rate 4.4452 bit/s/Hz
+02:56:12 O1drone     antennas 16, 1500 pairs: median correlation 0.2260, share above 0.9 0.1073, perfect-CSI rate 3.2867 bit/s/Hz
+02:56:13 SionnaRT15  antennas  8, 2250 pairs: median correlation 0.9616, share above 0.9 0.7333, perfect-CSI rate 0.9941 bit/s/Hz

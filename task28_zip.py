@@ -1,11 +1,11 @@
-"""Task 28, item 5, updated in Tasks 37, 37b, 37c and 37d: rebuild paper/overleaf_upload.zip for version 7.3 of the letter. Nothing is uploaded or published; the zip is a local file.
+"""Task 28, item 5, updated in Tasks 37, 37b, 37c, 37d and 41: rebuild paper/overleaf_upload.zip for version 8.0 of the letter. Nothing is uploaded or published; the zip is a local file.
 
     python task28_zip.py
 
-Members (archive name <- source in paper/): main.tex <- main_v6.tex, main_review.tex <- main_review_v6.tex, body_v6.tex, refs.bib, table_wifo_v6.tex, table_wifo2_v6.tex,
-figs/fig_gap_vs_hold_v6.pdf, figs/fig_per_step_v6.pdf. The previous zip (version 7.2) is kept in paper/backup_before_task37d/ (made at the start of Task 37d); the script stops if that
-copy is missing. After writing, the zip is read back: every member equals its source byte for byte, and every \\input, \\includegraphics and \\bibliography in the
-zipped .tex files resolves to a member of the zip.
+Members (archive name <- source in paper/; the names are those of the sources): main_v8.tex, main_review_v8.tex, body_v8.tex, refs.bib, table_wifo_v8.tex, table_wifo2_v8.tex,
+figs/fig_gap_vs_hold_v8.pdf, figs/fig_per_step_v8.pdf; no file of version 7. The previous zip (version 7.3) is kept in paper/backup_before_task41/ (made at the start of Task 41); the script
+stops if that copy is missing. After writing, the zip is read back: every member equals its source byte for byte, and every \\input, \\includegraphics and \\bibliography in the
+zipped .tex files resolves to a member of the zip. On Overleaf the main document is chosen in the menu (main_v8.tex, or main_review_v8.tex for the review format).
 """
 import hashlib
 import os
@@ -16,10 +16,10 @@ import zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = os.path.join(HERE, "paper")
 ZIP = os.path.join(P, "overleaf_upload.zip")
-BACKUP = os.path.join(P, "backup_before_task37d", "overleaf_upload.zip")
-MEMBERS = [("main.tex", "main_v6.tex"), ("main_review.tex", "main_review_v6.tex"), ("body_v6.tex", "body_v6.tex"), ("refs.bib", "refs.bib"),
-           ("table_wifo_v6.tex", "table_wifo_v6.tex"), ("table_wifo2_v6.tex", "table_wifo2_v6.tex"),
-           ("figs/fig_gap_vs_hold_v6.pdf", "figs/fig_gap_vs_hold_v6.pdf"), ("figs/fig_per_step_v6.pdf", "figs/fig_per_step_v6.pdf")]
+BACKUP = os.path.join(P, "backup_before_task41", "overleaf_upload.zip")
+MEMBERS = [("main_v8.tex", "main_v8.tex"), ("main_review_v8.tex", "main_review_v8.tex"), ("body_v8.tex", "body_v8.tex"), ("refs.bib", "refs.bib"),
+           ("table_wifo_v8.tex", "table_wifo_v8.tex"), ("table_wifo2_v8.tex", "table_wifo2_v8.tex"),
+           ("figs/fig_gap_vs_hold_v8.pdf", "figs/fig_gap_vs_hold_v8.pdf"), ("figs/fig_per_step_v8.pdf", "figs/fig_per_step_v8.pdf")]
 
 if not os.path.exists(BACKUP):
     sys.exit("STOP: the backup copy of the previous zip is missing: " + BACKUP)
@@ -49,9 +49,9 @@ for zi, (arc, src) in zip(z.infolist(), MEMBERS):
     print(f"{zi.filename:34} {zi.file_size:9,} {zi.compress_size:9,}  paper/{src}")
 print("members equal their sources byte for byte:", ok_bytes, "| member names:", names == [m[0] for m in MEMBERS])
 
-# resolve inputs inside the zip (Overleaf compiles main.tex or main_review.tex from the zip root)
+# resolve inputs inside the zip (Overleaf compiles main_v8.tex or main_review_v8.tex from the zip root)
 problems = []
-for arc in ("main.tex", "main_review.tex", "body_v6.tex", "table_wifo_v6.tex", "table_wifo2_v6.tex"):
+for arc in ("main_v8.tex", "main_review_v8.tex", "body_v8.tex", "table_wifo_v8.tex", "table_wifo2_v8.tex"):
     t = "\n".join(re.sub(r"(?<!\\)%.*$", "", l) for l in z.read(arc).decode("utf-8").splitlines())
     for m in re.finditer(r"\\input\{([^}]*)\}", t):
         n = m.group(1) if m.group(1).endswith(".tex") else m.group(1) + ".tex"
@@ -65,6 +65,7 @@ for arc in ("main.tex", "main_review.tex", "body_v6.tex", "table_wifo_v6.tex", "
             if b + ".bib" not in names:
                 problems.append((arc, "bibliography", b))
 print("unresolved \\input / \\includegraphics / \\bibliography in the zipped files:", problems)
-print("main.tex begins:", z.read("main.tex").decode("utf-8").splitlines()[0:2])
+print("main_v8.tex begins:", z.read("main_v8.tex").decode("utf-8").splitlines()[0:2])
+print("members with a version 7 name:", [n for n in names if "_v6" in n])
 if problems or not ok_bytes:
     sys.exit("STOP: zip check failed")

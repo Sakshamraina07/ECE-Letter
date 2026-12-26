@@ -1,0 +1,9 @@
+03:43:42 u1_RM_070703_s20_r50     copies averaged: vp_tk rank 4 of 7, pad_n order 1 g 1.00, pad_4 g 0.75, pad_s1 order 1 g 1.00; hold and ar_vp reproduce Task 36 to 5.8e-08
+03:43:51 u1_RM_070703_s20_r25     copies averaged: vp_tk rank 2 of 11, pad_n order 2 g 1.00, pad_4 g 0.99, pad_s1 order 2 g 1.00; hold and ar_vp reproduce Task 36 to 5.7e-08
+03:43:58 u1_RM_070703_s10_r50     copies averaged: vp_tk rank 2 of 7, pad_n order 1 g 0.99, pad_4 g 0.75, pad_s1 order 1 g 0.99; hold and ar_vp reproduce Task 36 to 5.9e-08
+03:44:07 u1_RM_070703_s10_r25     copies averaged: vp_tk rank 2 of 11, pad_n order 2 g 0.99, pad_4 g 0.99, pad_s1 order 1 g 0.99; hold and ar_vp reproduce Task 36 to 5.8e-08
+03:44:15 u1_RM_070704_s20_r50     copies averaged: vp_tk rank 4 of 7, pad_n order 1 g 1.00, pad_4 g 0.75, pad_s1 order 1 g 1.00; hold and ar_vp reproduce Task 36 to 5.9e-08
+03:44:24 u1_RM_070704_s20_r25     copies averaged: vp_tk rank 2 of 11, pad_n order 2 g 1.00, pad_4 g 0.99, pad_s1 order 1 g 1.00; hold and ar_vp reproduce Task 36 to 5.8e-08
+03:44:32 u1_RM_070704_s10_r50     copies averaged: vp_tk rank 3 of 7, pad_n order 1 g 0.99, pad_4 g 0.75, pad_s1 order 1 g 0.99; hold and ar_vp reproduce Task 36 to 5.8e-08
+03:44:41 u1_RM_070704_s10_r25     copies averaged: vp_tk rank 2 of 11, pad_n order 2 g 0.99, pad_4 g 0.90, pad_s1 order 1 g 0.99; hold and ar_vp reproduce Task 36 to 5.8e-08
+03:44:41 8 cells, all checks passed

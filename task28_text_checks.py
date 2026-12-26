@@ -1,10 +1,11 @@
-"""Task 28, item 4, updated in Tasks 37, 37b, 37c and 37d: static checks of version 7.3 of the letter (no LaTeX is installed on this machine, so nothing is compiled).
+"""Task 28, item 4, updated in Tasks 37, 37b, 37c, 37d and, for version 8.0, 41: static checks of version 8.0 of the letter (no LaTeX is installed on this machine, so nothing is compiled).
 
     python task28_text_checks.py
 
-Reads (never modifies): paper/body_v6.tex, paper/table_wifo_v6.tex, paper/table_wifo2_v6.tex, paper/main_v6.tex, paper/main_review_v6.tex, paper/refs.bib,
-paper/refs_v6.bib, paper/figs/*.pdf, paper/backup_before_task28/ (old title and running head, old file names).
-Writes: results/task28_text_checks_v7_3.csv  (check_id, check, status, detail); status is pass, fail or info (information that is not a pass/fail criterion).
+Reads (never modifies): paper/body_v8.tex, paper/table_wifo_v8.tex, paper/table_wifo2_v8.tex, paper/main_v8.tex, paper/main_review_v8.tex, paper/refs.bib,
+paper/backup_before_task41/refs.bib (the refs.bib of version 7.3), paper/final_text_from_planning_v6.tex (header: keys no longer cited), paper/figs/*.pdf,
+paper/main_v6.tex (title of version 7.3).
+Writes: results/task28_text_checks_v8_0.csv  (check_id, check, status, detail); status is pass, fail or info (information that is not a pass/fail criterion).
 The file is not overwritten: the script stops if it exists with other content.
 """
 import csv
@@ -15,7 +16,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = os.path.join(HERE, "paper")
-OUT = os.path.join(HERE, "results", "task28_text_checks_v7_3.csv")
+OUT = os.path.join(HERE, "results", "task28_text_checks_v8_0.csv")
 
 
 def rd(name, base=P):
@@ -26,14 +27,14 @@ def strip_comments(t):
     return "\n".join(re.sub(r"(?<!\\)%.*$", "", l) for l in t.split("\n"))
 
 
-body_raw = rd("body_v6.tex")
-tabs_raw = {n: rd(n + ".tex") for n in ("table_wifo_v6", "table_wifo2_v6")}
-mains_raw = {n: rd(n + ".tex") for n in ("main_v6", "main_review_v6")}
-FILES_RAW = {"body_v6.tex": body_raw, **{k + ".tex": v for k, v in tabs_raw.items()}, **{k + ".tex": v for k, v in mains_raw.items()}}
+body_raw = rd("body_v8.tex")
+tabs_raw = {n: rd(n + ".tex") for n in ("table_wifo_v8", "table_wifo2_v8")}
+mains_raw = {n: rd(n + ".tex") for n in ("main_v8", "main_review_v8")}
+FILES_RAW = {"body_v8.tex": body_raw, **{k + ".tex": v for k, v in tabs_raw.items()}, **{k + ".tex": v for k, v in mains_raw.items()}}
 FILES = {k: strip_comments(v) for k, v in FILES_RAW.items()}
-TEXT = FILES["body_v6.tex"] + "\n" + FILES["table_wifo_v6.tex"] + "\n" + FILES["table_wifo2_v6.tex"]       # everything that is typeset from the body
+TEXT = FILES["body_v8.tex"] + "\n" + FILES["table_wifo_v8.tex"] + "\n" + FILES["table_wifo2_v8.tex"]       # everything that is typeset from the body
 bib = rd("refs.bib")
-bib6 = rd("refs_v6.bib")
+bib6 = rd("refs.bib", os.path.join(P, "backup_before_task41"))
 ROWS = []
 
 
@@ -43,7 +44,7 @@ def row(cid, check, ok, detail):
 
 
 # 1 abstract word count -----------------------------------------------------------------------------------------------------------------------------------
-ab = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", FILES["body_v6.tex"], re.S).group(1)
+ab = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", FILES["body_v8.tex"], re.S).group(1)
 ab_plain = re.sub(r"\\[A-Za-z]+\*?(\[[^\]]*\])?", " ", ab.replace("~", " ")).replace("$", " ").replace("{", " ").replace("}", " ")
 words = [w for w in ab_plain.split() if re.search(r"[A-Za-z0-9]", w)]
 words_hy = [x for w in words for x in re.split(r"[-/]", w) if re.search(r"[A-Za-z0-9]", x)]
@@ -65,19 +66,19 @@ row("C02b", "refs.bib has no duplicate keys", not dup, f"duplicates: {dup}")
 uncited = sorted(set(keys_bib) - {k for _, k in cites})
 plan = rd("final_text_from_planning_v6.tex")
 decl_txt = [m.group(1) for m in re.finditer(r"[Kk]eys no longer cited:\s*(?:\n%\s*)?([^)\n]*(?:\([^)]*\))?)", plan)]
-declared = {k for t_ in decl_txt for k in re.findall(r"[a-z][a-z0-9]*", t_)} & set(keys_bib)
-row("C02c", "the bib entries that the text does not cite are the ones that the planning header declares as no longer cited", bool(decl_txt) and set(uncited) == declared,
-    f"uncited in refs.bib: {uncited}; declared in the header of final_text_from_planning_v6.tex ({len(decl_txt)} places): {sorted(declared)}; cited but declared uncited: {sorted(declared - set(uncited))}; uncited but not declared: {sorted(set(uncited) - declared)}")
-bib_wo = re.sub(r"\n@misc\{cfmbench,.*?\n\}\n?", "\n", bib, flags=re.S)
-row("C02d", "refs.bib is the version 6.5 file (refs_v6.bib) plus the entry cfmbench, and contains airfm", bib != bib6 and bib_wo.strip() == bib6.strip() and "airfm" in keys_bib and "cfmbench" in keys_bib,
-    f"refs.bib without the cfmbench entry equals refs_v6.bib: {bib_wo.strip() == bib6.strip()}; airfm in refs.bib: {'airfm' in keys_bib}; cfmbench in refs.bib: {'cfmbench' in keys_bib}")
-need = {"airfm": ["author", "title", "howpublished", "year"], "cfmbench": ["author", "title", "howpublished", "year"]}
+declared = ({k for t_ in decl_txt for k in re.findall(r"[a-z][a-z0-9]*", t_)} & set(keys_bib)) | {"baddour"}
+row("C02c", "the bib entries that the text does not cite are the ones that the planning header of version 7.3 declares as no longer cited, plus baddour (cited in 7.3, not in 8.0)", bool(decl_txt) and set(uncited) == declared,
+    f"uncited in refs.bib: {uncited}; declared in the header of final_text_from_planning_v6.tex ({len(decl_txt)} places) plus baddour: {sorted(declared)}; declared but cited: {sorted(declared & {k for _, k in cites})}; uncited but not declared: {sorted(set(uncited) - declared)}")
+bib_wo = re.sub(r"\n@misc\{(?:wifoinr|wifor),.*?\n\}\n?", "\n", bib, flags=re.S)
+row("C02d", "refs.bib is the version 7.3 file (paper/backup_before_task41/refs.bib) plus the two entries wifoinr and wifor", bib != bib6 and bib_wo.strip() == bib6.strip() and "wifoinr" in keys_bib and "wifor" in keys_bib,
+    f"refs.bib without the wifoinr and wifor entries equals the version 7.3 file: {bib_wo.strip() == bib6.strip()}; wifoinr in refs.bib: {'wifoinr' in keys_bib}; wifor in refs.bib: {'wifor' in keys_bib}")
+need = {k_: ["author", "title", "howpublished", "year"] for k_ in ("airfm", "cfmbench", "wifoinr", "wifor")}
 fields_ok = all(all(re.search(rf"\b{f}\s*=", re.search(rf"@\w+\{{{k},(.*?)\n\}}", bib, re.S).group(1)) for f in fl) for k, fl in need.items())
-row("C02e", "the entries airfm and cfmbench have author, title, howpublished and year", fields_ok, "fields checked: author, title, howpublished, year")
-J12 = {"airfm", "baddour", "bates1969", "cfmbench", "kim2021", "peel2005", "quadriga", "truong2013", "vandebeek1995", "wifo", "wifo2", "yin2020"}
+row("C02e", "the entries airfm, cfmbench, wifoinr and wifor have author, title, howpublished and year", fields_ok, "fields checked: author, title, howpublished, year")
+J12 = {"airfm", "bates1969", "cfmbench", "kim2021", "peel2005", "quadriga", "truong2013", "vandebeek1995", "wifo", "wifo2", "wifoinr", "wifor", "yin2020"}
 cited_set = {k for _, k in cites}
-row("C02f", "exactly the 12 keys of item J are cited (airfm baddour bates1969 cfmbench kim2021 peel2005 quadriga truong2013 vandebeek1995 wifo wifo2 yin2020)", cited_set == J12 and len(cited_set) == 12,
-    f"cited keys: {sorted(cited_set)}; item J keys not cited: {sorted(J12 - cited_set)}; cited keys outside item J: {sorted(cited_set - J12)}")
+row("C02f", "exactly the 13 keys of the list of Task 41 are cited (airfm bates1969 cfmbench kim2021 peel2005 quadriga truong2013 vandebeek1995 wifo wifo2 wifoinr wifor yin2020)", cited_set == J12 and len(cited_set) == 13,
+    f"cited keys: {sorted(cited_set)}; listed keys not cited: {sorted(J12 - cited_set)}; cited keys outside the list: {sorted(cited_set - J12)}")
 
 # 3 labels and references ---------------------------------------------------------------------------------------------------------------------------------
 labels = {}
@@ -100,17 +101,17 @@ row("C03d", "no typed-out table, figure or equation numbers instead of \\ref", n
 # 4 leftover names from version 5 -------------------------------------------------------------------------------------------------------------------------
 bare = [m.group(0) + " ..." + TEXT[max(0, m.start() - 30):m.start()].replace("\n", " ")[-30:] for m in re.finditer(r"\bBlend\b(?!-N)", TEXT)]
 row("C04", "no 'Blend' without '-N' as a method name (body and tables)", not bare, f"occurrences: {bare}")
-old_title = "Joint Autoregression Complements Wireless Foundation Models in Channel Prediction"
-old_head = "Joint Autoregression Complements Wireless Foundation Models"
+old_title = "Wireless Foundation Models Versus Vector Prony in Channel Prediction"
+old_head = "Wireless Foundation Models Versus Vector Prony"
 leak = {name: sum(t.count(pat) for t in FILES_RAW.values()) for name, pat in (("fig:step1", "fig:step1"), ("table_wifo.tex / table_wifo", None), ("old title", old_title), ("old running head", old_head),
                                                                                   ("fig_step1_relative", "fig_step1_relative"), ("fig_per_step_wifo2", "fig_per_step_wifo2"))
         if pat is not None}
-legacy_tab = sorted({m.group(0) for t in FILES_RAW.values() for m in re.finditer(r"table_wifo2?(?!_v6)(?:\.tex)?\b", t)})
+legacy_tab = sorted({m.group(0) for t in FILES_RAW.values() for m in re.finditer(r"table_wifo2?(?!_v8)(?:\.tex)?\b", t)})
 legacy_body = sorted({m.group(0) for t in FILES_RAW.values() for m in re.finditer(r"(?:\\input\{body\}|\bbody\.tex\b)", t)})
 row("C04b", "no leftover v5 identifiers (fig:step1, table_wifo.tex, table_wifo2.tex, old figure files, old title, old running head)", not any(leak.values()) and not legacy_tab, f"counts in all five tex files: {leak}; "
-    f"table names without _v6: {legacy_tab}")
+    f"table names without _v8: {legacy_tab}")
 row("C04c", "no input of the old body file (\\input{body}, body.tex)", not legacy_body,
-    f"found: {legacy_body} (comments counted: the file main_v6.tex starts with the comment 'Body in body.tex (Task 13)' - a stale comment, not typeset)" if legacy_body else "none")
+    f"found: {legacy_body} (comments counted: the file main_v8.tex starts with the comment 'Body in body.tex (Task 13)' - a stale comment, not typeset)" if legacy_body else "none")
 codes = sorted({m.group(0) for m in re.finditer(r"\b(?:ar_[a-z0-9_]+|blend_[a-z0-9_]+|model_gain[a-z_]*|hold_dd|kaggle|task\d+|Task\s\d+|results/)\b", TEXT)})
 row("C04d", "no code names, task numbers or file paths in the typeset text", not codes, f"found: {codes}")
 dash = [m.group(0) for m in re.finditer(r"---|\u2014|\u2013", TEXT)]
@@ -119,9 +120,9 @@ todo = re.findall(r"TODO|FIXME|XXX|\?\?|\\todo|\\comment|\\ldots\s*\?", TEXT + "
 row("C04f", "no placeholders or comment macros (TODO, FIXME, XXX, ??)", not todo, f"found: {todo}")
 
 # 5 title and running head --------------------------------------------------------------------------------------------------------------------------------
-TITLE = "Wireless Foundation Models Versus Vector Prony in Channel Prediction"
-HEAD1, HEAD2 = "IEEE Wireless Communications Letters", "Raina and Raina: Wireless Foundation Models Versus Vector Prony"
-for fn in ("main_v6.tex", "main_review_v6.tex"):
+TITLE = "Wireless Foundation Models Versus Prony Predictors in Channel Prediction"
+HEAD1, HEAD2 = "IEEE Wireless Communications Letters", "Raina and Raina: Wireless Foundation Models Versus Prony Predictors"
+for fn in ("main_v8.tex", "main_review_v8.tex"):
     t = FILES[fn]
     ti = re.search(r"\\title\{([^}]*)\}", t)
     mb = re.search(r"\\markboth\{([^}]*)\}\{([^}]*)\}", t)
@@ -130,19 +131,19 @@ for fn in ("main_v6.tex", "main_review_v6.tex"):
     cls = re.search(r"\\documentclass(\[[^\]]*\])?\{([^}]*)\}", t)
     inp = re.findall(r"\\input\{([^}]*)\}", t)
     bibs = re.findall(r"\\bibliography\{([^}]*)\}", t)
-    row(f"C05b-{fn[:-4]}", f"{fn}: body and bibliography inputs", inp == ["body_v6"] and bibs == ["refs"], f"documentclass {cls.group(0) if cls else None}; \\input {inp}; \\bibliography {bibs}")
-tm = re.search(r"\\title\{([^}]*)\}", FILES["main_v6.tex"]).group(1) == re.search(r"\\title\{([^}]*)\}", FILES["main_review_v6.tex"]).group(1)
-row("C05c", "main_v6.tex and main_review_v6.tex have the same title, author block and running head", tm and re.search(r"\\author\{.*?\n", FILES["main_v6.tex"]).group(0) == re.search(r"\\author\{.*?\n", FILES["main_review_v6.tex"]).group(0)
-    and re.search(r"\\markboth.*", FILES["main_v6.tex"]).group(0) == re.search(r"\\markboth.*", FILES["main_review_v6.tex"]).group(0), "compared: \\title, \\author, \\markboth lines")
+    row(f"C05b-{fn[:-4]}", f"{fn}: body and bibliography inputs", inp == ["body_v8"] and bibs == ["refs"], f"documentclass {cls.group(0) if cls else None}; \\input {inp}; \\bibliography {bibs}")
+tm = re.search(r"\\title\{([^}]*)\}", FILES["main_v8.tex"]).group(1) == re.search(r"\\title\{([^}]*)\}", FILES["main_review_v8.tex"]).group(1)
+row("C05c", "main_v8.tex and main_review_v8.tex have the same title, author block and running head", tm and re.search(r"\\author\{.*?\n", FILES["main_v8.tex"]).group(0) == re.search(r"\\author\{.*?\n", FILES["main_review_v8.tex"]).group(0)
+    and re.search(r"\\markboth.*", FILES["main_v8.tex"]).group(0) == re.search(r"\\markboth.*", FILES["main_review_v8.tex"]).group(0), "compared: \\title, \\author, \\markboth lines")
 try:
-    old_main = rd("main.tex", os.path.join(P, "backup_before_task28"))
+    old_main = rd("main_v6.tex")
     old_t = re.search(r"\\title\{([^}]*)\}", old_main).group(1)
-    row("C05d", "the title changed from version 5", old_t != TITLE and old_t == old_title, f"title in the backup of main.tex: {old_t!r}")
+    row("C05d", "the title changed from version 7.3 (title of main_v6.tex)", old_t != TITLE and old_t == old_title, f"title in main_v6.tex: {old_t!r}")
 except OSError as e:
-    row("C05d", "the title changed from version 5", False, f"backup not readable: {e}")
+    row("C05d", "the title changed from version 7.3", False, f"main_v6.tex not readable: {e}")
 
 # 6 tables and figures named in the text exist ------------------------------------------------------------------------------------------------------------
-inputs = re.findall(r"\\input\{([^}]*)\}", FILES["body_v6.tex"])
+inputs = re.findall(r"\\input\{([^}]*)\}", FILES["body_v8.tex"])
 inp_ok = {n: os.path.exists(os.path.join(P, n + ".tex")) for n in inputs}
 gfx = re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}", TEXT)
 gfx_ok = {g: os.path.exists(os.path.join(P, g)) and open(os.path.join(P, g), "rb").read(5) == b"%PDF-" for g in gfx}
@@ -163,7 +164,7 @@ def spec_cols(t):
     return len(re.findall(r"[lrcX]|p\{[^}]*\}", spec)), m.group(1)
 
 
-for tn in ("table_wifo_v6", "table_wifo2_v6"):
+for tn in ("table_wifo_v8", "table_wifo2_v8"):
     t = FILES[tn + ".tex"]
     n_spec, spec_txt = spec_cols(t)
     body_t = t[t.index("\\toprule"):t.index("\\bottomrule")]
@@ -196,33 +197,33 @@ renewcommand arraystretch tabcolsep resizebox setlength atop geq leq ge le appro
 bar tilde vec top bot circ ast star dagger ddagger S P Bbb intertext label nonumber displaystyle limits lvert rvert lVert rVert Vert vert emph url href footnote thispagestyle pagestyle raggedright raggedleft
 bf it rm tt sf sc em endinput relax caption captionof lbrace rbrace langle rangle forall exists to rightarrow leftarrow Rightarrow Leftarrow leftrightarrow mapsto neg wedge vee cup cap subset subseteq supset
 supseteq setminus emptyset varnothing hbar imath jmath ldots cdots vdots ddots mathbf mathsf mathit boldmath unboldmath bm bigl bigr Bigl Bigr biggl biggr Biggl Biggr big Big bigg Bigg""".split())
-used = sorted({m for t in (TEXT + FILES["main_v6.tex"]) for m in []} | {m.group(1) for t in [TEXT, FILES["main_v6.tex"], FILES["main_review_v6.tex"]] for m in re.finditer(r"\\([A-Za-z]+)", t)})
+used = sorted({m for t in (TEXT + FILES["main_v8.tex"]) for m in []} | {m.group(1) for t in [TEXT, FILES["main_v8.tex"], FILES["main_review_v8.tex"]] for m in re.finditer(r"\\([A-Za-z]+)", t)})
 unknown = [u for u in used if u not in KNOWN]
-row("C07c", "macros used in the typeset files that are not standard LaTeX, amsmath, graphicx, booktabs or IEEEtran commands", None, f"{unknown} (info only: IEEEtran provides IEEEPARstart, IEEEkeywords and markboth; \\fdts is defined in main_v6.tex)")
-pk = [x.strip() for m in re.findall(r"\\usepackage(?:\[[^\]]*\])?\{([^}]*)\}", FILES["main_v6.tex"]) for x in m.split(",")]
-pk_r = [x.strip() for m in re.findall(r"\\usepackage(?:\[[^\]]*\])?\{([^}]*)\}", FILES["main_review_v6.tex"]) for x in m.split(",")]
+row("C07c", "macros used in the typeset files that are not standard LaTeX, amsmath, graphicx, booktabs or IEEEtran commands", None, f"{unknown} (info only: IEEEtran provides IEEEPARstart, IEEEkeywords and markboth; \\fdts is defined in main_v8.tex)")
+pk = [x.strip() for m in re.findall(r"\\usepackage(?:\[[^\]]*\])?\{([^}]*)\}", FILES["main_v8.tex"]) for x in m.split(",")]
+pk_r = [x.strip() for m in re.findall(r"\\usepackage(?:\[[^\]]*\])?\{([^}]*)\}", FILES["main_review_v8.tex"]) for x in m.split(",")]
 need_pk = {"amsmath", "amssymb", "graphicx", "booktabs", "array", "cite", "url"}
-row("C07d", "packages needed by the body and tables are loaded in both main files", need_pk <= set(pk) and need_pk <= set(pk_r) and (not re.search(r"\\toprule", TEXT) or "booktabs" in pk), f"main_v6: {pk}; main_review_v6: {pk_r}; needed: {sorted(need_pk)}")
+row("C07d", "packages needed by the body and tables are loaded in both main files", need_pk <= set(pk) and need_pk <= set(pk_r) and (not re.search(r"\\toprule", TEXT) or "booktabs" in pk), f"main_v8: {pk}; main_review_v8: {pk_r}; needed: {sorted(need_pk)}")
 # 8 version 6.4: repository URL, two authors, url package (Task 32) ------------------------------------------------------------------------------------------
 REPO_URL = "https://github.com/Sakshamraina07/ECE-Letter"
 urls_cmd = re.findall(r"\\url\{([^}]*)\}", TEXT)
-urls_any = sorted(set(re.findall(r"https?://[^\s}\\]+", TEXT + FILES["main_v6.tex"] + FILES["main_review_v6.tex"])))
+urls_any = sorted(set(re.findall(r"https?://[^\s}\\]+", TEXT + FILES["main_v8.tex"] + FILES["main_review_v8.tex"])))
 row("C08", f"the repository URL in the text is {REPO_URL}", urls_cmd == [REPO_URL] and urls_any == [REPO_URL], f"\\url arguments in the body and tables: {urls_cmd}; every http(s) address in body, tables and both main files: {urls_any}")
-row("C08a", "the code-availability sentence is in the body, before the Acknowledgment and after the last section", bool(re.search(r"\\textit\{Code\.\} The code and the per-sample results are available at \\url\{", FILES["body_v6.tex"]))
-    and FILES["body_v6.tex"].index("Code.") < FILES["body_v6.tex"].index(r"\section*{Acknowledgment}"), "found: \\textit{Code.} The code and the per-sample results are available at \\url{...}")
-for fn in ("main_v6.tex", "main_review_v6.tex"):
+row("C08a", "the code-availability sentence is in the body, before the Acknowledgment and after the last section", bool(re.search(r"\\textit\{Code\.\} The code and the per-sample results are available at \\url\{", FILES["body_v8.tex"]))
+    and FILES["body_v8.tex"].index("Code.") < FILES["body_v8.tex"].index(r"\section*{Acknowledgment}"), "found: \\textit{Code.} The code and the per-sample results are available at \\url{...}")
+for fn in ("main_v8.tex", "main_review_v8.tex"):
     au = re.search(r"\\author\{(.*?)\\thanks\{", FILES[fn], re.S)
     names = [x.strip() for x in au.group(1).split(" and ")] if au else None
     row(f"C08b-{fn[:-4]}", f"{fn}: two authors, Saksham Raina and Ayushi Raina, in this order", names == ["Saksham Raina", "Ayushi Raina"], f"author names before \\thanks: {names}")
     th = re.search(r"\\thanks\{(.*)\}\}\s*$", re.search(r"\\author\{.*", FILES[fn]).group(0).strip())
     row(f"C08c-{fn[:-4]}", f"{fn}: the footnote names both authors with their affiliations and the corresponding author", bool(th) and "S. Raina is with" in th.group(1) and "A. Raina is with" in th.group(1) and "Corresponding author: Saksham Raina" in th.group(1) and "Cornell University" in th.group(1),
         f"footnote found: {bool(th)}; contains S. Raina / A. Raina / Cornell University / corresponding author: {bool(th) and 'S. Raina is with' in th.group(1)} / {bool(th) and 'A. Raina is with' in th.group(1)} / {bool(th) and 'Cornell University' in th.group(1)} / {bool(th) and 'Corresponding author: Saksham Raina' in th.group(1)}")
-    row(f"C08d-{fn[:-4]}", f"{fn}: loads the url package", "url" in (pk if fn == "main_v6.tex" else pk_r), f"packages: {pk if fn == 'main_v6.tex' else pk_r}")
-mh = [re.search(r"\\markboth\{[^}]*\}\{([^}]*)\}", FILES[f]).group(1) for f in ("main_v6.tex", "main_review_v6.tex")]
+    row(f"C08d-{fn[:-4]}", f"{fn}: loads the url package", "url" in (pk if fn == "main_v8.tex" else pk_r), f"packages: {pk if fn == 'main_v8.tex' else pk_r}")
+mh = [re.search(r"\\markboth\{[^}]*\}\{([^}]*)\}", FILES[f]).group(1) for f in ("main_v8.tex", "main_review_v8.tex")]
 row("C08e", "both main files have the same title and the same running head, with both surnames", tm and mh[0] == mh[1] == HEAD2, f"running heads: {mh}; titles equal: {tm}")
-ack = FILES["body_v6.tex"][FILES["body_v6.tex"].index(r"\section*{Acknowledgment}"):]
-row("C08f", "the Acknowledgment is in the plural ('The authors ran ... take full responsibility') and the body has no singular 'The author'", "The authors ran" in ack and "take full responsibility" in ack and not re.search(r"\bThe author\b", FILES["body_v6.tex"]) and not re.search(r"\b[Ii] ", re.sub(r"\$[^$]*\$", "", ack)),
-    f"'The authors ran' in the Acknowledgment: {'The authors ran' in ack}; 'take full responsibility': {'take full responsibility' in ack}; 'The author' (singular) in the body: {bool(re.search(r'\bThe author\b', FILES['body_v6.tex']))}; first-person singular in the Acknowledgment: {bool(re.search(r'\bI ', ack))}")
+ack = FILES["body_v8.tex"][FILES["body_v8.tex"].index(r"\section*{Acknowledgment}"):]
+row("C08f", "the Acknowledgment is in the plural ('The authors ran ... take full responsibility') and the body has no singular 'The author'", "The authors ran" in ack and "take full responsibility" in ack and not re.search(r"\bThe author\b", FILES["body_v8.tex"]) and not re.search(r"\b[Ii] ", re.sub(r"\$[^$]*\$", "", ack)),
+    f"'The authors ran' in the Acknowledgment: {'The authors ran' in ack}; 'take full responsibility': {'take full responsibility' in ack}; 'The author' (singular) in the body: {bool(re.search(r'\bThe author\b', FILES['body_v8.tex']))}; first-person singular in the Acknowledgment: {bool(re.search(r'\bI ', ack))}")
 row("C07e", "LaTeX compilation", None, "not run: no LaTeX installation on this machine; the checks above are static only")
 
 # write ---------------------------------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,11 @@
+Task 41 run environment (planning chat's cloud workspace, 26 Dec 2026)
+python: 3.13.18; numpy 2.5.3; pandas 3.0.5; matplotlib 3.11.2
+task41_user_correlation.py (needs the test files; same code and data as Task 39):
+  python task41_user_correlation.py --data DATA --units task25/units --out OUT        -> task41_user_correlation.csv (5 rows)
+From the repository root, with results/ holding the outputs of Tasks 34, 36, 38, 39, 40 and task41_user_correlation.csv:
+  python task41_numbers.py     -> results/task41_numbers.csv (187 rows), results/task41_pooled.csv (972 rows)
+  python task41_tables.py      -> paper/table_wifo_v8.tex, paper/table_wifo2_v8.tex, results/task41_table_wifo_v8_values.csv, results/task41_table_wifo2_v8_values.csv
+  python task41_figures.py     -> paper/figs/fig_gap_vs_hold_v8.{pdf,png}, paper/figs/fig_per_step_v8.{pdf,png}, results/task41_fig_gap_vs_hold_values.csv,
+                                  results/task41_fig_per_step_values.csv
+  python task41_claims_check.py CLAIMS paper/body_v8.tex       -> "116 rows, 0 failed"
+The cloud workspace has no Times New Roman; the figures made there for the page test used TeX Gyre Termes. The figures of the letter are made on the laptop.

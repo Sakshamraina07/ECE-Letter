@@ -1,0 +1,17 @@
+Task 39 run environment (planning chat's cloud workspace, 26 Dec 2026)
+platform: Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39
+python: 3.13.18
+numpy: 2.5.3
+h5py: 3.16.0
+psutil: 7.2.2
+cpu cores: 2; no GPU; no model is run
+code: clone of https://github.com/Sakshamraina07/ECE-Letter at commit 2ec6707c633aa1dee50815b38d45833a7236abe9, plus task34_vp_rate.py, task39_pad.py, task39_merge.py
+unit files: kaggle/task25_outputs.zip of that commit, unpacked (task25/units, 78 files)
+test files: the 25 pinned test files, as for Task 34 (size and sha256 equal to the tables of README.md)
+commands (the two runs were started together, one per CPU core, and then joined):
+  python task39_pad.py --data DATA --units task25/units --vp-groups task34_out/task34_vp_groups.npz --out OUT_W2 --family WiFo-2
+  python task39_pad.py --data DATA --units task25/units --vp-groups task34_out/task34_vp_groups.npz --out OUT_W1 --family WiFo
+  python task39_merge.py --first OUT_W2 --second OUT_W1 --out OUT
+result: 28 cells, all checks passed, 31.3 min; 18 cells, all checks passed, 18.5 min (task39_run.log holds both logs, WiFo-2 first; task39_merge.log the join)
+history: version 1 of the script (one-dimensional transform only, no per-step choice) and version 2 (no per-step choice) were run before; the outputs here
+  are from version 3, the file in this folder. pad_n and pad_4 of version 2 and version 3 are identical; version 1 differs where a two-dimensional transform is chosen.

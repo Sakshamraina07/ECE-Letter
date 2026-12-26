@@ -1,0 +1,6 @@
+set,antennas,user_pairs,median_correlation,share_of_pairs_above_0.9,perfect_csi_rate_step1_g10_u4
+D17,8,1500,0.3653,0.0080,2.8885
+D18,16,1500,0.3788,0.0007,3.8986
+D19,16,1500,0.2013,0.0080,4.4452
+O1drone,16,1500,0.2260,0.1073,3.2867
+SionnaRT15,8,2250,0.9616,0.7333,0.9941

@@ -1,0 +1,5 @@
+Task 40 run environment (planning chat's cloud workspace, 26 Dec 2026)
+platform, python, numpy, h5py: as Task 39 (task39_environment.txt)
+code: as Task 39, plus task38_vp_rank.py, task40_measured_avg_classical.py
+command: python task40_measured_avg_classical.py --data DATA --units task25/units --task36 task36_out/task36_arrays.npz --out OUT
+result: 8 cells, all checks passed, about 1 min

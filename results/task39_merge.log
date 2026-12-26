@@ -1,0 +1,9 @@
+task39_grid.csv            1008 +    772 rows
+task39_nmse.csv              42 +     36 rows
+task39_nmse_diffs.csv      1680 +   1440 rows
+task39_steps.csv           1008 +   1440 rows
+task39_rate.csv             432 +    396 rows
+task39_rate_diffs.csv      5184 +   4752 rows
+task39_sgcs.csv             588 +    792 rows
+task39_checks.csv            28 +     18 rows
+task39_arrays.npz           512 +    342 arrays
