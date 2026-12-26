@@ -211,3 +211,12 @@ h.hold_step1.multi.s10.two_highest_sets,DEC3;QC19,the two sets with the highest 
 h.multi.s20.vp_lead.DEC3_QC19_against_others,3.93 to 5.54 against -1.20 to 3.36,dB by which VP is below WiFo-2 at step 1 (below 0: VP higher); RTC3: 1.87 to 3.36; QC18: -1.20 to -0.72; QC17: 1.85 to 1.98
 h.multi.s10.sets_where_some_classical_better,DEC3;QC19,"4 of 10 cases: QC19@10dB,h8;DEC3@10dB,h8;QC19@10dB,h4;DEC3@10dB,h4"
 m.averaged.step1.wifo2_lead_over_vp_padn_arn,0.36 to 3.52,"dB by which VP, PAD-N and AR-N are above WiFo-2, 24 values (three predictors in 8 cases), all above 0: yes"
+h.spearman.hold_vs_lead_of_vp.wifo.18sets.without_four_lowest_hold,0.42,14 sets; left out: lowest hold NMSE D3;D8;D12;D15
+h.spearman.hold_vs_lead_of_best_of_vp_padn_arn.wifo.18sets.without_four_lowest_hold,0.65,14 sets; left out: lowest hold NMSE D3;D8;D12;D15
+h.spearman.hold_vs_lead_of_vp.wifo.18sets.without_four_lowest_and_two_highest_hold,0.24,"12 sets; left out: lowest hold NMSE D3;D8;D12;D15, highest D10;D13"
+h.spearman.hold_vs_lead_of_best_of_vp_padn_arn.wifo.18sets.without_four_lowest_and_two_highest_hold,0.45,"12 sets; left out: lowest hold NMSE D3;D8;D12;D15, highest D10;D13"
+h.spearman.hold_vs_lead_of_vp.wifo2.18sets.without_four_lowest_hold,0.57,14 sets; left out: lowest hold NMSE D3;D8;D12;D15
+h.spearman.hold_vs_lead_of_best_of_vp_padn_arn.wifo2.18sets.without_four_lowest_hold,0.70,14 sets; left out: lowest hold NMSE D3;D8;D12;D15
+h.spearman.hold_vs_lead_of_vp.wifo2.18sets.without_four_lowest_and_two_highest_hold,0.33,"12 sets; left out: lowest hold NMSE D3;D8;D12;D15, highest D10;D13"
+h.spearman.hold_vs_lead_of_best_of_vp_padn_arn.wifo2.18sets.without_four_lowest_and_two_highest_hold,0.52,"12 sets; left out: lowest hold NMSE D3;D8;D12;D15, highest D10;D13"
+h.vp_lead.wifo2.two_sets_with_highest_hold,11.24 to 11.77,dB by which VP is below WiFo-2 at step 1 on D10 11.77; D13 11.24; largest on any other set 5.42 (D16)

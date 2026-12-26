@@ -24,7 +24,8 @@ blocks of 50, 2,000 resamples, seed 1234, the wider 95% interval). Before anythi
 results/task27_pairs.csv.
 
 Version 8.3 adds section 8 (keys h.* and m.averaged.step1.wifo2_lead_over_vp_padn_arn): the rank correlation of the one-step NMSE of hold with the one-step
-lead of the classical predictors over a model. The 190 keys of version 8.1 are unchanged.
+lead of the classical predictors over a model. The 190 keys of version 8.1 are unchanged. Version 8.4 adds nine keys at the end (the correlation without
+the sets at the two ends of the range); the 212 keys of version 8.3 are unchanged.
 
 Usage: python task41_numbers.py            (from the repository root)
 """
@@ -512,6 +513,18 @@ un = []
 for m in (VP, PAD, ARN):
     un += list(cmp_(UMEAS, m, MODEL, "step1", "averaged")["diff"])
 put("m.averaged.step1.wifo2_lead_over_vp_padn_arn", rng(un), f"dB by which VP, PAD-N and AR-N are above WiFo-2, {len(un)} values (three predictors in 8 cases), all above 0: {'yes' if min(un) > 0 else 'NO'}")
+
+# version 8.4: how much the rank correlation over the 18 sets rests on the two ends of the range of the hold NMSE
+for lab in ("wifo.18sets", "wifo2.18sets"):
+    t = LT[lab].sort_values("hold").reset_index(drop=True)
+    low4, high2 = list(t.set[:4]), list(t.set[-2:])
+    for sub, name in ((t[4:], "without_four_lowest_hold"), (t[4:-2], "without_four_lowest_and_two_highest_hold")):
+        for col, cn in (("vp", "vp"), ("best", "best_of_vp_padn_arn")):
+            put(f"h.spearman.hold_vs_lead_of_{cn}.{lab}.{name}", f"{spearman(sub.hold, sub[col]):.2f}", f"{len(sub)} sets; left out: lowest hold NMSE {';'.join(low4)}"
+                + ("" if len(sub) == 14 else f", highest {';'.join(high2)}"))
+t = LT["wifo2.18sets"].sort_values("hold").reset_index(drop=True)
+put("h.vp_lead.wifo2.two_sets_with_highest_hold", rng(t.vp[-2:]), "dB by which VP is below WiFo-2 at step 1 on " + "; ".join(f"{r.set} {r.vp:.2f}" for r in t[-2:].itertuples())
+    + f"; largest on any other set {t.vp[:-2].max():.2f} ({t.loc[t.vp[:-2].idxmax(), 'set']})")
 
 for f, head, rr in ((OUT, ["key", "value", "detail"], rows), (OUT_P, ["group", "set", "method", "statistic", "pooled_db"], pool)):
     with open(f, "w", newline="", encoding="utf-8") as fh:
