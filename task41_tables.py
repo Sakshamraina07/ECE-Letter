@@ -143,7 +143,7 @@ CAP_I = (r"The 18 WiFo test sets: step-1 NMSE (dB) on the test half at 20~dB, $L
          r"Blend-N combines AR-N with WiFo-2. Lowest value among VP, PAD-N, AR-N, WiFo and WiFo-2 in bold. "
          r"$\dagger$: matched sets (configuration of a WiFo-2 pretraining set).")
 CAP_II = (r"The WiFo-2 test sets, $L_h=L_f=8$: NMSE (dB) on the test half and multi-user rate loss one step ahead "
-          r"(bit/s/Hz per user, $\gamma=10$~dB, 20~dB noise). "
+          r"(bit/s/Hz per user, $\gamma=10$~dB). "
           r"Lowest value among the single predictors (VP, PAD-N, AR-N, WiFo-2) of each NMSE group in bold. "
           r"$\ast$: single-antenna measurements, the four noisy copies averaged; no multi-user rate.")
 NC_II = 1 + sum(len(b[3]) for b in BLOCKS_II) + len(RATE_M)

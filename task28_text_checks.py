@@ -1,11 +1,11 @@
-"""Task 28, item 4, updated in Tasks 37, 37b, 37c, 37d and, for version 8.0, 41: static checks of version 8.0 of the letter (no LaTeX is installed on this machine, so nothing is compiled).
+"""Task 28, item 4, updated in Tasks 37, 37b, 37c, 37d and, for versions 8.0 and 8.1, Tasks 41 and 41b: static checks of version 8.1 of the letter (no LaTeX is installed on this machine, so nothing is compiled).
 
     python task28_text_checks.py
 
 Reads (never modifies): paper/body_v8.tex, paper/table_wifo_v8.tex, paper/table_wifo2_v8.tex, paper/main_v8.tex, paper/main_review_v8.tex, paper/refs.bib,
 paper/backup_before_task41/refs.bib (the refs.bib of version 7.3), paper/final_text_from_planning_v6.tex (header: keys no longer cited), paper/figs/*.pdf,
 paper/main_v6.tex (title of version 7.3).
-Writes: results/task28_text_checks_v8_0.csv  (check_id, check, status, detail); status is pass, fail or info (information that is not a pass/fail criterion).
+Writes: results/task28_text_checks_v8_1.csv  (check_id, check, status, detail); status is pass, fail or info (information that is not a pass/fail criterion).
 The file is not overwritten: the script stops if it exists with other content.
 """
 import csv
@@ -16,7 +16,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = os.path.join(HERE, "paper")
-OUT = os.path.join(HERE, "results", "task28_text_checks_v8_0.csv")
+OUT = os.path.join(HERE, "results", "task28_text_checks_v8_1.csv")
 
 
 def rd(name, base=P):

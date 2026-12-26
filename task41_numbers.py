@@ -292,6 +292,12 @@ for g, lab in ((G3, "wifo"), (G3B, "wifo2")):
         c = p.groupby("step").apply(lambda x: int((x[m] < x[MODEL]).sum()))
         n = p.groupby("step").size()
         put(f"a.steps.{m}_lower_than_{lab}.18sets", " ".join(str(int(v)) for v in c.values), "sets with the lower NMSE at steps " + " ".join(f"{k}(of {n[k]})" for k in c.index))
+for g, lab in ((G3, "wifo"), (G3B, "wifo2")):
+    p = st[(st.group == g) & st.method.isin([VP, ARN, PAD, MODEL])].pivot_table(index=["set", "step"], columns="method", values="nmse_db").reset_index()
+    p["classical"] = p[[VP, ARN, PAD]].min(axis=1)
+    c = p.groupby("step").apply(lambda x: int((x["classical"] < x[MODEL]).sum()))
+    put(f"a.steps.some_classical_lower_than_{lab}.18sets", " ".join(str(int(v)) for v in c.values), "sets where VP, PAD-N or AR-N has the lower NMSE than the model, "
+        f"steps 1 to 12 (steps 9 to 12: 9 sets); at step 4 the model is lower than all three on {18 - int(c.loc[4])} of 18")
 # the square system of [2]: transform 1d, order L / 2, the best threshold in hindsight, against VP
 g39["cell"] = g39.family + "|" + g39.set + "|s" + g39.snr_db.astype(str) + "|r" + g39.ratio_percent.astype(str)
 sq = g39[g39["order"] * 2 == g39["history"]].groupby("cell").test_step1_db.min()          # order L / 2: any transform, any threshold of the grid
@@ -315,6 +321,9 @@ for units, lab in ((U20_20, "20dB"), (U20_10, "10dB")):
         b = beaten(units, stat)
         put(f"b.{stat}.some_classical_better_than_wifo2.{lab}", f"{len(b)} of {len(units)}", "at least one of VP, PAD-N, AR-N better than WiFo-2; not beaten: "
             + (";".join(label(u) for u in units.itertuples() if label(u) not in b) or "none"))
+put("b.overall.pad_ps.RTC3_h8.pooled_db", "; ".join(f"{g[4:6]} dB: {pooled(sel([g], ['SionnaRT15']).iloc[0], PAD, 'overall'):.2f}" for g in ("u1_s20_r50", "u1_s10_r50")),
+    "overall NMSE of PAD-N on RTC3 with 8 history samples (diverging forecasts); with 12 history samples: "
+    + "; ".join(f"{g[4:6]} dB: {pooled(sel([g], ['SionnaRT15']).iloc[0], PAD, 'overall'):.2f}" for g in ("u1_s20_r25", "u1_s10_r25")))
 u_rt = sel(["u1_s20_r50"], ["SionnaRT15"]).iloc[0]
 r_rt = ratios(u_rt, PAD)[0]
 put("b.step1.pad_ps.RTC3_20dB_h8.largest_sample_share_of_error", f"{r_rt.max() / r_rt.sum():.2f}", f"{len(r_rt)} test samples; {int((r_rt > 1).sum())} with an error above the "
