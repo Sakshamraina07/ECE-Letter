@@ -2,7 +2,7 @@ MANIFEST of this folder: size in bytes, sha256, path (every file except MANIFEST
        165  5576defecae36a0c7c95fce8e41efe2c11903f23727cd20f163f8c0f6062d087  .gitattributes
         26  a9965694de263767d03bb4f912941429f827355bea68e7de9138ecfd8bbd60da  .gitignore
       1087  16aaa5d254b50b8d46df984538f9357ba2a193f9592a8f2975ffa2e82214a38d  LICENSE
-     52103  aafd1415ed0be138ae1fd1a789dc4dabefc843e9c248dc341e2a46f63a1dba56  README.md
+     52460  ffee6d89bcb9998c54b48f764b4a36ff1d09760248068aa9dcf3dae198fc4613  README.md
      37347  248790e8377f7e1904cea54b7cc365f47284c5562be95aa1a25830d2d45bcae0  baselines_wifo.py
      17362  3b52fcdf4b385becd3d5c238b668998497fa3b86595166dfab81b7cb463b175f  build_kaggle_task07.py
      15235  fd75618c925d2070ee6b3fdbb8b063ca4f798d5edf627a4abbdd30ddc270fa3f  build_kaggle_task15b.py
@@ -33,6 +33,7 @@ MANIFEST of this folder: size in bytes, sha256, path (every file except MANIFEST
     129773  845769b8744c2e5d7807a0502d7498cb8b7a98e21146a228e34d2ac78a0a32c3  results/final_text_audit_v7_3.csv
     151995  aed33a6a3d7a37f6dbf46bcdc828b335094567bff3f3ce1d76f1ca4a64f4be6d  results/final_text_audit_v8_0.csv
     157823  20b7fd3655a6a5ced39487885807f5a4494bafafc1cad70b0809f4051c2ca171  results/final_text_audit_v8_1.csv
+    157226  f38f4505fe983a17e9afa647950cb3fd42178d5ea7d019f9b0e6364869bf4b8a  results/final_text_audit_v8_2.csv
       9304  9898a17e9338984a5b76446fce2e6c3b18d02b700a6e4df97935f7fb239a694a  results/kaggle_task25_auto.csv
     504320  0fa9dda89dc38d84231389263f25644fcdf6d0ad9aa8e0d7b40b56ee8e5ca114  results/kaggle_task25_cells.csv
     119418  f614cdbcaf01add6ec43cb7b7c32639a96faf33f86ee3c37d4aa423e5020652f  results/kaggle_task25_corr.csv
@@ -95,6 +96,7 @@ MANIFEST of this folder: size in bytes, sha256, path (every file except MANIFEST
       2544  c1022717f338aa31dba087345a0764b2043a4cf045fb571c49cd591144848559  results/task28_statements_v7_3.csv
       1834  14c7170c238fb4e04d300f07997cf7d5dc6d30e0d1dd58ff63ac5cb580f32a50  results/task28_statements_v8_0.csv
       1834  14c7170c238fb4e04d300f07997cf7d5dc6d30e0d1dd58ff63ac5cb580f32a50  results/task28_statements_v8_1.csv
+      1834  14c7170c238fb4e04d300f07997cf7d5dc6d30e0d1dd58ff63ac5cb580f32a50  results/task28_statements_v8_2.csv
       8622  307790782e807d0d0526e4acdd32eb305091ab793b0b9091ed53d10f890dc16a  results/task28_text_checks_v6_5.csv
       9706  8cac40fdfbb893c71fa55470b1d89e570e4fe0c79d86d0433fd4f22d13a3a99d  results/task28_text_checks_v7_0.csv
       9705  5bc0ac247f26b00bac47a0bada59050b0a76ec552ff14564a21d0ebb366e5cf3  results/task28_text_checks_v7_1.csv
@@ -102,6 +104,7 @@ MANIFEST of this folder: size in bytes, sha256, path (every file except MANIFEST
       9705  cb9bd62d7b51f25732ace33b3c333646dc6656aa816f34d21a5be697de33f295  results/task28_text_checks_v7_3.csv
       9916  638cbb850d23ffdf55b678964b728b7463e7bc228840a52b3b668937b6ca821a  results/task28_text_checks_v8_0.csv
       9916  65794aa2e0068943a32367313953aa11635a84c3ca8c6f3027663a19cb4ffd32  results/task28_text_checks_v8_1.csv
+      9967  2bd216c91550c62d6efe1f9d525ce444aebc6de5eb8bc0a8a6071b53f1a9be49  results/task28_text_checks_v8_2.csv
       7706  d361215c6bf49a7199446d810dbfa84e23308fa776fdeda569874eb8180bd0c3  results/task34_checks.csv
        871  3a381081e6e11c891debf4bcb57ad6c5b6d557d5da65239da75e0bb9dfc64da0  results/task34_environment.txt
       8740  946b2d7cea05f8c34f09709e2d5ecf5dd4572638a11a9408adad29811d0e4022  results/task34_run.log
@@ -170,9 +173,9 @@ MANIFEST of this folder: size in bytes, sha256, path (every file except MANIFEST
      14924  31da0154600a3b6f27acee943df87e703a569262702f6ae18d2dd9cc07e72ff7  task27_figures.py
      20164  cb15f473140ad21bfe7746979ac8577ccbc0a692999ec74865b1f4745341e21c  task27_numbers.py
      14850  3d32e83a89539445e0cb2d56d0f46ff954e34c0d62860a0886a0fc06b3eee2d9  task27_tables.py
-    143083  485b1d0ac23bbb462a6d6f9b9990c12d2098a2e7e497bc32b2ac43ae7caca1e6  task28_audit.py
-     22504  aad5851127d1226f35a4fa5f1a0ff3098f5c9afa3a09ccf7a0fde4b67a3848ea  task28_text_checks.py
-      4123  3e027a976b528d2bdf3bb6f7a78d2175be8671d1cdfa913d25c988d20a21004b  task28_zip.py
+    143323  f32298f935dadf5ac1dcb6a0e441dfbbe26e3973c9dc27b41a9d9e7a7b807aa3  task28_audit.py
+     22573  9ffefadd4ac354fa42a733e69c4ca96b92b43e5bde3e76be999c00dcd6802156  task28_text_checks.py
+      4128  7e88542bcbaa27f43e660e259f83531c230333c5318bdc8a9cd3bf2860a1b5a8  task28_zip.py
      16305  06892faab3c62431175924f92230bfcef4921978ba9a2261a91a36820d085719  task34_vp_rate.py
      15086  0dd61ea060acc5ccd18628a094c0d3da048a8ed82b25fb87018241c8816bc616  task36_measured_copies.py
       2899  c2bdc29c0e65927301ac8b2b5b60ff3e23911cbf719956e6cf1362be8e5f22db  task37_copies_range_check.py
@@ -189,4 +192,4 @@ MANIFEST of this folder: size in bytes, sha256, path (every file except MANIFEST
       2772  9a57de01774dc61090a8aba59ed20691ffef5d3335c6398084d84770455f4cf1  task41_user_correlation.py
      30824  5de4b2ce54d2c9108561dae0b8f30152ea8e5892f8f6a05fd426d8bf45be3ad4  wifo_eval.py
       6356  b8071f7b96b26c97c19a1f025a4f2ba2f2abca88780aebca50f41cdfe43bed28  wifo_setup.py
-190 files, 62,177,899 bytes (59.30 MiB), not counting MANIFEST.txt
+193 files, 62,347,597 bytes (59.46 MiB), not counting MANIFEST.txt

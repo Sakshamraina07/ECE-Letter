@@ -1,9 +1,9 @@
-"""Task 28, item 5, updated in Tasks 37, 37b, 37c, 37d, 41 and 41b: rebuild paper/overleaf_upload.zip for version 8.1 of the letter. Nothing is uploaded or published; the zip is a local file.
+"""Task 28, item 5, updated in Tasks 37, 37b, 37c, 37d, 41, 41b and 41c: rebuild paper/overleaf_upload.zip for version 8.2 of the letter. Nothing is uploaded or published; the zip is a local file.
 
     python task28_zip.py
 
 Members (archive name <- source in paper/; the names are those of the sources): main_v8.tex, main_review_v8.tex, body_v8.tex, refs.bib, table_wifo_v8.tex, table_wifo2_v8.tex,
-figs/fig_gap_vs_hold_v8.pdf, figs/fig_per_step_v8.pdf; no file of version 7. The previous zip (version 8.0) is kept in paper/backup_before_task41b/ (made in Task 41b); the script
+figs/fig_gap_vs_hold_v8.pdf, figs/fig_per_step_v8.pdf; no file of version 7. The previous zip (version 8.1) is kept in paper/backup_before_task41c/ (made in Task 41c); the script
 stops if that copy is missing. After writing, the zip is read back: every member equals its source byte for byte, and every \\input, \\includegraphics and \\bibliography in the
 zipped .tex files resolves to a member of the zip. On Overleaf the main document is chosen in the menu (main_v8.tex, or main_review_v8.tex for the review format).
 """
@@ -16,7 +16,7 @@ import zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = os.path.join(HERE, "paper")
 ZIP = os.path.join(P, "overleaf_upload.zip")
-BACKUP = os.path.join(P, "backup_before_task41b", "overleaf_upload.zip")
+BACKUP = os.path.join(P, "backup_before_task41c", "overleaf_upload.zip")
 MEMBERS = [("main_v8.tex", "main_v8.tex"), ("main_review_v8.tex", "main_review_v8.tex"), ("body_v8.tex", "body_v8.tex"), ("refs.bib", "refs.bib"),
            ("table_wifo_v8.tex", "table_wifo_v8.tex"), ("table_wifo2_v8.tex", "table_wifo2_v8.tex"),
            ("figs/fig_gap_vs_hold_v8.pdf", "figs/fig_gap_vs_hold_v8.pdf"), ("figs/fig_per_step_v8.pdf", "figs/fig_per_step_v8.pdf")]

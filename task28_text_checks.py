@@ -1,11 +1,11 @@
-"""Task 28, item 4, updated in Tasks 37, 37b, 37c, 37d and, for versions 8.0 and 8.1, Tasks 41 and 41b: static checks of version 8.1 of the letter (no LaTeX is installed on this machine, so nothing is compiled).
+"""Task 28, item 4, updated in Tasks 37, 37b, 37c, 37d and, for versions 8.0, 8.1 and 8.2, Tasks 41, 41b and 41c: static checks of version 8.2 of the letter (no LaTeX is installed on this machine, so nothing is compiled).
 
     python task28_text_checks.py
 
 Reads (never modifies): paper/body_v8.tex, paper/table_wifo_v8.tex, paper/table_wifo2_v8.tex, paper/main_v8.tex, paper/main_review_v8.tex, paper/refs.bib,
 paper/backup_before_task41/refs.bib (the refs.bib of version 7.3), paper/final_text_from_planning_v6.tex (header: keys no longer cited), paper/figs/*.pdf,
 paper/main_v6.tex (title of version 7.3).
-Writes: results/task28_text_checks_v8_1.csv  (check_id, check, status, detail); status is pass, fail or info (information that is not a pass/fail criterion).
+Writes: results/task28_text_checks_v8_2.csv  (check_id, check, status, detail); status is pass, fail or info (information that is not a pass/fail criterion).
 The file is not overwritten: the script stops if it exists with other content.
 """
 import csv
@@ -16,7 +16,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = os.path.join(HERE, "paper")
-OUT = os.path.join(HERE, "results", "task28_text_checks_v8_1.csv")
+OUT = os.path.join(HERE, "results", "task28_text_checks_v8_2.csv")
 
 
 def rd(name, base=P):
@@ -222,8 +222,8 @@ for fn in ("main_v8.tex", "main_review_v8.tex"):
 mh = [re.search(r"\\markboth\{[^}]*\}\{([^}]*)\}", FILES[f]).group(1) for f in ("main_v8.tex", "main_review_v8.tex")]
 row("C08e", "both main files have the same title and the same running head, with both surnames", tm and mh[0] == mh[1] == HEAD2, f"running heads: {mh}; titles equal: {tm}")
 ack = FILES["body_v8.tex"][FILES["body_v8.tex"].index(r"\section*{Acknowledgment}"):]
-row("C08f", "the Acknowledgment is in the plural ('The authors ran ... take full responsibility') and the body has no singular 'The author'", "The authors ran" in ack and "take full responsibility" in ack and not re.search(r"\bThe author\b", FILES["body_v8.tex"]) and not re.search(r"\b[Ii] ", re.sub(r"\$[^$]*\$", "", ack)),
-    f"'The authors ran' in the Acknowledgment: {'The authors ran' in ack}; 'take full responsibility': {'take full responsibility' in ack}; 'The author' (singular) in the body: {bool(re.search(r'\bThe author\b', FILES['body_v8.tex']))}; first-person singular in the Acknowledgment: {bool(re.search(r'\bI ', ack))}")
+row("C08f", "the Acknowledgment is in the plural ('The authors reviewed ... take full responsibility'; version 8.2, 'The authors ran' in 8.1) and the body has no singular 'The author'", "The authors reviewed" in ack and "take full responsibility" in ack and not re.search(r"\bThe author\b", FILES["body_v8.tex"]) and not re.search(r"\b[Ii] ", re.sub(r"\$[^$]*\$", "", ack)),
+    f"'The authors reviewed' in the Acknowledgment: {'The authors reviewed' in ack}; 'take full responsibility': {'take full responsibility' in ack}; 'The author' (singular) in the body: {bool(re.search(r'\bThe author\b', FILES['body_v8.tex']))}; first-person singular in the Acknowledgment: {bool(re.search(r'\bI ', ack))}")
 row("C07e", "LaTeX compilation", None, "not run: no LaTeX installation on this machine; the checks above are static only")
 
 # write ---------------------------------------------------------------------------------------------------------------------------------------------------

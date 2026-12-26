@@ -1,4 +1,4 @@
-"""Task 28 (extended in Tasks 33, 37, 37b, 37c, 37d and, for versions 8.0 and 8.1, Tasks 41 and 41b), items 2 and 3: audit of every number, count, range and set name in version 8.1 of the letter (paper/body_v8.tex, abstract to
+"""Task 28 (extended in Tasks 33, 37, 37b, 37c, 37d and, for versions 8.0, 8.1 and 8.2, Tasks 41, 41b and 41c), items 2 and 3: audit of every number, count, range and set name in version 8.2 of the letter (paper/body_v8.tex, abstract to
 acknowledgment, the captions of paper/table_wifo_v8.tex and paper/table_wifo2_v8.tex, and the two figure captions in the body), and the four statements of item 3.
 
     python task28_audit.py            # --dry: compute and print, write nothing; --show: print every row
@@ -6,10 +6,10 @@ acknowledgment, the captions of paper/table_wifo_v8.tex and paper/table_wifo2_v8
 Reads (never modifies): paper/body_v8.tex, paper/table_wifo_v8.tex, paper/table_wifo2_v8.tex, results/task27_{pairs,distribution,counts}.csv, results/task27_fig_*, results/task41_table_wifo{,2}_v8_values.csv,
 results/task41_fig_{gap_vs_hold,per_step}_values.csv, results/task41_{numbers,pooled,user_correlation}.csv, results/kaggle_task25_{cells,diffs,rate,rate_diffs,rate_steps,steps}.csv,
 results/task34_vp_{rate,rate_diffs,rate_steps}.csv, results/task36_{nmse,diffs,antenna_copies}.csv, results/task36_arrays.npz, results/task38_{nmse_diffs,arrays}, results/task39_*, results/task40_*,
-results/task37_numbers.csv (first computation of the statements that version 8.0 keeps from version 7.3), results/final_text_audit_v7_3.csv (rows carried unchanged), results/final_text_audit_v8_0.csv (column change_vs_v8_0), paper/from_planning_task41b/claims_v8_1.csv,
+results/task37_numbers.csv (first computation of the statements that version 8.0 keeps from version 7.3), results/final_text_audit_v7_3.csv (rows carried unchanged), results/final_text_audit_v8_1.csv (column change_vs_v8_1), paper/from_planning_task41b/claims_v8_1.csv,
 kaggle/task25_outputs.zip (meta of the 78 unit files and the per-sample errors).
-Writes: results/final_text_audit_v8_1.csv     one row per claim: id, location, sentence, claim, kind, value_in_text, value_from_files, source, match, origin, note, change_vs_v8_0
-        results/task28_statements_v8_1.csv    evidence for the four statements (a) to (d)
+Writes: results/final_text_audit_v8_2.csv     one row per claim: id, location, sentence, claim, kind, value_in_text, value_from_files, source, match, origin, note, change_vs_v8_1
+        results/task28_statements_v8_2.csv    evidence for the four statements (a) to (d)
 Neither file is overwritten: the script stops if one exists with other content. The text is not edited.
 
 Rules (kept from version 7.3). NMSE in dB on the test half; better / tied / worse are the verdicts of the project's bootstrap rule (wider of the paired and the circular-block 95 % interval,
@@ -26,6 +26,7 @@ Version 8.1 (Task 41b): ten sentences of the body and one table caption changed 
 computed a second time like those of 8.0: the per-step claims ("by step four", "by the fourth step") from kaggle_task25_steps.csv and task39_steps.csv (lowest of ar_vp, pad_ps, ar_dds_nz against the model, per set and
 step, groups u3_s20_r50 and u3b_s20_r50), the divergence of PAD-N on RTC3 from the per-sample arrays of Task 39 (checked against results/task41_pooled.csv), the sentence of F11a from task36_diffs.csv (input
 released) and task36_nmse.csv, and the case counts from this script's own verdicts. Rows of sentences that are gone are not written.
+Version 8.2 (Task 41c): only the Acknowledgment was reworded (two sentences; same tool, same uses); the one row that quoted its wording (ACK-01) has a new claim string, nothing else in the script changed.
 """
 import csv
 import io
@@ -44,9 +45,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 R, P = "results", "paper"
-OUT = os.path.join(R, "final_text_audit_v8_1.csv")          # Task 41b: version 8.1 of the text; the files of Tasks 28 to 41 are kept as they are
-OUT_PREV = os.path.join(R, "final_text_audit_v8_0.csv")
-OUT_ST = os.path.join(R, "task28_statements_v8_1.csv")
+OUT = os.path.join(R, "final_text_audit_v8_2.csv")          # Task 41c: version 8.2 of the text; the files of Tasks 28 to 41b are kept as they are
+OUT_PREV = os.path.join(R, "final_text_audit_v8_1.csv")
+OUT_ST = os.path.join(R, "task28_statements_v8_2.csv")
 ZIP = os.path.join("kaggle", "task25_outputs.zip")
 
 
@@ -1120,9 +1121,9 @@ ROW("LIM-02", "AR-N was run with orders up to $L_h/2$ and is tuned once for the 
      chk_true("no method name of the unit files and cells file combines 'blend' and 'pad'; the Task 39 arrays have no blend", no_pad_blend)],
     "unit meta grid (zip); kaggle_task25_nz_choices.csv; kaggle_task25_cells.csv (method names); task39_arrays.npz", note="'tuned once for the horizon' = p and q chosen by the overall error on the selection half, one pair per unit", origin="recomputed (new in 8.0; extends 7.3 row LIM-02)")
 envs = {f: open(os.path.join(R, f), encoding="utf-8").read() for f in ("task34_environment.txt", "task36_environment.txt", "task38_environment.txt", "task39_environment.txt", "task40_environment.txt", "task41_environment.txt")}
-ROW("ACK-01", "it also ran the CPU-only computations added after review (the rate of VP, its truncation, PAD-N, the averaged copies and the user correlation)", "design", "five kinds of CPU-only computation: rate of VP (Task 34), truncation (Task 38), PAD-N (Task 39), averaged copies (Tasks 36 and 40), user correlation (Task 41)",
+ROW("ACK-01", "to run the CPU-only computations added after review", "design", "CPU-only computations added after review: rate of VP (Task 34), truncation (Task 38), PAD-N (Task 39), averaged copies (Tasks 36 and 40), user correlation (Task 41)",
     [chk_true(f"{f}: states CPU or 'no GPU'", ("no GPU" in t or "CPU" in t or "cpu" in t)) for f, t in envs.items() if f[:6] in ("task34", "task36", "task38", "task39")] + [chk_true(f"{f}: names the planning chat's cloud workspace and refers to the Task 39 platform and code (which state CPU)", "cloud workspace" in t and ("Task 39" in t or "task39" in t)) for f, t in envs.items() if f[:6] in ("task40", "task41")] + [chk_true("run logs and output files exist", all(os.path.exists(os.path.join(R, f)) for f in ("task34_run.log", "task36_run.log", "task38_run.log", "task39_run.log", "task40_run.log", "task41_user_correlation.log", "task34_vp_rate.csv", "task36_nmse.csv", "task38_nmse_diffs.csv", "task39_nmse_diffs.csv", "task40_diffs.csv", "task41_user_correlation.csv")))],
-    "results/task34_environment.txt, task36_environment.txt, task38_environment.txt, task39_environment.txt, task40_environment.txt, task41_environment.txt and the run logs", note="that Claude ran them in the planning chat's cloud workspace is stated in the environment notes; the rest of the Acknowledgment is a statement about the work, not a number; the other computations (Kaggle run of Task 25) are not CPU runs")
+    "results/task34_environment.txt, task36_environment.txt, task38_environment.txt, task39_environment.txt, task40_environment.txt, task41_environment.txt and the run logs", note="that Claude ran them in the planning chat's cloud workspace is stated in the environment notes; the rest of the Acknowledgment is a statement about the work, not a number; since 8.2 the sentence no longer lists the five kinds (the list is in the environment notes and the README); the other computations (Kaggle run of Task 25) are not CPU runs")
 
 
 # =============================================================================================== CARRIED ROWS (statements unchanged from version 7.3)
@@ -1414,7 +1415,7 @@ ST4.append(["d", "AR-N loses less rate than WiFo-2 in all ten cases at 20 dB, an
 
 # =============================================================================================== WRITE
 ST = ST4
-HEAD_ = ["id", "location", "sentence", "claim", "kind", "value_in_text", "value_from_files", "source", "match", "origin", "note", "change_vs_v8_0"]
+HEAD_ = ["id", "location", "sentence", "claim", "kind", "value_in_text", "value_from_files", "source", "match", "origin", "note", "change_vs_v8_1"]
 
 
 def csv_text(head, rows):
@@ -1446,10 +1447,10 @@ for r in ROWS:
 prev = pd.read_csv(OUT_PREV, keep_default_na=False).set_index("id")
 for r in ROWS:
     if r["id"] not in prev.index:
-        r["change_vs_v8_0"] = "new row"
+        r["change_vs_v8_1"] = "new row"
         continue
     o = prev.loc[r["id"]]
-    r["change_vs_v8_0"] = ("sentence changed" if re.sub(r"\s+", " ", str(o.sentence)) != re.sub(r"\s+", " ", r["sentence"]) else
+    r["change_vs_v8_1"] = ("sentence changed" if re.sub(r"\s+", " ", str(o.sentence)) != re.sub(r"\s+", " ", r["sentence"]) else
                            "result changed" if o.match != r["match"] else
                            "values changed" if (str(o.value_in_text) != str(r["value_in_text"]) or str(o.value_from_files) != str(r["value_from_files"])) else "unchanged")
 REMOVED = [i for i in prev.index if i not in {r["id"] for r in ROWS}]
@@ -1466,7 +1467,7 @@ else:
     write_once(OUT_ST, ["statement", "text", "result", "evidence", "source"], ST)
 
 cnt = Counter(r["match"] for r in ROWS)
-print(f"\nAUDIT rows: {len(ROWS)}; by match: {dict(cnt)}; change vs v8.0: {dict(Counter(r['change_vs_v8_0'] for r in ROWS))}; removed ids: {REMOVED}")
+print(f"\nAUDIT rows: {len(ROWS)}; by match: {dict(cnt)}; change vs v8.1: {dict(Counter(r['change_vs_v8_1'] for r in ROWS))}; removed ids: {REMOVED}")
 print("\nMISMATCHES")
 for r in ROWS:
     if r["match"] == "mismatch":
