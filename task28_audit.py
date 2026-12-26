@@ -1,4 +1,4 @@
-"""Task 28 (extended in Tasks 33, 37, 37b, 37c, 37d and, for versions 8.0, 8.1 and 8.2, Tasks 41, 41b and 41c), items 2 and 3: audit of every number, count, range and set name in version 8.2 of the letter (paper/body_v8.tex, abstract to
+"""Task 28 (extended in Tasks 33, 37, 37b, 37c, 37d and, for versions 8.0 to 8.3, Tasks 41, 41b, 41c and 41d), items 2 and 3: audit of every number, count, range and set name in version 8.3 of the letter (paper/body_v8.tex, abstract to
 acknowledgment, the captions of paper/table_wifo_v8.tex and paper/table_wifo2_v8.tex, and the two figure captions in the body), and the four statements of item 3.
 
     python task28_audit.py            # --dry: compute and print, write nothing; --show: print every row
@@ -6,10 +6,10 @@ acknowledgment, the captions of paper/table_wifo_v8.tex and paper/table_wifo2_v8
 Reads (never modifies): paper/body_v8.tex, paper/table_wifo_v8.tex, paper/table_wifo2_v8.tex, results/task27_{pairs,distribution,counts}.csv, results/task27_fig_*, results/task41_table_wifo{,2}_v8_values.csv,
 results/task41_fig_{gap_vs_hold,per_step}_values.csv, results/task41_{numbers,pooled,user_correlation}.csv, results/kaggle_task25_{cells,diffs,rate,rate_diffs,rate_steps,steps}.csv,
 results/task34_vp_{rate,rate_diffs,rate_steps}.csv, results/task36_{nmse,diffs,antenna_copies}.csv, results/task36_arrays.npz, results/task38_{nmse_diffs,arrays}, results/task39_*, results/task40_*,
-results/task37_numbers.csv (first computation of the statements that version 8.0 keeps from version 7.3), results/final_text_audit_v7_3.csv (rows carried unchanged), results/final_text_audit_v8_1.csv (column change_vs_v8_1), paper/from_planning_task41b/claims_v8_1.csv,
+results/task37_numbers.csv (first computation of the statements that version 8.0 keeps from version 7.3), results/final_text_audit_v7_3.csv (rows carried unchanged), results/final_text_audit_v8_2.csv (column change_vs_v8_2), paper/from_planning_task41d/claims_v8_3.csv,
 kaggle/task25_outputs.zip (meta of the 78 unit files and the per-sample errors).
-Writes: results/final_text_audit_v8_2.csv     one row per claim: id, location, sentence, claim, kind, value_in_text, value_from_files, source, match, origin, note, change_vs_v8_1
-        results/task28_statements_v8_2.csv    evidence for the four statements (a) to (d)
+Writes: results/final_text_audit_v8_3.csv     one row per claim: id, location, sentence, claim, kind, value_in_text, value_from_files, source, match, origin, note, change_vs_v8_2
+        results/task28_statements_v8_3.csv    evidence for the four statements (a) to (d)
 Neither file is overwritten: the script stops if one exists with other content. The text is not edited.
 
 Rules (kept from version 7.3). NMSE in dB on the test half; better / tied / worse are the verdicts of the project's bootstrap rule (wider of the paired and the circular-block 95 % interval,
@@ -27,6 +27,11 @@ computed a second time like those of 8.0: the per-step claims ("by step four", "
 step, groups u3_s20_r50 and u3b_s20_r50), the divergence of PAD-N on RTC3 from the per-sample arrays of Task 39 (checked against results/task41_pooled.csv), the sentence of F11a from task36_diffs.csv (input
 released) and task36_nmse.csv, and the case counts from this script's own verdicts. Rows of sentences that are gone are not written.
 Version 8.2 (Task 41c): only the Acknowledgment was reworded (two sentences; same tool, same uses); the one row that quoted its wording (ACK-01) has a new claim string, nothing else in the script changed.
+Version 8.3 (Task 41d): the text states that, one step ahead, the lead of the classical predictors grows with the one-step NMSE of hold, and drops some ranges and counts from Section IV (v8_3_changes.txt). The rows of the new
+statements are computed a SECOND time here, not by task41_numbers.py: the step-1 NMSE per set of hold, model, ar_vp, ar_dds_nz (unit files of kaggle/task25_outputs.zip, groups u3_s20_r50 and u3b_s20_r50 and the
+five multi-antenna sets) and pad_ps (results/task39_arrays.npz), the rank correlations with scipy.stats.spearmanr (the first computation has its own rank code), and the verdicts of this script's bootstrap. Rows of sentences
+that are gone (ranges, counts and the sentences of H7, H10a, H10b, I4b, R4-12a, R4-12b) are not written. Statements about what the hold NMSE measures and the words 'post hoc' are not numbers; they are rows of kind
+'definition' and 'statement about the study' with the checks that can be made.
 """
 import csv
 import io
@@ -45,9 +50,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 R, P = "results", "paper"
-OUT = os.path.join(R, "final_text_audit_v8_2.csv")          # Task 41c: version 8.2 of the text; the files of Tasks 28 to 41b are kept as they are
-OUT_PREV = os.path.join(R, "final_text_audit_v8_1.csv")
-OUT_ST = os.path.join(R, "task28_statements_v8_2.csv")
+OUT = os.path.join(R, "final_text_audit_v8_3.csv")          # Task 41d: version 8.3 of the text; the files of Tasks 28 to 41c are kept as they are
+OUT_PREV = os.path.join(R, "final_text_audit_v8_2.csv")
+OUT_ST = os.path.join(R, "task28_statements_v8_3.csv")
 ZIP = os.path.join("kaggle", "task25_outputs.zip")
 
 
@@ -354,16 +359,16 @@ def external(cid, snip, tval, src, note="", origin="carried from version 7.3", n
 
 
 # ----------------------------------------------------------------------------- the first computation (task41_numbers.py, task37_numbers.py) and the claims list
-CL = pd.read_csv(os.path.join(P, "from_planning_task41b", "claims_v8_1.csv"), sep="|", dtype=str, keep_default_na=False)
+CL = pd.read_csv(os.path.join(P, "from_planning_task41d", "claims_v8_3.csv"), sep="|", dtype=str, keep_default_na=False)
 
 
 def keycheck(*ids):
-    """The key of each claims_v8_1.csv row exists in the first computation and its value or detail contains the string that the row requires."""
+    """The key of each claims_v8_3.csv row exists in the first computation and its value or detail contains the string that the row requires."""
     out, ok = [], True
     for i in ids:
         r = CL[CL.id == i]
         if len(r) != 1:
-            stop(f"claims_v8_1.csv has no unique row {i}")
+            stop(f"claims_v8_3.csv has no unique row {i}")
         r = r.iloc[0]
         N = N41 if r.source == "N41" else N37
         if r.key not in N.index:
@@ -487,40 +492,35 @@ hold_p = {s: pooled(U3B, s, "hold", "step1") for s in W18}
 # --- E1
 o, s = both(A3, VP, MODEL)
 bo = o[o.verdict == "better"]
-ROW("E1", "VP is better than WiFo on 16 of the 18 sets, by 0.28 to 3.85~dB, tied on D12 and worse on D15, by 0.27~dB", "count + range + set names",
-    "16 better; by 0.28 to 3.85 dB; tied D12; worse D15 by 0.27 dB",
+ROW("E1", "VP is better than WiFo on 16 of the 18 sets, by 0.28 to 3.85~dB, tied on D12 and worse on D15", "count + range + set names",
+    "16 better; by 0.28 to 3.85 dB; tied D12; worse D15",
     [chk_counts("VP minus WiFo, step 1, 18 sets", o, s, (16, 1, 1), "a.step1.ar_vp_vs_wifo.18sets"),
      chk_range("magnitudes of the 16 'better' differences", bo["diff"], None if s is None else s[s.verdict == "better"]["diff"], "0.28", "3.85"),
-     chk_sets("tied sets", labels(o, "tied"), ["D12"]), chk_sets("worse sets", labels(o, "worse"), ["D15"]),
-     chk_range("the one 'worse' difference", o[o.verdict == "worse"]["diff"], None if s is None else s[s.verdict == "worse"]["diff"], "0.27", "0.27")],
+     chk_sets("tied sets", labels(o, "tied"), ["D12"]), chk_sets("worse sets", labels(o, "worse"), ["D15"])],
     "task27_pairs.csv (ar_vp - model, step1, u3_s20_r50) and per-sample errors of the 18 u3 unit files (kaggle/task25_outputs.zip)", ("E1a", "E1b"))
 # --- E2
 o, s = both(A3, VP, MODEL, "overall")
-ROW("E2", "Over the full horizon WiFo is better on all 18, by 1.03 to 3.06~dB", "count + range", "WiFo better on 18 of 18; by 1.03 to 3.06 dB",
-    [chk_counts("VP minus WiFo, overall, 18 sets (VP worse = WiFo better)", o, s, (0, 0, 18), "a.overall.ar_vp_vs_wifo.18sets"),
-     chk_range("magnitudes of the 18 differences", o["diff"], None if s is None else s["diff"], "1.03", "3.06")],
-    "task27_pairs.csv (ar_vp - model, overall, u3_s20_r50) and per-sample errors of the 18 u3 unit files", ("E2", "E2b"))
+ROW("E2", "Over the full horizon WiFo is better on all 18", "count", "WiFo better on 18 of 18",
+    [chk_counts("VP minus WiFo, overall, 18 sets (VP worse = WiFo better)", o, s, (0, 0, 18), "a.overall.ar_vp_vs_wifo.18sets")],
+    "task27_pairs.csv (ar_vp - model, overall, u3_s20_r50) and per-sample errors of the 18 u3 unit files", ("E2",), "the range 'by 1.03 to 3.06 dB' of version 8.2 is gone",
+    origin="recomputed (new in 8.0; range removed in 8.3)")
 # --- E3
 o3, s3 = both(A3B, VP, MODEL)
-ROW("E3", "VP is better one step ahead on 14 sets, by 0.93 to 11.77~dB, and worse on four (D3, D8, D12, D15), by 0.77 to 1.86~dB", "count + range + set names",
-    "14 better by 0.93 to 11.77 dB; worse on D3, D8, D12, D15 by 0.77 to 1.86 dB",
+ROW("E3", "VP is better one step ahead on 14 sets, by 0.93 to 11.77~dB, and worse on four (D3, D8, D12, D15)", "count + range + set names",
+    "14 better by 0.93 to 11.77 dB; worse on D3, D8, D12, D15",
     [chk_counts("VP minus WiFo-2, step 1, 18 sets", o3, s3, (14, 0, 4), "a.step1.ar_vp_vs_wifo2.18sets"),
      chk_range("magnitudes of the 14 'better' differences", o3[o3.verdict == "better"]["diff"], None if s3 is None else s3[s3.verdict == "better"]["diff"], "0.93", "11.77"),
-     chk_sets("worse sets", labels(o3, "worse"), ["D3", "D8", "D12", "D15"]),
-     chk_range("magnitudes of the 4 'worse' differences", o3[o3.verdict == "worse"]["diff"], None if s3 is None else s3[s3.verdict == "worse"]["diff"], "0.77", "1.86")],
+     chk_sets("worse sets", labels(o3, "worse"), ["D3", "D8", "D12", "D15"])],
     "task27_pairs.csv (ar_vp - model, step1, u3b_s20_r50) and per-sample errors of the 18 u3b unit files", ("E3a", "E3b"))
 W4 = ["D3", "D8", "D12", "D15"]
 low4 = sorted(hold_p, key=hold_p.get)[:4]
-ROW("E4a", "These four are matched sets", "set names", "D3, D8, D12, D15 are matched sets",
+ROW("E4a", "and are matched", "set names", "D3, D8, D12, D15 are matched sets",
     [chk_sets("the four sets where VP is worse than WiFo-2", labels(o3, "worse"), W4), chk_true("all four are in the list of matched sets (X3)", set(W4) <= set(MATCHED)),
      chk_sets("matched sets: first computation", kvalue("pretraining.matched_sets").split(";"), MATCHED)],
-    "task27_pairs.csv; set list of v8_0_changes.txt X3 (matched sets; the list is external)", ("C4",), "the list of matched sets comes from the WiFo and WiFo-2 papers (external, row E4b/DAT-matched); the row checks that the four sets are in it")
-external("E4b", "they are the four indoor sets", "D3, D8, D12, D15 are the indoor sets of WiFo Table 1", "v8_0_changes.txt section 2, X4: WiFo Table 1, scenario 'Indoor' for D3, D8, D12, D15 and no other set",
-         "statement about another paper; the set names are checked in E4a", "new in 8.0 (X4)")
-ROW("E4c", "where hold does best", "set names + bound", "the four sets with the lowest hold NMSE at step 1",
-    [chk_sets("four lowest hold step-1 NMSE (pooled, u3b)", low4, W4),
-     chk_true("the fifth lowest is more than 1 dB above the fourth", sorted(hold_p.values())[4] - sorted(hold_p.values())[3] > 1, f"fourth {sorted(hold_p.values())[3]:.2f}, fifth {sorted(hold_p.values())[4]:.2f} dB")],
-    "task27_distribution.csv (hold, step1, u3b_s20_r50)", ("E4",))
+    "task27_pairs.csv; set list of v8_0_changes.txt X3 (matched sets; the list is external)", ("C4",), "the list of matched sets comes from the WiFo and WiFo-2 papers (external, rows E4b and DAT-M); the row checks that the four sets are in it; the clause is 'they are also the four indoor sets and are matched' (new in 8.3)",
+    origin="recomputed (new in 8.0; sentence changed in 8.3)")
+external("E4b", "the four indoor sets", "D3, D8, D12, D15 are the indoor sets of WiFo Table 1", "v8_0_changes.txt section 2, X4: WiFo Table 1, scenario 'Indoor' for D3, D8, D12, D15 and no other set",
+         "statement about another paper; the set names are checked in E4a", "new in 8.0 (X4); wording changed in 8.3")
 # --- E5, E6
 om, sm = both(MAT, VP, MODEL)
 oo, so_ = both(OTH, VP, MODEL)
@@ -528,6 +528,89 @@ ROW("E5", "VP is better on the other three matched sets and on all 11 unmatched 
     [chk_counts("VP minus WiFo-2, step 1, the 7 matched sets", om, sm, (3, 0, 4), "a.step1.ar_vp_vs_wifo2.matched7"), chk_sets("matched sets where VP is better", labels(om, "better"), ["D4", "D7", "D16"]),
      chk_counts("VP minus WiFo-2, step 1, the 11 other sets", oo, so_, (11, 0, 0), "a.step1.ar_vp_vs_wifo2.other11"), chk_true("sets: 7 matched + 11 other = 18", len(MAT) == 7 and len(OTH) == 11)],
     "task27_pairs.csv (ar_vp - model, step1, u3b_s20_r50); matched list: v8_0_changes.txt X3", ("E5a", "E5b"))
+
+# --- version 8.3: the lead of the classical predictors against the one-step NMSE of hold. SECOND computation (this script, scipy.stats.spearmanr); the first computation is section 8 of task41_numbers.py
+from scipy.stats import spearmanr
+
+
+def nmse1(group, s, m):
+    """Pooled step-1 NMSE (dB) of method m in the unit of (group, set): own computation from the per-sample errors of the unit file (and of task39_arrays.npz for pad_ps)."""
+    return float(10 * np.log10(ratios(UNIT_ROW[UNITS[(UNITS.group == group) & (UNITS.set == s)].unit.iloc[0]], m)[0].mean()))
+
+
+def lead_frame(group, sets):
+    """Per set: step-1 NMSE of hold; model minus VP; model minus the lowest of VP, PAD-N, AR-N (all dB, step 1, noisy input)."""
+    rows = []
+    for s in sets:
+        c = [nmse1(group, s, m) for m in (VP, PAD, ARN)]
+        mo = nmse1(group, s, MODEL)
+        rows.append((s, nmse1(group, s, "hold"), mo - c[0], mo - min(c)))
+    return pd.DataFrame(rows, columns=["set", "hold", "vp", "best"])
+
+
+LF_W, LF_W2 = lead_frame(U3, W18), lead_frame(U3B, W18)
+LF_MAT, LF_OTH = LF_W2[LF_W2.set.isin(MATCHED)], LF_W2[~LF_W2.set.isin(MATCHED)]
+
+
+def rho_of(d, col):
+    return float(spearmanr(d.hold.values, d[col].values).statistic)
+
+
+RHO_VP, RHO_BEST = (rho_of(LF_W, "vp"), rho_of(LF_W2, "vp")), (rho_of(LF_W, "best"), rho_of(LF_W2, "best"))
+RHO_SPLIT = (rho_of(LF_MAT, "vp"), rho_of(LF_OTH, "vp"))
+unr = lambda x: f"{x:.10f}"
+# agreement of the own hold NMSE with the stored pooled values of task27_distribution.csv (the first computation reads these)
+hold_own = dict(zip(LF_W2.set, LF_W2.hold))
+hold_dev = max(abs(hold_own[s_] - hold_p[s_]) for s_ in W18)
+ROW("HOLD-DEF", "which we measure by the one-step NMSE of hold", "definition (not a number)", "how fast the channel changes is measured by the step-1 NMSE of the hold predictor on the same noisy history",
+    [chk_true("hold is one of the methods of every unit file (per-sample step-1 errors e1.hold) and of the 18 sets of task27_distribution.csv", all("e1.hold" in UNIT_A[u.unit] for u in UNITS.itertuples()) and len(hold_p) == 18),
+     chk_true("the pooled step-1 NMSE of hold computed here from the per-sample errors equals the stored pooled value on all 18 sets", hold_dev < 1.5e-4, f"largest deviation {hold_dev:.1e} dB"),
+     chk_true("hold is the same in the u3 and u3b units of every set (same noisy input for both models)", max(abs(a - b) for a, b in zip(LF_W.hold, LF_W2.hold)) < 1e-9, f"largest difference {max(abs(a - b) for a, b in zip(LF_W.hold, LF_W2.hold)):.1e} dB")],
+    "unit files (kaggle/task25_outputs.zip, e1.hold and pow1), task27_distribution.csv (hold, step1, u3_s20_r50 and u3b_s20_r50)", (), "a definition of the measure, not a result; 'hold' repeats the last noisy history sample (Section III)",
+    origin="recomputed (new in 8.3)")
+ROW("RHO-VP", "Over the 18 sets, the Spearman rank correlation between the hold NMSE and the amount by which VP is below the model is 0.70 for WiFo and 0.79 for WiFo-2", "rank correlation", "Spearman rank correlation of the hold NMSE with the amount by which VP is below the model: 0.70 (WiFo), 0.79 (WiFo-2), 18 sets each",
+    [chk_true("WiFo: scipy.stats.spearmanr(hold NMSE, model minus VP), 18 sets", fmt(RHO_VP[0], 2) == "0.70" and len(LF_W) == 18, f"unrounded {unr(RHO_VP[0])}"),
+     chk_true("WiFo-2: the same, 18 sets", fmt(RHO_VP[1], 2) == "0.79" and len(LF_W2) == 18, f"unrounded {unr(RHO_VP[1])}")],
+    "per-sample errors of the unit files (hold, model, ar_vp; u3_s20_r50 and u3b_s20_r50), scipy.stats.spearmanr", ("N06", "N07"),
+    "'the amount by which VP is below the model' = step-1 NMSE of the model minus that of VP, in dB, pooled over the test half; ties in the ranks: none computed by hand, scipy uses average ranks",
+    origin="recomputed (new in 8.3)")
+ROW("RHO-BEST", "(0.82 and 0.85 for the lowest of VP, PAD-N and AR-N)", "rank correlation", "the same with the lowest NMSE of VP, PAD-N and AR-N: 0.82 (WiFo), 0.85 (WiFo-2)",
+    [chk_true("WiFo: scipy.stats.spearmanr(hold NMSE, model minus the lowest of ar_vp, pad_ps, ar_dds_nz), 18 sets", fmt(RHO_BEST[0], 2) == "0.82", f"unrounded {unr(RHO_BEST[0])}"),
+     chk_true("WiFo-2: the same", fmt(RHO_BEST[1], 2) == "0.85", f"unrounded {unr(RHO_BEST[1])}")],
+    "per-sample errors of the unit files (hold, model, ar_vp, ar_dds_nz) and of task39_arrays.npz (pad_ps), scipy.stats.spearmanr", ("N08", "N09"),
+    "the lowest of the three is taken per set on the pooled step-1 NMSE (point values)", origin="recomputed (new in 8.3)")
+ROW("RHO-SPLIT", "within the seven matched and the 11 unmatched sets the correlation for WiFo-2 is 0.75 and 0.52", "rank correlation", "WiFo-2, VP: 0.75 within the 7 matched sets, 0.52 within the 11 unmatched sets",
+    [chk_true("matched sets D3, D4, D7, D8, D12, D15, D16: scipy.stats.spearmanr(hold NMSE, model minus VP)", len(LF_MAT) == 7 and fmt(RHO_SPLIT[0], 2) == "0.75", f"unrounded {unr(RHO_SPLIT[0])}"),
+     chk_true("the other 11 sets: the same", len(LF_OTH) == 11 and fmt(RHO_SPLIT[1], 2) == "0.52", f"unrounded {unr(RHO_SPLIT[1])}")],
+    "per-sample errors of the unit files (hold, model, ar_vp; u3b_s20_r50), scipy.stats.spearmanr", ("N13", "N14"), "the matched list is external (X3); seven and eleven sets are small samples (see the reviewer list)",
+    origin="recomputed (new in 8.3)")
+_cmp = {m: both(A3B, m, MODEL)[0] for m in (VP, PAD, ARN)}
+_unb = [s_ for s_ in W18 if all(_cmp[m][_cmp[m].label == s_].verdict.iloc[0] != "better" for m in _cmp)]
+
+
+def rnd2(x, nd):
+    s = fmt(x, nd)
+    return ("-" + s) if x < 0 and float(s) != 0 else s
+
+
+low4_sorted = LF_W2.sort_values("hold")
+w4_hold = low4_sorted[low4_sorted.set.isin(W4)].hold
+oth14 = low4_sorted[~low4_sorted.set.isin(W4)].hold
+ROW("HOLD-LOW", "The four sets where WiFo-2 leads have the lowest hold NMSE ($-14.54$~dB or less)", "set names + bound", "D3, D8, D12, D15 have the four lowest hold NMSEs, all at -14.54 dB or less",
+    [chk_sets("sets where none of VP, PAD-N, AR-N is better than WiFo-2 (row A5; own verdicts)", _unb, W4), chk_sets("the four lowest hold NMSEs (own pooled values, 18 sets)", list(low4_sorted.set.iloc[:4]), W4),
+     chk_true("the largest hold NMSE of the four prints -14.54 dB and every other set is higher", rnd2(w4_hold.max(), 2) == "-14.54" and w4_hold.max() < oth14.min(), f"four: {w4_hold.min():.4f} to {w4_hold.max():.4f}; the other 14: {oth14.min():.4f} to {oth14.max():.4f} dB")],
+    "per-sample errors of the unit files (hold, u3b_s20_r50); task27_pairs.csv for the sets of row A5", ("E4", "N10", "N11"), origin="recomputed (new in 8.3)")
+oth11_min = LF_OTH.hold.min()
+ROW("HOLD-12", "no unmatched set is below $-12.40$~dB", "bound", "the lowest hold NMSE of the 11 unmatched sets is -12.40 dB (D1)",
+    [chk_true("lowest hold NMSE among the 11 unmatched sets prints -12.40 dB", rnd2(oth11_min, 2) == "-12.40", f"{oth11_min:.6f} dB on {LF_OTH.loc[LF_OTH.hold.idxmin(), 'set']}"),
+     chk_true("the lowest unmatched set is not below -12.40 dB (unrounded)", oth11_min >= -12.40, f"{oth11_min:.6f} dB")],
+    "per-sample errors of the unit files (hold, u3b_s20_r50)", ("N12",), "'below' is read on the unrounded value; the printed -12.40 is the rounded lowest value", origin="recomputed (new in 8.3)")
+ROW("HOLD-SEP", "so slow change and a familiar configuration cannot be separated here", "interpretation (not a number)", "the four slowest sets are exactly the four sets of the matched list on which WiFo-2 leads; no unmatched set is as slow",
+    [chk_true("the four sets with the lowest hold NMSE are all matched sets (X3) and the four sets where WiFo-2 leads", set(low4_sorted.set.iloc[:4]) <= set(MATCHED) and sorted(low4_sorted.set.iloc[:4]) == sorted(W4)),
+     chk_true("no unmatched set has a hold NMSE as low as the highest of the four (-14.54 dB)", oth11_min > w4_hold.max(), f"lowest unmatched {oth11_min:.4f} dB; highest of the four {w4_hold.max():.4f} dB"),
+     chk_true("the four are also the indoor sets (external, X4; row E4b)", True, "external; not checked in results/")],
+    "per-sample errors of the unit files (hold), rows E4a, E4b, HOLD-LOW", note="an interpretation of the two checks above: on the four sets the two properties coincide; the part with 'indoor' is external",
+    origin="recomputed (new in 8.3)")
 
 
 def dif_between(ur_a, ur_b, m, stat):
@@ -628,13 +711,13 @@ def some_lower(group):
 lw, lw2 = lead_counts(VP, MODEL, U3, steps, steps), lead_counts(VP, MODEL, U3B, steps, steps)
 pw, pw2 = lead_counts(PAD, MODEL, U3, t39s, steps), lead_counts(PAD, MODEL, U3B, t39s, steps)
 # the arrays give a second computation of the same step-1 count
-ROW("E14", "VP has the lower NMSE than WiFo on 16, 8, 3 and 1 of the 18 sets at steps 1 to 4 and on none from step~6", "count", "16, 8, 3, 1 of 18 at steps 1 to 4; none from step 6",
-    [chk_true("sets with the lower NMSE of VP, steps 1 to 4", [c for c, _ in lw[:4]] == [16, 8, 3, 1], str([c for c, _ in lw])), chk_true("none from step 6 on", all(c == 0 for c, _ in lw[5:]), f"steps 6 to {len(lw)}: {[c for c, _ in lw[5:]]}"),
+ROW("E14", "VP has the lower NMSE than WiFo on 16, 8, 3 and 1 of the 18 sets at steps 1 to 4", "count", "16, 8, 3, 1 of 18 at steps 1 to 4",
+    [chk_true("sets with the lower NMSE of VP, steps 1 to 4", [c for c, _ in lw[:4]] == [16, 8, 3, 1], str([c for c, _ in lw])),
      chk_true("of 18 sets at steps 1 to 8", all(n == 18 for _, n in lw[:8]) and [n for _, n in lw[8:]] == [9] * 4),
      chk_true("first computation equal", [c for c, _ in lw] == [int(x) for x in kvalue("a.steps.ar_vp_lower_than_wifo.18sets").split()], kvalue("a.steps.ar_vp_lower_than_wifo.18sets"))],
     "kaggle_task25_steps.csv (ar_vp and model, u3_s20_r50, nmse_db per unit and step)", ("E14",), "'lower NMSE' is the point value (no bootstrap), as in the version 7.3 text")
-ROW("E15", "and than WiFo-2 on 14, 8, 5 and 3, and on two at step~8", "count", "14, 8, 5, 3 of 18 at steps 1 to 4; two at step 8",
-    [chk_true("sets with the lower NMSE of VP than WiFo-2, steps 1 to 4 and step 8", [c for c, _ in lw2[:4]] == [14, 8, 5, 3] and lw2[7][0] == 2, str([c for c, _ in lw2])),
+ROW("E15", "and than WiFo-2 on 14, 8, 5 and 3", "count", "14, 8, 5, 3 of 18 at steps 1 to 4",
+    [chk_true("sets with the lower NMSE of VP than WiFo-2, steps 1 to 4", [c for c, _ in lw2[:4]] == [14, 8, 5, 3], str([c for c, _ in lw2])),
      chk_true("first computation equal", [c for c, _ in lw2] == [int(x) for x in kvalue("a.steps.ar_vp_lower_than_wifo2.18sets").split()], kvalue("a.steps.ar_vp_lower_than_wifo2.18sets"))],
     "kaggle_task25_steps.csv (ar_vp and model, u3b_s20_r50)", ("E15",))
 ROW("E16", "PAD-N on 15, 11, 6 and 1, and on 14, 12, 7 and 4", "count", "PAD-N lower than WiFo on 15, 11, 6, 1 and than WiFo-2 on 14, 12, 7, 4 sets at steps 1 to 4",
@@ -682,17 +765,49 @@ ROW("F2", "PAD-N is better in nine of the 10 cases and tied in one (RTC3 with $L
 cmp10 = {m: both(B10, m, MODEL) for m in (VP, PAD, ARN)}
 beaten10 = sorted({l for m, (o, _) in cmp10.items() for l in labels(o, "better")})
 unbeaten10 = sorted(set(B10.apply(lambda u: case(u.group, u.set), axis=1)) - set(beaten10))
-ROW("F3", "At 10~dB a classical predictor beats WiFo-2 in only four of the 10 cases (DEC3 and QC19)", "count + set names", "4 of 10 cases beaten by VP, PAD-N or AR-N; DEC3 and QC19",
-    [chk_true("cases where at least one of VP, PAD-N, AR-N is better than WiFo-2", len(beaten10) == 4, f"{beaten10}"), chk_sets("sets of those cases", {l.split('@')[0] for l in beaten10}, ["DEC3", "QC19"]),
-     chk_true("the first computation lists the other six as 'not beaten'", keycheck("F3", "F3b")[0], keycheck("F3", "F3b")[1])],
-    "task27_pairs.csv / kaggle_task25_diffs.csv / task39_nmse_diffs.csv (ar_vp, ar_dds, pad_ps - model, step1, u1_s10_r50, u1_s10_r25, five multi-antenna sets) and per-sample errors",
-    note="'beats' = verdict better by the bootstrap rule for at least one of the three predictors")
-ROW("F4", "VP is better in one, tied in two and worse in seven", "count", "1 better, 2 tied, 7 worse", [chk_counts("VP minus WiFo-2, step 1, 10 cases at 10 dB", *cmp10[VP], (1, 2, 7), "b.step1.ar_vp_vs_wifo2.10dB")],
-    "task27_pairs.csv (ar_vp - model, step1, u1_s10_r50 and u1_s10_r25) and per-sample errors", ("F4",))
-ROW("F5", "PAD-N better in four and worse in six", "count", "4 better, 6 worse", [chk_counts("PAD-N minus WiFo-2, step 1, 10 cases at 10 dB", *cmp10[PAD], (4, 0, 6), "b.step1.pad_ps_vs_wifo2.10dB")],
-    "task39_nmse_diffs.csv (pad_ps - model, step1, u1_s10_r50 and u1_s10_r25) and per-sample errors", ("F5",))
-ROW("F6", "AR-N better in four, tied in two and worse in four", "count", "4 better, 2 tied, 4 worse", [chk_counts("AR-N minus WiFo-2, step 1, 10 cases at 10 dB", *cmp10[ARN], (4, 2, 4), "b.step1.ar_dds_nz_vs_wifo2.10dB")],
-    "kaggle_task25_diffs.csv (ar_dds - model, step1, u1_s10_r50 and u1_s10_r25) and per-sample errors", ("F6",))
+ROW("F3", "At 10~dB a classical predictor beats WiFo-2 in only four of the 10 cases", "count", "4 of 10 cases beaten by VP, PAD-N or AR-N",
+    [chk_true("cases where at least one of VP, PAD-N, AR-N is better than WiFo-2", len(beaten10) == 4, f"{beaten10}"),
+     chk_true("the first computation lists the other six as 'not beaten'", keycheck("F3")[0], keycheck("F3")[1])],
+    "task27_pairs.csv / kaggle_task25_diffs.csv / task39_nmse_diffs.csv (ar_vp, ar_dds, pad_ps - model, step1, u1_s10_r50, u1_s10_r25, five multi-antenna sets) and per-sample errors", ("F3",),
+    "'beats' = verdict better by the bootstrap rule for at least one of the three predictors; the set names are in row F3b", origin="recomputed (new in 8.0; sentence changed in 8.3)")
+ROW("F3b", "all on DEC3 and QC19", "set names", "the four cases are on DEC3 and QC19 (both horizons of each)",
+    [chk_sets("sets of the cases beaten at 10 dB", {l.split('@')[0] for l in beaten10}, ["DEC3", "QC19"]), chk_true("both horizons of both sets: 4 cases", len(beaten10) == 4 and ok_sets(pd.DataFrame({"label": beaten10, "verdict": ["better"] * 4}), "better", ["DEC3", "QC19"])),
+     chk_true("the first computation lists the other six cases as 'not beaten'", keycheck("F3b")[0], keycheck("F3b")[1])],
+    "task27_pairs.csv / kaggle_task25_diffs.csv / task39_nmse_diffs.csv (step1, u1_s10_r50, u1_s10_r25) and per-sample errors", ("F3b",), origin="recomputed (new in 8.3; the set names were in row F3 up to 8.2)")
+ROW("F4", "(VP in one, PAD-N and AR-N in four each)", "count", "at 10 dB VP is better than WiFo-2 in 1 of 10 cases, PAD-N in 4, AR-N in 4",
+    [chk_counts("VP minus WiFo-2, step 1, 10 cases at 10 dB", *cmp10[VP], (1, 2, 7), "b.step1.ar_vp_vs_wifo2.10dB"), chk_counts("PAD-N minus WiFo-2, step 1, 10 cases at 10 dB", *cmp10[PAD], (4, 0, 6), "b.step1.pad_ps_vs_wifo2.10dB"),
+     chk_counts("AR-N minus WiFo-2, step 1, 10 cases at 10 dB", *cmp10[ARN], (4, 2, 4), "b.step1.ar_dds_nz_vs_wifo2.10dB")],
+    "task27_pairs.csv (ar_vp - model), task39_nmse_diffs.csv (pad_ps - model), kaggle_task25_diffs.csv (ar_dds - model), step1, u1_s10_r50 and u1_s10_r25, and per-sample errors", ("F4", "F5", "F6"),
+    "'better' is the bootstrap verdict; the ties (two for VP, two for AR-N) and the cases where each predictor is worse are no longer given in the text", origin="recomputed (new in 8.0; rows F4, F5, F6 merged in 8.3)")
+# the hold NMSE of the five multi-antenna sets (own, per case) and VP's lead at 20 dB
+HOLD5 = {(u.group, u.set): nmse1(u.group, u.set, "hold") for u in BALL.itertuples()}
+LEAD5 = {(u.group, u.set): nmse1(u.group, u.set, MODEL) - nmse1(u.group, u.set, VP) for u in B20.itertuples()}
+hi_sets = {}
+for nd_, grp_ in (("20", B20), ("10", B10)):
+    per = {}
+    for u in grp_.itertuples():
+        per.setdefault(PAPER[u.set], []).append(HOLD5[(u.group, u.set)])
+    order_ = sorted(per, key=lambda k: min(per[k]))
+    hi_sets[nd_] = (order_, per)
+hi20, hi10 = sorted(hi_sets["20"][0][-2:]), sorted(hi_sets["10"][0][-2:])
+sep_ok = {nd_: min(min(per_[k]) for k in hi_sets[nd_][0][-2:]) > max(max(per_[k]) for k in hi_sets[nd_][0][:-2]) for nd_, per_ in ((n_, hi_sets[n_][1]) for n_ in ("20", "10"))}
+ROW("F-HI1", "These are the two sets with the highest hold NMSE", "set names", "DEC3 and QC19 have the highest hold NMSE of the five multi-antenna sets, at 20 and at 10 dB, at both horizons",
+    [chk_sets("two highest hold NMSE at 20 dB (own, per set over both horizons)", hi20, ["DEC3", "QC19"]), chk_sets("two highest hold NMSE at 10 dB", hi10, ["DEC3", "QC19"]),
+     chk_true("each of the two sets is above each of the other three at both horizons and both noise levels", sep_ok["20"] and sep_ok["10"], f"20 dB: {', '.join(f'{k} {min(v):.2f} to {max(v):.2f}' for k, v in hi_sets['20'][1].items())}; 10 dB: {', '.join(f'{k} {min(v):.2f} to {max(v):.2f}' for k, v in hi_sets['10'][1].items())}")],
+    "per-sample errors of the unit files (hold, step1; u1_s20_r50, u1_s20_r25, u1_s10_r50, u1_s10_r25)", ("N15", "N16"), "the five sets are those of Section IV-B; 'highest' = highest step-1 NMSE of hold, which at both noise levels separates the two sets from the other three at both horizons",
+    origin="recomputed (new in 8.3)")
+fast_ = [v for (g_, s_), v in LEAD5.items() if PAPER[s_] in ("DEC3", "QC19")]
+rest_ = [v for (g_, s_), v in LEAD5.items() if PAPER[s_] not in ("DEC3", "QC19")]
+ROW("F-HI2", "and at 20~dB VP leads most on them, by 3.93 to 5.54~dB", "range + comparison", "VP is below WiFo-2 by 3.93 to 5.54 dB on DEC3 and QC19 at 20 dB (4 cases), more than on any of the other 6 cases",
+    [chk_range("model minus VP, step 1 NMSE (dB), the 4 cases of DEC3 and QC19 at 20 dB (own, pooled)", fast_, None, "3.93", "5.54"),
+     chk_true("all four are above the six other cases at 20 dB", min(fast_) > max(rest_), f"the other six: {min(rest_):.2f} to {max(rest_):.2f} dB (below 0: VP higher than WiFo-2)"),
+     chk_true("the 'leads most' set: the four largest of the ten leads belong to DEC3 and QC19", sorted(LEAD5, key=LEAD5.get)[-4:] and {PAPER[s_] for (g_, s_) in sorted(LEAD5, key=LEAD5.get)[-4:]} == {"DEC3", "QC19"})],
+    "per-sample errors of the unit files (model, ar_vp; u1_s20_r50 and u1_s20_r25, DEC3 = O1drone, QC19 = D19)", ("N17",), "'leads' here = the point difference of the pooled step-1 NMSE (not the bootstrap verdict); the verdicts on these four cases are 'better' (row F1)", origin="recomputed (new in 8.3)")
+ROW("F-HI3", "RTC3 does not fit this order: its hold NMSE is the lowest of the five sets, yet VP is better there at 20~dB", "set names + count", "RTC3 has the lowest hold NMSE of the five sets and VP is better than WiFo-2 on RTC3 at 20 dB, both horizons",
+    [chk_true("RTC3 has the lowest hold NMSE of the five sets at 20 dB and at 10 dB (both horizons)", hi_sets["20"][0][0] == "RTC3" and hi_sets["10"][0][0] == "RTC3" and all(max(hi_sets[n_][1]["RTC3"]) < min(v for k, vv in hi_sets[n_][1].items() if k != "RTC3" for v in vv) for n_ in ("20", "10")), f"order at 20 dB (lowest first): {hi_sets['20'][0]}"),
+     chk_true("VP better than WiFo-2 on RTC3 at 20 dB with L_h = 8 and with L_h = 12 (own verdicts)", {"RTC3@20dB,h8", "RTC3@20dB,h4"} <= set(labels(o1, "better")), f"better: {sorted(labels(o1, 'better'))}"),
+     chk_true("first computation equal", keycheck("N18", "N19", "N20")[0], keycheck("N18", "N19", "N20")[1])],
+    "per-sample errors of the unit files (hold; model, ar_vp), task27_pairs.csv (ar_vp - model, step1, u1_s20_r50 and u1_s20_r25)", (), "'does not fit this order' = RTC3 has the lowest hold NMSE of the five sets, but VP is still better than WiFo-2 there at 20 dB (verdicts of row F1)", origin="recomputed (new in 8.3)")
 ov_v, ov_p = both(BALL, VP, MODEL, "overall"), both(BALL, PAD, MODEL, "overall")
 ROW("F7", "Over the full horizon WiFo-2 is better than VP in 15 of the 20 cases and than PAD-N in 16.", "count", "WiFo-2 better than VP in 15 of 20 and than PAD-N in 16",
     [chk_counts("VP minus WiFo-2, overall, 20 cases", *ov_v, (3, 2, 15), "b.overall.ar_vp_vs_wifo2.20cases"), chk_counts("PAD-N minus WiFo-2, overall, 20 cases", *ov_p, (4, 0, 16), "b.overall.pad_ps_vs_wifo2.20cases")],
@@ -700,21 +815,21 @@ ROW("F7", "Over the full horizon WiFo-2 is better than VP in 15 of the 20 cases 
 # measured sets, averaged copies
 mm = {m: both(MEAS, m, MODEL, "step1", "averaged") for m in (VP, PAD, ARN)}
 m_ok = {m: all(v == "worse" for v in mm[m][0].verdict) for m in mm}
-ROW("F8", "On the two measured sets WiFo-2 leads VP, PAD-N and AR-N one step ahead in all eight cases, by 0.36 to 3.52~dB, 0.88 to 3.31~dB and 0.36 to 1.69~dB", "count + range",
-    "WiFo-2 better than VP, PAD-N, AR-N in 8 of 8 cases; by 0.36 to 3.52, 0.88 to 3.31 and 0.36 to 1.69 dB",
+ROW("F8", "On the two measured sets WiFo-2 leads VP, PAD-N and AR-N one step ahead in all eight cases, by 0.36 to 3.52~dB", "count + range",
+    "WiFo-2 better than VP, PAD-N, AR-N in 8 of 8 cases; by 0.36 to 3.52 dB (the 24 differences)",
     [chk_true("two measured sets, 8 cases", len(set(MEAS.set)) == 2 and len(MEAS) == 8)]
     + [chk_counts(f"{lab} minus WiFo-2, step 1, copies averaged", *mm[m], (0, 0, 8)) for lab, m in (("VP", VP), ("PAD-N", PAD), ("AR-N", ARN))]
-    + [chk_range(f"{lab}: magnitudes of the 8 differences", mm[m][0]["diff"], None if mm[m][1] is None else mm[m][1]["diff"], lo_, hi_) for lab, m, lo_, hi_ in (("VP", VP, "0.36", "3.52"), ("PAD-N", PAD, "0.88", "3.31"), ("AR-N", ARN, "0.36", "1.69"))]
+    + [chk_range("magnitudes of the 24 differences (VP, PAD-N, AR-N minus WiFo-2, 8 cases each)", [v for m in mm for v in mm[m][0]["diff"]], None if any(mm[m][1] is None for m in mm) else [v for m in mm for v in mm[m][1]["diff"]], "0.36", "3.52")]
     + [chk_true("first computation: none of VP, PAD-N, AR-N better than WiFo-2 in any of the 8 cases", keycheck("F8d")[0], keycheck("F8d")[1])],
-    "task36_diffs.csv (input averaged: ar_vp, ar_dds_nz - model) and task40_diffs.csv (pad_ps - model), step1, 8 cases; per-sample errors of task36_arrays.npz and task40_arrays.npz", ("F8a", "F8b", "F8c"),
+    "task36_diffs.csv (input averaged: ar_vp, ar_dds_nz - model) and task40_diffs.csv (pad_ps - model), step1, 8 cases; per-sample errors of task36_arrays.npz and task40_arrays.npz", ("F8a", "F8b"),
     "all eight WiFo-2 numbers of this section are with the four noisy copies averaged before every predictor (WiFo-2 included)")
 tk, tk_s = both(MEAS, "vp_tk", MODEL, "step1", "averaged")
 tkm = {r.label: (r.verdict, r["diff"]) for _, r in tk.iterrows()}
-ROW("F9", "it ties WiFo-2 on RMC8 at 20~dB with $L_h=8$, is better there with $L_h=12$, by 0.23~dB, and is worse in the other six cases, by up to 1.75~dB", "count + range",
-    "tied on RMC8 at 20 dB, L_h = 8; better with L_h = 12 by 0.23 dB; worse in the other six, by up to 1.75 dB",
+ROW("F9", "it ties WiFo-2 on RMC8 at 20~dB with $L_h=8$, is better there with $L_h=12$, by 0.23~dB, and is worse in the other six cases", "count + range",
+    "tied on RMC8 at 20 dB, L_h = 8; better with L_h = 12 by 0.23 dB; worse in the other six",
     [chk_counts("VP with truncation (vp_tk) minus WiFo-2, step 1, copies averaged", tk, tk_s, (1, 1, 6), None), chk_true("RMC8@20dB,h8 tied", tkm["RMC8@20dB,h8"][0] == "tied"),
      chk_true("RMC8@20dB,h4 (L_h = 12) better", tkm["RMC8@20dB,h4"][0] == "better"), chk_range("the better difference", [tkm["RMC8@20dB,h4"][1]], None if tk_s is None else [tk_s[tk_s.label == "RMC8@20dB,h4"]["diff"].iloc[0]], "0.23", "0.23"),
-     chk_bound("largest of the six 'worse' differences", tk[tk.verdict == "worse"]["diff"], None if tk_s is None else tk_s[tk_s.verdict == "worse"]["diff"], "1.75"), chk_true("the other six are worse", sum(tk.verdict == "worse") == 6)],
+     chk_true("the other six are worse", sum(tk.verdict == "worse") == 6)],
     "task40_diffs.csv (vp_tk - model, step1, averaged) and per-sample errors of task40_arrays.npz and task36_arrays.npz", ("F9a", "F9b"),
     "the rank of the truncation (number of singular values kept) is chosen on the selection half (Task 40 / Task 38); 'is better there with L_h=12' = RMC8 at 20 dB with 12 history samples")
 d78 = pd.DataFrame({"unit": UNITS.unit})
@@ -796,14 +911,14 @@ sh1 = 100 * mc_[0]["diff"].values / mb_[0]["diff"].values
 sh2 = 100 * mc_o[0]["diff"].values / mg_[0]["diff"].values
 sh1s = None if (mb_[1] is None or mc_[1] is None) else 100 * mc_[1]["diff"].values / mb_[1]["diff"].values
 sh2s = None if (mg_[1] is None or mc_o[1] is None) else 100 * mc_o[1]["diff"].values / mg_[1]["diff"].values
-ROW("G4", "On the measured sets Blend-N gains 0.18 to 0.52~dB one step ahead and Ctrl 0.11 to 0.40~dB, which is 43 to 97\\% of it; over the full horizon that share is 10 to 51\\%.", "range",
-    "Blend-N gains 0.18 to 0.52 dB, Ctrl 0.11 to 0.40 dB, share 43 to 97%; full-horizon share 10 to 51%",
-    [chk_range("Blend-N minus WiFo-2, step 1, 8 cases, copies averaged: magnitudes", mb_[0]["diff"], None if mb_[1] is None else mb_[1]["diff"], "0.18", "0.52"),
-     chk_range("Ctrl minus WiFo-2, step 1: magnitudes", mc_[0]["diff"], None if mc_[1] is None else mc_[1]["diff"], "0.11", "0.40"),
-     chk_true("all 16 differences are negative (gains)", bool((mb_[0]["diff"] < 0).all() and (mc_[0]["diff"] < 0).all())),
-     chk_range("Ctrl gain / Blend-N gain, step 1, per case, in percent", sh1, sh1s, "43", "97"), chk_range("Ctrl gain / Blend-N gain, overall, per case, in percent", sh2, sh2s, "10", "51")],
-    "task36_diffs.csv (input averaged: blend_dds_nz_fit, blend_holddd_nz_fit - model; step1 and overall) and per-sample errors of task36_arrays.npz", ("G4a", "G4b", "G4c", "G4d"),
-    "share = gain of Ctrl divided by gain of Blend-N, both as point differences in dB of the pooled NMSE, per case; rounded half up to whole percent")
+ROW("G4", "On the measured sets Blend-N gains at most 0.52~dB one step ahead, and Ctrl gives 43 to 97\\% of that gain.", "bound + range",
+    "Blend-N gains at most 0.52 dB (8 cases); the gain of Ctrl is 43 to 97% of that of Blend-N",
+    [chk_bound("Blend-N minus WiFo-2, step 1, 8 cases, copies averaged: largest magnitude", mb_[0]["diff"], None if mb_[1] is None else mb_[1]["diff"], "0.52"),
+     chk_true("all 16 differences (Blend-N and Ctrl minus WiFo-2) are negative (gains)", bool((mb_[0]["diff"] < 0).all() and (mc_[0]["diff"] < 0).all())),
+     chk_range("Ctrl gain / Blend-N gain, step 1, per case, in percent", sh1, sh1s, "43", "97")],
+    "task36_diffs.csv (input averaged: blend_dds_nz_fit, blend_holddd_nz_fit - model; step1) and per-sample errors of task36_arrays.npz", ("G4a", "G4c"),
+    "share = gain of Ctrl divided by gain of Blend-N, both as point differences in dB of the pooled NMSE, per case; rounded half up to whole percent; the ranges 'by 0.18 to 0.52 dB' and 'Ctrl 0.11 to 0.40 dB' and the full-horizon share of version 8.2 are gone",
+    origin="recomputed (new in 8.0; ranges removed in 8.3)")
 # G5, G6
 g5 = {}
 for tag, units, lab in (("wifo", A3, "WiFo"), ("wifo2", A3B, "WiFo-2")):
@@ -877,13 +992,6 @@ ROW("H6", ", PAD-N in nine and in four", "count", "PAD-N loses less rate than Wi
     [chk_rate("PAD-N minus WiFo-2, rate loss at step 1, gamma 10 dB, 10 cases at 20 dB", h6a, (9, 1, 0)), chk_rate("same, 10 cases at 10 dB", h6b, (4, 0, 6)),
      chk_true("first computation equal", keycheck("H6")[0], keycheck("H6")[1])],
     "task39_rate_diffs.csv (pad_ps - model, step1, gamma 10, largest U) and the raw rate losses of task39_rate.csv and kaggle_task25_rate.csv", note="the sentence continues 'VP alone loses less in six of them ... and in none at 10~dB'")
-vw_, vw2_ = RDQ(vdiff, VP, MODEL, A3), RDQ(vdiff, VP, MODEL, A3B)
-pw_, pw2_ = RDQ(t39rd, PAD, MODEL, A3), RDQ(t39rd, PAD, MODEL, A3B)
-ROW("H7", "on the 18 WiFo sets VP loses less than WiFo on 14 and than WiFo-2 on 13, PAD-N on 15 and 14", "count", "VP loses less rate than WiFo on 14 and than WiFo-2 on 13 sets; PAD-N on 15 and 14",
-    [chk_rate("VP minus WiFo, rate loss at step 1, 18 sets", vw_, (14, 1, 3), "rate.step1.ar_vp_vs_wifo.18sets", "N37"), chk_rate("VP minus WiFo-2, 18 sets", vw2_, (13, 0, 5), "rate.step1.ar_vp_vs_wifo2.18sets", "N37"),
-     chk_rate("PAD-N minus WiFo, 18 sets", pw_, (15, 0, 3)), chk_rate("PAD-N minus WiFo-2, 18 sets", pw2_, (14, 0, 4)), chk_true("first computation of PAD-N equal", keycheck("H7c")[0], keycheck("H7c")[1])],
-    "task34_vp_rate_diffs.csv (ar_vp - model), task39_rate_diffs.csv (pad_ps - model), step1, gamma 10, largest U, u3_s20_r50 and u3b_s20_r50; raw rate losses of task34_vp_rate.csv, task39_rate.csv, kaggle_task25_rate.csv",
-    ("H7a", "H7b"))
 ROW("H8", "RTC3 says little here: the users of a group are nearly collinear (median correlation 0.96, against 0.20 to 0.38 on the other four sets)", "value + range", "median correlation of the users of a group: 0.96 on RTC3; 0.20 to 0.38 on the other four sets",
     [(lambda c: (fmt(c.loc["SionnaRT15", "median_correlation"], 2) == "0.96", f"RTC3 median {c.loc['SionnaRT15', 'median_correlation']:.4f} -> {fmt(c.loc['SionnaRT15', 'median_correlation'], 2)}; share of user pairs above 0.9: {c.loc['SionnaRT15', 'share_of_pairs_above_0.9']:.4f}"))(corr.set_index("set")),
      chk_range("the other four sets (DEC3 = O1drone, QC17-QC19 = D17-D19): median correlations", [corr.set_index("set").loc[s_, "median_correlation"] for s_ in OTHER4], None, "0.20", "0.38"),
@@ -901,20 +1009,12 @@ ROW("H9", "and PAD-N in 26, although PAD-N loses less than VP in 35", "count", "
      chk_true("PAD-N loses less than VP in 35 of 38 pairs", nb == 35, f"{nb} of 38"), chk_true("first computation equal", keycheck("H9b", "H9c")[0], keycheck("H9b", "H9c")[1])],
     "task39_rate_diffs.csv (pad_ps - ar_dds, pad_ps - ar_vp; step1; gamma 10; largest U; u1 groups, five multi-antenna sets, and u3_s20_r50) and the raw rate losses of the rate tables",
     note="'set-setting pairs' = the 20 cases of the five multi-antenna WiFo-2 sets + the 18 WiFo sets; AR-N = ar_dds in the rate files")
-vo = []
-vo2 = []
-for u in BALL.itertuples():
-    vo.append(RL(u, VP) / RL(u, "ar_dds"))
-    rv = vrsteps[(vrsteps.unit == u.unit) & (vrsteps.users == UMAX[(u.group, u.set)]) & (vrsteps.gamma_db == 10) & (vrsteps.step == 1)].rate_loss.iloc[0]
-    ra = rsteps[(rsteps.unit == u.unit) & (rsteps.users == UMAX[(u.group, u.set)]) & (rsteps.method == "ar_dds") & (rsteps.step == 1)].rate_loss_10db.iloc[0]
-    vo2.append(rv / ra)
-nm20 = both(B20, VP, ARN)
-ROW("H10a", "On the WiFo-2 sets VP loses 1.3 to 4.9 times as much as AR-N", "range", "the rate loss of VP is 1.3 to 4.9 times that of AR-N (20 cases)",
-    [chk_range("rate_loss_step1 of ar_vp / that of ar_dds, gamma 10 dB, largest U, 20 cases (task34_vp_rate.csv / kaggle_task25_rate.csv)", vo, vo2, "1.3", "4.9"), chk_true("all ratios above 1", all(x > 1 for x in vo))],
-    "task34_vp_rate.csv and kaggle_task25_rate.csv; second source: task34_vp_rate_steps.csv and kaggle_task25_rate_steps.csv (step 1)", ("H10a",))
-ROW("H10b", "although at 20~dB it is better in one-step NMSE in three of the 10 cases", "count", "VP is better than AR-N in one-step NMSE in three of the 10 cases at 20 dB",
-    [chk_counts("VP minus AR-N, step 1, 10 cases at 20 dB", *nm20, (3, 2, 5), "nmse.step1.ar_vp_vs_arn.wifo2_multi_antenna.20dB", "N37")],
-    "task27_pairs.csv (ar_vp - ar_dds_nz, step1, u1_s20_r50 and u1_s20_r25, five multi-antenna sets) and per-sample errors", ("H10b",), "'better' is the bootstrap verdict; the point value of VP is below that of AR-N in more cases")
+bw_, bw2_ = RDQ(rdiffs, BLEND, MODEL, A3), RDQ(rdiffs, BLEND, MODEL, A3B)
+ROW("R4-11", "and it lowers the one-step loss of both models on every WiFo set", "count", "Blend-N loses less rate than WiFo on 18 of 18 and than WiFo-2 on 18 of 18 sets (one step ahead, gamma 10 dB)",
+    [chk_rate("Blend-N minus WiFo, rate loss at step 1, 18 sets", bw_, (18, 0, 0), "rate.step1.blend_vs_wifo.18sets", "N37"), chk_rate("Blend-N minus WiFo-2, rate loss at step 1, 18 sets", bw2_, (18, 0, 0), "rate.step1.blend_vs_wifo2.18sets", "N37")],
+    "kaggle_task25_rate_diffs.csv (blend_dds_nz_fit - model, step1, gamma 10, largest U, u3_s20_r50 and u3b_s20_r50) and the raw rate losses of kaggle_task25_rate.csv", ("H3c", "H3d"),
+    "'both models' = WiFo and WiFo-2; 'the one-step loss' = the multi-user rate loss at step 1; replaces the sentence of version 7.3 with the percentage ranges (36 to 72 and 23 to 85), which version 8.3 removed",
+    origin="carried from version 7.3 (row R4-11) and recomputed in 8.3")
 
 
 # =============================================================================================== ABSTRACT
@@ -925,23 +1025,26 @@ a2o, a2s = both(A3, VP, MODEL)
 ROW("A2", "tuning-free vector Prony beats WiFo on 16 of 18 sets", "count", "16 of 18", [chk_counts("VP minus WiFo, step 1, 18 sets", a2o, a2s, (16, 1, 1), "a.step1.ar_vp_vs_wifo.18sets")],
     "task27_pairs.csv (ar_vp - model, step1, u3_s20_r50) and per-sample errors", ("A2",))
 a3o, a3s = both(A3B, VP, MODEL)
-ROW("A3", "and WiFo-2 on 14;", "count", "14 (of 18)", [chk_counts("VP minus WiFo-2, step 1, 18 sets", a3o, a3s, (14, 0, 4), "a.step1.ar_vp_vs_wifo2.18sets")],
+ROW("A3", "and WiFo-2 on 14,", "count", "14 (of 18)", [chk_counts("VP minus WiFo-2, step 1, 18 sets", a3o, a3s, (14, 0, 4), "a.step1.ar_vp_vs_wifo2.18sets")],
     "task27_pairs.csv (ar_vp - model, step1, u3b_s20_r50) and per-sample errors", ("A3",))
-ROW("A4", "a tuned Prony angular-delay predictor, on 15 and 14", "count", "PAD-N beats WiFo on 15 and WiFo-2 on 14 (of 18)",
-    [chk_counts("PAD-N minus WiFo, step 1, 18 sets", o_w, s_w, (15, 1, 2), "a.step1.pad_ps_vs_wifo.18sets"), chk_counts("PAD-N minus WiFo-2, step 1, 18 sets", o_p2, s_p2, (14, 0, 4), "a.step1.pad_ps_vs_wifo2.18sets")],
-    "task39_nmse_diffs.csv (pad_ps - model, step1, u3_s20_r50 and u3b_s20_r50) and per-sample errors", ("A4a", "A4b"))
+ROW("A3b", "and its lead grows with how fast the channel changes", "relation (rank correlation)", "the lead of VP over WiFo and over WiFo-2 grows with the one-step NMSE of hold: rank correlations 0.70 and 0.79 over 18 sets (Section IV-A)",
+    [chk_true("Spearman rank correlation of the hold NMSE with the amount by which VP is below the model is positive for WiFo (0.70) and WiFo-2 (0.79)", RHO_VP[0] > 0 and RHO_VP[1] > 0 and fmt(RHO_VP[0], 2) == "0.70" and fmt(RHO_VP[1], 2) == "0.79", f"unrounded {unr(RHO_VP[0])} and {unr(RHO_VP[1])}"),
+     chk_true("the same holds for the lowest of VP, PAD-N and AR-N (0.82 and 0.85)", fmt(RHO_BEST[0], 2) == "0.82" and fmt(RHO_BEST[1], 2) == "0.85", f"unrounded {unr(RHO_BEST[0])} and {unr(RHO_BEST[1])}")],
+    "per-sample errors of the unit files and of task39_arrays.npz, scipy.stats.spearmanr (rows RHO-VP and RHO-BEST)", ("N01", "N02"),
+    "'lead' = the step-1 NMSE of the model minus that of VP; 'how fast the channel changes' = the one-step NMSE of hold (row HOLD-DEF); a rank correlation over 18 sets, which does not show that the change of the channel causes the lead (reviewer list); post hoc, see the Limitations",
+    origin="recomputed (new in 8.3)")
 # 'leads' = none of VP, PAD-N, AR-N is better than WiFo-2 (verdict) on the 18 sets, step 1
 cmp18 = {m: both(A3B, m, MODEL)[0] for m in (VP, PAD, ARN)}
 unbeaten18 = [s_ for s_ in W18 if all(cmp18[m][cmp18[m].label == s_].verdict.iloc[0] != "better" for m in cmp18)]
 lead_ok = sorted(unbeaten18) == sorted(W4) and set(unbeaten18) <= set(MATCHED)
 LEAD = [chk_sets("sets of the 18 where none of VP, PAD-N, AR-N is better than WiFo-2 (step 1)", unbeaten18, W4), chk_true("the four sets are matched sets (X3)", set(unbeaten18) <= set(MATCHED)),
         chk_sets("the four sets with the lowest hold NMSE at step 1 (the four sets that the text calls indoor; 'indoor' itself is external, X4)", low4, W4)]
-ROW("A5", "WiFo-2 leads only on four of the 18", "count + set names", "WiFo-2 leads on four of the 18 sets: D3, D8, D12, D15", LEAD,
-    "task27_pairs.csv, kaggle_task25_diffs.csv, task39_nmse_diffs.csv (ar_vp, ar_dds, pad_ps - model, step1, u3b_s20_r50); task27_distribution.csv (hold)", ("A5a", "A5b", "A5c"),
-    "'leads' = none of VP, PAD-N, AR-N is better than WiFo-2 by the bootstrap rule; the scope 'of the 18' is in the text since 8.1 (reviewer item R1 of Task 41); 'slowly varying' is gone; the hold NMSE of the four sets is 2.14 dB or more below that of every other set",
-    origin="recomputed (new in 8.0; sentence changed in 8.1)")
-external("A5x", "indoor sets configured like its pretraining sets", "the four sets are the indoor sets of WiFo Table 1 and have the configuration of a WiFo-2 pretraining set (matched sets)", "v8_0_changes.txt section 2, X3 and X4 (WiFo Table 1 against WiFo-2 preprint Table 7; scenario 'Indoor' for D3, D8, D12, D15 and no other set); v8_1_changes.txt item 1",
-         "external statement; the four sets are in the list of matched sets (row E4a, first computation pretraining.matched_sets); 'configured like' replaces 'with pretraining configurations' (reviewer item R1)", "new in 8.1 (X3, X4)")
+ROW("A5", "WiFo-2 leads only on the four slowest-changing sets", "count + set names", "WiFo-2 leads on four of the 18 sets, the four with the lowest hold NMSE: D3, D8, D12, D15", LEAD,
+    "task27_pairs.csv, kaggle_task25_diffs.csv, task39_nmse_diffs.csv (ar_vp, ar_dds, pad_ps - model, step1, u3b_s20_r50); per-sample errors of the unit files (hold)", ("A5a", "A5b", "A5c", "N05"),
+    "'leads' = none of VP, PAD-N, AR-N is better than WiFo-2 by the bootstrap rule; 'slowest-changing' = the lowest one-step NMSE of hold, as defined in Section IV-A (row HOLD-DEF); the hold NMSE of the four sets is 2.14 dB or more below that of every other set",
+    origin="recomputed (new in 8.0; sentence changed in 8.1 and 8.3)")
+external("A5x", "configured like its pretraining sets", "the four sets have the configuration of a WiFo-2 pretraining set (matched sets)", "v8_0_changes.txt section 2, X3 (WiFo Table 1 against WiFo-2 preprint Table 7); v8_3_changes.txt item 1",
+         "external statement; the four sets are in the list of matched sets (row E4a, first computation pretraining.matched_sets); 'indoor' is no longer in the abstract (row E4b)", "new in 8.1 (X3, X4); wording changed in 8.3", nth=0)
 sw, sw2 = (some_lower(U3), some_lower(U3B))
 sw_k = [int(x) for x in kvalue("a.steps.some_classical_lower_than_wifo.18sets").split()]
 sw2_k = [int(x) for x in kvalue("a.steps.some_classical_lower_than_wifo2.18sets").split()]
@@ -953,12 +1056,13 @@ ROW("A7", "By step four the models mostly lead", "count (qualitative)", "at step
     "rule used: 'the models mostly lead by step four' = at step 4 the model has the lowest NMSE of the four predictors (point value, no bootstrap) on more than half of the 18 sets, for each of WiFo and WiFo-2; replaces 'Within a few steps the models lead' (reviewer item R2)",
     origin="recomputed (new in 8.1)")
 unb10 = len(unbeaten10)
-ROW("A6", "At 10~dB WiFo-2 is beaten in four of ten cases and leads on two measured sets", "count", "beaten in 4 of 10 cases at 10 dB; not beaten in any of the 8 cases of the two measured sets",
-    [chk_true("cases at 10 dB (five multi-antenna sets) where one of VP, PAD-N, AR-N is better than WiFo-2: 4 of 10", len(beaten10) == 4 and unb10 == 6, f"beaten {beaten10}; not beaten {unbeaten10}"),
+ROW("A6", "At 10~dB WiFo-2 is beaten only on its two fastest-changing sets and leads on two measured sets", "count + set names", "beaten at 10 dB only on DEC3 and QC19, the two multi-antenna sets with the highest hold NMSE; not beaten in any of the 8 cases of the two measured sets",
+    [chk_true("cases at 10 dB (five multi-antenna sets) where one of VP, PAD-N, AR-N is better than WiFo-2: only on DEC3 and QC19 (4 of 10 cases)", len(beaten10) == 4 and unb10 == 6 and {l.split('@')[0] for l in beaten10} == {"DEC3", "QC19"}, f"beaten {beaten10}; not beaten {unbeaten10}"),
+     chk_sets("the two sets with the highest hold NMSE at 10 dB (own, row F-HI1)", hi10, ["DEC3", "QC19"]),
      chk_true("on the two measured sets (copies averaged) none of VP, PAD-N, AR-N is better than WiFo-2 in any of the 8 cases", all(not (mm[m][0].verdict == 'better').any() for m in mm))],
-    "task27_pairs.csv, kaggle_task25_diffs.csv, task39_nmse_diffs.csv (step1, u1_s10_r50 and u1_s10_r25), task36_diffs.csv and task40_diffs.csv (averaged)", ("A6a", "A6b"),
-    "'beaten' = one of VP, PAD-N, AR-N is better by the bootstrap rule; 'leads' on the measured sets = none of the three is better (8 of 8, and all 24 verdicts are 'worse'); the truncated VP of Section IV-B is not one of the three (row I4b); replaces 'mostly unbeaten' (reviewer item R3)",
-    origin="recomputed (new in 8.1)")
+    "task27_pairs.csv, kaggle_task25_diffs.csv, task39_nmse_diffs.csv (step1, u1_s10_r50 and u1_s10_r25), per-sample errors of the unit files (hold), task36_diffs.csv and task40_diffs.csv (averaged)", ("A6a", "A6b", "N03", "N04"),
+    "'beaten' = one of VP, PAD-N, AR-N is better by the bootstrap rule; 'fastest-changing' = highest one-step NMSE of hold among the five multi-antenna sets (row F-HI1); 'leads' on the measured sets = none of the three is better (8 of 8, all 24 verdicts 'worse'); the truncated VP of Section IV-B is not one of the three",
+    origin="recomputed (new in 8.1; sentence changed in 8.3)")
 # the last abstract sentence
 ROW("A-blend", "Blending it with a noise-aware autoregression lowers error and rate loss.", "qualitative", "Blend-N lowers the error and the rate loss of WiFo-2",
     [chk_true("error: Blend-N better than WiFo-2 one step ahead in 18 and over the full horizon in 20 of 20 cases (G1)", cnt3(g1[0])[0] == 18 and cnt3(g1o[0])[0] == 20),
@@ -1044,6 +1148,9 @@ external("PAD-X6", "Neither VP nor PAD-N uses the two denoising filters of \\cit
 external("PRD-X7", "The official checkpoint (21.6 million parameters \\cite{wifo})", "WiFo-Base has 21.6 million parameters in the WiFo paper", "v8_0_changes.txt section 2, X7: WiFo paper Table 2", "statement about another paper", "new in 8.0 (X7), as 7.3 row PRD-09b")
 
 # =============================================================================================== CONCLUSION
+ROW("I-hold", "and by more the faster the channel changes", "relation (rank correlation)", "the lead grows with the one-step NMSE of hold: rank correlations 0.70 (WiFo) and 0.79 (WiFo-2), 18 sets",
+    [chk_true("Spearman rank correlation of the hold NMSE with the amount by which VP is below the model is positive for WiFo (0.70) and WiFo-2 (0.79)", RHO_VP[0] > 0 and RHO_VP[1] > 0 and fmt(RHO_VP[0], 2) == "0.70" and fmt(RHO_VP[1], 2) == "0.79", f"unrounded {unr(RHO_VP[0])} and {unr(RHO_VP[1])}")],
+    "rows RHO-VP and A3b", ("N23", "N24"), "same reading as row A3b: one-step NMSE of hold as the measure, a rank correlation over 18 sets, post hoc", origin="recomputed (new in 8.3)")
 ROW("I-most", "classical predictors beat both foundation models on most simulated sets", "qualitative", "VP beats both models on most simulated sets (one step ahead, 20 dB)",
     [chk_true("VP better than WiFo on 16 of 18 and than WiFo-2 on 14 of 18 WiFo sets (E1, E3)", cnt3(a2o)[0] == 16 and cnt3(a3o)[0] == 14), chk_true("VP better than WiFo-2 on four of the five multi-antenna sets at both horizons (F1)", cnt3(o1)[0] == 8),
      chk_true("more than half of the simulated sets in each of the three groups", 16 > 9 and 14 > 9 and 4 > 2)],
@@ -1057,8 +1164,8 @@ ROW("I2", "a PAD tuned per step on noisy data, on 15, 14 and nine", "count", "PA
      chk_counts("PAD-N minus WiFo-2, step 1, the 10 cases at 20 dB", o2, s2, (9, 1, 0)), chk_sets("the tied case", labels(o2, "tied"), ["RTC3@20dB,h8"])],
     "task39_nmse_diffs.csv (pad_ps - model, step1, u3_s20_r50, u3b_s20_r50, u1_s20_r50, u1_s20_r25) and per-sample errors", ("I2",), "'nine' = nine of the ten cases at 20 dB (the tenth is RTC3 with L_h = 8, a tie); replaces 'at least four' (reviewer item R14 of Task 41)",
     origin="recomputed (new in 8.0; wording changed in 8.1)")
-ROW("I-lead", "On the 18 sets WiFo-2 leads only on four", "count + set names", "WiFo-2 leads on four of the 18 sets: D3, D8, D12, D15", LEAD, "same as row A5", ("I0a",), "same definition of 'leads' as row A5; 'slowly varying' is gone", origin="recomputed (new in 8.0; sentence changed in 8.1)")
-external("I-lead2", "indoor sets configured like its pretraining sets", "the four sets are indoor sets and matched sets", "v8_0_changes.txt section 2, X3 and X4", "same as row A5x", "new in 8.1 (X3, X4)", nth=1)
+ROW("I-lead", "On the 18 sets WiFo-2 leads only on the four that change most slowly", "count + set names", "WiFo-2 leads on four of the 18 sets, the four with the lowest hold NMSE: D3, D8, D12, D15", LEAD, "same as row A5", ("I0a", "N25"), "same definitions of 'leads' and of slow change as row A5", origin="recomputed (new in 8.0; sentence changed in 8.1 and 8.3)")
+external("I-lead2", "indoor sets configured like its pretraining sets", "the four sets are indoor sets and matched sets", "v8_0_changes.txt section 2, X3 and X4", "same as rows A5x and E4b", "new in 8.1 (X3, X4)")
 ov_any = {}
 for _nm, _un in (("wifo", A3), ("wifo2", A3B)):
     _b = set()
@@ -1074,17 +1181,17 @@ ROW("I-steps", "By the fourth step the models lead on most sets, and they are mo
     "kaggle_task25_steps.csv, task39_steps.csv (step 4), task27_pairs.csv and task39_nmse_diffs.csv (overall), rows A7, E2, E7, F7", ("I0b", "I0c", "I0d", "I0e"),
     "rules: 'lead on most sets by the fourth step' = at step 4 the model has the lowest NMSE of the four predictors (point values) on more than half of the 18 sets; 'mostly ahead over the full horizon' = none of VP, PAD-N, AR-N is better than the model by the bootstrap rule on more than half of the 18 sets (16 and 13 of 18); the sentence refers to the 18 sets of Section IV-A; it replaces 'mostly gone within a few steps' (reviewer item R15)",
     origin="recomputed (new in 8.1)")
-ROW("I3", "At 10~dB WiFo-2 is beaten in four of its ten cases", "count", "beaten in 4 of 10 cases at 10 dB",
-    [chk_true("cases where one of VP, PAD-N, AR-N is better than WiFo-2, step 1, 10 dB: 4 of 10", len(beaten10) == 4 and unb10 == 6, str(beaten10))],
-    "task27_pairs.csv, kaggle_task25_diffs.csv, task39_nmse_diffs.csv (step1, u1_s10_r50, u1_s10_r25) and per-sample errors", ("I3",), "'beaten' = one of VP, PAD-N, AR-N is better by the bootstrap rule (v8_0_changes.txt section 4); replaces 'unbeaten in six of its ten cases'",
-    origin="recomputed (new in 8.1)")
+ROW("I3", "At 10~dB WiFo-2 is beaten only on its two fastest-changing sets,", "count + set names", "beaten at 10 dB only on DEC3 and QC19, the two multi-antenna sets with the highest hold NMSE",
+    [chk_true("cases where one of VP, PAD-N, AR-N is better than WiFo-2, step 1, 10 dB: 4 of 10, all on DEC3 and QC19", len(beaten10) == 4 and unb10 == 6 and {l.split('@')[0] for l in beaten10} == {"DEC3", "QC19"}, str(beaten10)),
+     chk_sets("the two sets with the highest hold NMSE at 10 dB (row F-HI1)", hi10, ["DEC3", "QC19"])],
+    "task27_pairs.csv, kaggle_task25_diffs.csv, task39_nmse_diffs.csv (step1, u1_s10_r50, u1_s10_r25) and per-sample errors", ("I3", "N26", "N27"), "'beaten' = one of VP, PAD-N, AR-N is better by the bootstrap rule (v8_0_changes.txt section 4); 'fastest-changing' as in row A6",
+    origin="recomputed (new in 8.1; sentence changed in 8.3)")
 ROW("I4", "and it leads VP, PAD-N and AR-N on the two measured sets", "count", "WiFo-2 better than VP, PAD-N and AR-N in 8 of 8 cases (copies averaged)",
     [chk_true("none of VP, PAD-N, AR-N is better than WiFo-2 in any of the 8 cases and all 24 verdicts are 'worse'", all((mm[m][0].verdict == "worse").all() for m in mm)), chk_true("first computation equal", keycheck("I4")[0], keycheck("I4")[1])],
     "task36_diffs.csv and task40_diffs.csv (averaged) and per-sample errors", ("I4",))
-ROW("I4b", "where a truncated VP comes level in two of eight cases", "count", "the truncated VP (vp_tk) is at least level with WiFo-2 in 2 of the 8 cases (1 better, 1 tied)",
-    [chk_counts("vp_tk minus WiFo-2, step 1, copies averaged, 8 cases", tk, tk_s, (1, 1, 6), None), chk_true("the two cases are RMC8 at 20 dB with L_h = 8 (tied) and L_h = 12 (better)", tkm["RMC8@20dB,h8"][0] == "tied" and tkm["RMC8@20dB,h4"][0] == "better")],
-    "task40_diffs.csv (vp_tk - model, step1, averaged) and per-sample errors of task40_arrays.npz and task36_arrays.npz (row F9)", ("I4b",),
-    "'comes level' covers one tie and one case where the truncated VP is better than WiFo-2 (by 0.23 dB); the audit counts 'level' as 'not worse by the bootstrap rule' (new point for the reviewer list)", origin="recomputed (new in 8.1)")
+ROW("I-rec", "and against the hold NMSE", "design (recommendation)", "the recommendation to report errors against the hold NMSE rests on the relation of Section IV-A",
+    [chk_true("the relation holds for both models (rank correlations 0.70 and 0.79 with VP, 0.82 and 0.85 with the lowest of the three)", all(x > 0.5 for x in RHO_VP + RHO_BEST), f"{unr(RHO_VP[0])}, {unr(RHO_VP[1])}, {unr(RHO_BEST[0])}, {unr(RHO_BEST[1])}")],
+    "rows RHO-VP and RHO-BEST", note="a recommendation, not a number; the check only confirms that the relation it rests on is in the files", origin="recomputed (new in 8.3)")
 external("I-plat", ", which share a measurement platform with its pretraining data", "RMC8 and RMC9 share the measurement platform of WiFo-2's pretraining sets", "v8_0_changes.txt section 2, X5", "statement about another paper; replaces ', which come from its pretraining platform' (reviewer item R16)", "new in 8.0 (X5); wording changed in 8.1")
 c1r, c2r = RDQ(t39rd, PAD, "ar_dds", BALL), RDQ(rdiffs, ARNR, MODEL, B20)
 rate_arn_vs_vp = RDQ(vdiff, VP, ARNR, BALL)
@@ -1121,6 +1228,12 @@ ROW("LIM-02", "AR-N was run with orders up to $L_h/2$ and is tuned once for the 
      chk_true("no method name of the unit files and cells file combines 'blend' and 'pad'; the Task 39 arrays have no blend", no_pad_blend)],
     "unit meta grid (zip); kaggle_task25_nz_choices.csv; kaggle_task25_cells.csv (method names); task39_arrays.npz", note="'tuned once for the horizon' = p and q chosen by the overall error on the selection half, one pair per unit", origin="recomputed (new in 8.0; extends 7.3 row LIM-02)")
 envs = {f: open(os.path.join(R, f), encoding="utf-8").read() for f in ("task34_environment.txt", "task36_environment.txt", "task38_environment.txt", "task39_environment.txt", "task40_environment.txt", "task41_environment.txt")}
+_old_keys = set(pd.read_csv(os.path.join(P, "backup_before_task41d", "task41_numbers.csv"), dtype=str, keep_default_na=False).key)
+_new_keys = sorted(set(N41.index) - _old_keys)
+ROW("LIM-06", "The relation to the hold NMSE is post hoc.", "statement about the study (not a number)", "the relation of Section IV-A was added after the results and was not part of the analysis plan of version 8.1",
+    [chk_true("the keys of the relation (h.*, and the range of the measured sets) are the 22 keys added to the first computation in version 8.3; the 190 keys of version 8.1 contain no key of the relation", len(_old_keys) == 190 and len(_new_keys) == 22 and sum(k.startswith("h.") for k in _new_keys) == 21 and not any(k.startswith("h.") for k in _old_keys), f"{len(_old_keys)} old keys, {len(_new_keys)} new keys ({sum(k.startswith('h.') for k in _new_keys)} start with h.)")],
+    "results/task41_numbers.csv against the copy of version 8.1 in paper/backup_before_task41d/", note="not a number; 'post hoc' is true if the relation was looked for after the results were known, which the file history supports only in this way: the keys do not exist in the first computation of version 8.1 (v8_3_changes.txt, 'Why')",
+    origin="recomputed (new in 8.3)")
 ROW("ACK-01", "to run the CPU-only computations added after review", "design", "CPU-only computations added after review: rate of VP (Task 34), truncation (Task 38), PAD-N (Task 39), averaged copies (Tasks 36 and 40), user correlation (Task 41)",
     [chk_true(f"{f}: states CPU or 'no GPU'", ("no GPU" in t or "CPU" in t or "cpu" in t)) for f, t in envs.items() if f[:6] in ("task34", "task36", "task38", "task39")] + [chk_true(f"{f}: names the planning chat's cloud workspace and refers to the Task 39 platform and code (which state CPU)", "cloud workspace" in t and ("Task 39" in t or "task39" in t)) for f, t in envs.items() if f[:6] in ("task40", "task41")] + [chk_true("run logs and output files exist", all(os.path.exists(os.path.join(R, f)) for f in ("task34_run.log", "task36_run.log", "task38_run.log", "task39_run.log", "task40_run.log", "task41_user_correlation.log", "task34_vp_rate.csv", "task36_nmse.csv", "task38_nmse_diffs.csv", "task39_nmse_diffs.csv", "task40_diffs.csv", "task41_user_correlation.csv")))],
     "results/task34_environment.txt, task36_environment.txt, task38_environment.txt, task39_environment.txt, task40_environment.txt, task41_environment.txt and the run logs", note="that Claude ran them in the planning chat's cloud workspace is stated in the environment notes; the rest of the Acknowledgment is a statement about the work, not a number; since 8.2 the sentence no longer lists the five kinds (the list is in the environment notes and the README); the other computations (Kaggle run of Task 25) are not CPU runs")
@@ -1128,7 +1241,7 @@ ROW("ACK-01", "to run the CPU-only computations added after review", "design", "
 
 # =============================================================================================== CARRIED ROWS (statements unchanged from version 7.3)
 CARRY = ["ABS-01", "INT-02", "INT-03b", "INT-04", "INT-05", "INT-09", "DAT-01", "DAT-02", "DAT-03", "DAT-04", "DAT-05", "DAT-05b", "DAT-07", "DAT-09", "DAT-11", "DAT-12", "PRD-05", "PRD-06", "PRD-10", "PRD-11", "PRD-12",
-         "PRD-14", "PRD-15", "PRD-16", "DES-01", "DES-02", "DES-04", "DES-05", "R1-07b", "R4-01", "R4-02", "R4-03", "R4-04", "R4-06", "R4-07", "R4-11", "R4-12a", "R4-12b", "R4-13", "R4-15", "R4-15b", "R4-16a",
+         "PRD-14", "PRD-15", "PRD-16", "DES-01", "DES-02", "DES-04", "DES-05", "R1-07b", "R4-01", "R4-02", "R4-03", "R4-04", "R4-06", "R4-07", "R4-13", "R4-15", "R4-15b", "R4-16a",
          "COD-01", "LIM-01", "LIM-02b", "LIM-03", "LIM-05", "CAP-04b"]
 CARRY_LOG = []
 for cid in CARRY:
@@ -1415,7 +1528,7 @@ ST4.append(["d", "AR-N loses less rate than WiFo-2 in all ten cases at 20 dB, an
 
 # =============================================================================================== WRITE
 ST = ST4
-HEAD_ = ["id", "location", "sentence", "claim", "kind", "value_in_text", "value_from_files", "source", "match", "origin", "note", "change_vs_v8_1"]
+HEAD_ = ["id", "location", "sentence", "claim", "kind", "value_in_text", "value_from_files", "source", "match", "origin", "note", "change_vs_v8_2"]
 
 
 def csv_text(head, rows):
@@ -1447,10 +1560,10 @@ for r in ROWS:
 prev = pd.read_csv(OUT_PREV, keep_default_na=False).set_index("id")
 for r in ROWS:
     if r["id"] not in prev.index:
-        r["change_vs_v8_1"] = "new row"
+        r["change_vs_v8_2"] = "new row"
         continue
     o = prev.loc[r["id"]]
-    r["change_vs_v8_1"] = ("sentence changed" if re.sub(r"\s+", " ", str(o.sentence)) != re.sub(r"\s+", " ", r["sentence"]) else
+    r["change_vs_v8_2"] = ("sentence changed" if re.sub(r"\s+", " ", str(o.sentence)) != re.sub(r"\s+", " ", r["sentence"]) else
                            "result changed" if o.match != r["match"] else
                            "values changed" if (str(o.value_in_text) != str(r["value_in_text"]) or str(o.value_from_files) != str(r["value_from_files"])) else "unchanged")
 REMOVED = [i for i in prev.index if i not in {r["id"] for r in ROWS}]
@@ -1467,7 +1580,7 @@ else:
     write_once(OUT_ST, ["statement", "text", "result", "evidence", "source"], ST)
 
 cnt = Counter(r["match"] for r in ROWS)
-print(f"\nAUDIT rows: {len(ROWS)}; by match: {dict(cnt)}; change vs v8.1: {dict(Counter(r['change_vs_v8_1'] for r in ROWS))}; removed ids: {REMOVED}")
+print(f"\nAUDIT rows: {len(ROWS)}; by match: {dict(cnt)}; change vs v8.2: {dict(Counter(r['change_vs_v8_2'] for r in ROWS))}; removed ids: {REMOVED}")
 print("\nMISMATCHES")
 for r in ROWS:
     if r["match"] == "mismatch":

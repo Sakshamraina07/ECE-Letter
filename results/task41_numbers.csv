@@ -189,3 +189,25 @@ d.rate.user_correlation.median,RTC3 0.96; DEC3 0.23; QC17 0.37; QC18 0.38; QC19 
 d.rate.perfect_step1.s20_r50,RTC3 0.99; DEC3 3.29; QC17 2.89; QC18 3.90; QC19 4.45,"bit/s/Hz per user, gamma 10 dB, four users"
 d.rate.step1.blend_vs_wifo2.without_RTC3,"16 better, 0 tied, 0 worse",16 cases
 d.rate.step1.blend_vs_ctrl.without_RTC3,"16 better, 0 tied, 0 worse",16 cases
+h.spearman.hold_vs_lead_of_vp.wifo.18sets,0.70,18 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of vp; ties in the ranks: 0
+h.spearman.hold_vs_lead_of_best_of_vp_padn_arn.wifo.18sets,0.82,18 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of best_of_vp_padn_arn; ties in the ranks: 0
+h.spearman.hold_vs_lead_of_vp.wifo2.18sets,0.79,18 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of vp; ties in the ranks: 0
+h.spearman.hold_vs_lead_of_best_of_vp_padn_arn.wifo2.18sets,0.85,18 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of best_of_vp_padn_arn; ties in the ranks: 0
+h.spearman.hold_vs_lead_of_vp.wifo2.multi.s20,0.76,"10 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of vp; ties in the ranks: 0; the 10 cases are five sets at two horizons, so they are not independent"
+h.spearman.hold_vs_lead_of_best_of_vp_padn_arn.wifo2.multi.s20,0.78,"10 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of best_of_vp_padn_arn; ties in the ranks: 0; the 10 cases are five sets at two horizons, so they are not independent"
+h.spearman.hold_vs_lead_of_vp.wifo2.multi.s10,0.89,"10 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of vp; ties in the ranks: 0; the 10 cases are five sets at two horizons, so they are not independent"
+h.spearman.hold_vs_lead_of_best_of_vp_padn_arn.wifo2.multi.s10,0.77,"10 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of best_of_vp_padn_arn; ties in the ranks: 0; the 10 cases are five sets at two horizons, so they are not independent"
+h.spearman.hold_vs_lead_of_vp.wifo2.matched7,0.75,7 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of vp; ties in the ranks: 0
+h.spearman.hold_vs_lead_of_best_of_vp_padn_arn.wifo2.matched7,0.79,7 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of best_of_vp_padn_arn; ties in the ranks: 0
+h.spearman.hold_vs_lead_of_vp.wifo2.other11,0.52,11 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of vp; ties in the ranks: 0
+h.spearman.hold_vs_lead_of_best_of_vp_padn_arn.wifo2.other11,0.64,11 cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the model minus that of best_of_vp_padn_arn; ties in the ranks: 0
+h.hold_step1.18sets,D3 -19.21; D8 -18.40; D12 -16.23; D15 -14.54; D1 -12.40; D4 -12.02; D6 -8.74; D7 -8.32; D9 -3.61; D2 -2.96; D11 -2.67; D14 -2.02; D17 -1.27; D16 -1.20; D18 -1.01; D5 1.06; D10 4.42; D13 4.78,"dB, in rising order; the same noisy input for both models"
+h.hold_step1.four_sets_where_wifo2_leads_vs_other14,-19.21 to -14.54 against -12.40 to 4.78,"dB; D3, D8, D12, D15 are the four sets with the lowest step-1 NMSE of hold: yes"
+h.hold_step1.other11.lowest,-12.40,"dB, D1; no unmatched set has a step-1 NMSE of hold as low as the four sets where WiFo-2 leads (highest of those: -14.54 dB)"
+h.hold_step1.multi.s20,RTC3 -19.61 to -19.31; QC18 -6.39 to -6.35; QC17 -5.30 to -5.25; QC19 -0.92 to -0.90; DEC3 -0.51 to -0.50,"dB, the two horizons of each set, in rising order of the hold NMSE"
+h.hold_step1.multi.s20.two_highest_sets,DEC3;QC19,the two sets with the highest step-1 NMSE of hold; lowest: RTC3
+h.hold_step1.multi.s10,RTC3 -9.95 to -9.89; QC18 -4.84 to -4.75; QC17 -4.00 to -3.95; QC19 -0.42 to -0.40; DEC3 -0.03 to -0.02,"dB, the two horizons of each set, in rising order of the hold NMSE"
+h.hold_step1.multi.s10.two_highest_sets,DEC3;QC19,the two sets with the highest step-1 NMSE of hold; lowest: RTC3
+h.multi.s20.vp_lead.DEC3_QC19_against_others,3.93 to 5.54 against -1.20 to 3.36,dB by which VP is below WiFo-2 at step 1 (below 0: VP higher); RTC3: 1.87 to 3.36; QC18: -1.20 to -0.72; QC17: 1.85 to 1.98
+h.multi.s10.sets_where_some_classical_better,DEC3;QC19,"4 of 10 cases: QC19@10dB,h8;DEC3@10dB,h8;QC19@10dB,h4;DEC3@10dB,h4"
+m.averaged.step1.wifo2_lead_over_vp_padn_arn,0.36 to 3.52,"dB by which VP, PAD-N and AR-N are above WiFo-2, 24 values (three predictors in 8 cases), all above 0: yes"

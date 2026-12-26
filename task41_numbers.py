@@ -23,6 +23,9 @@ Every NMSE verdict is computed here from the per-sample arrays by the procedure 
 blocks of 50, 2,000 resamples, seed 1234, the wider 95% interval). Before anything else the script must reproduce every "ar_vp - model" row of
 results/task27_pairs.csv.
 
+Version 8.3 adds section 8 (keys h.* and m.averaged.step1.wifo2_lead_over_vp_padn_arn): the rank correlation of the one-step NMSE of hold with the one-step
+lead of the classical predictors over a model. The 190 keys of version 8.1 are unchanged.
+
 Usage: python task41_numbers.py            (from the repository root)
 """
 import csv
@@ -458,6 +461,57 @@ put("d.rate.perfect_step1.s20_r50", "; ".join(f"{PAPER[s]} {pr[s]:.2f}" for s in
 for lab, a, b in (("blend_vs_wifo2", BLEND, "model"), ("blend_vs_ctrl", BLEND, CTRL)):
     d = RD(rdiff, G_W2, a, b, OTHER4)
     put(f"d.rate.step1.{lab}.without_RTC3", counts(d.verdict), f"{len(d)} cases")
+
+# ----------------------------------------------------------------------------- 8. version 8.3: the one-step lead of the classical predictors against how
+#                                                                                  fast the channel changes (one-step NMSE of hold, same noisy input)
+def spearman(x, y):
+    """Spearman rank correlation (average ranks for ties), without scipy."""
+    rx, ry = pd.Series(list(x), dtype=float).rank().to_numpy(), pd.Series(list(y), dtype=float).rank().to_numpy()
+    return float(np.corrcoef(rx, ry)[0, 1])
+
+
+def lead_table(units):
+    """Per unit: step-1 NMSE of hold, and the step-1 NMSE of the model minus that of VP and minus that of the best of VP, PAD-N and AR-N (above 0: classical lower)."""
+    out = []
+    for u in units.itertuples():
+        mo = pooled(u, MODEL, "step1")
+        c = [pooled(u, m, "step1") for m in (VP, PAD, ARN)]
+        out.append((label(u), u.set, pooled(u, "hold", "step1"), mo - c[0], mo - min(c)))
+    return pd.DataFrame(out, columns=["label", "set", "hold", "vp", "best"])
+
+
+LT = {"wifo.18sets": lead_table(U18), "wifo2.18sets": lead_table(U18B), "wifo2.multi.s20": lead_table(U20_20), "wifo2.multi.s10": lead_table(U20_10)}
+LT["wifo2.matched7"] = LT["wifo2.18sets"][LT["wifo2.18sets"].set.isin(MATCHED)]
+LT["wifo2.other11"] = LT["wifo2.18sets"][~LT["wifo2.18sets"].set.isin(MATCHED)]
+for lab, t in LT.items():
+    for col, name in (("vp", "vp"), ("best", "best_of_vp_padn_arn")):
+        note = "; the 10 cases are five sets at two horizons, so they are not independent" if "multi" in lab else ""
+        put(f"h.spearman.hold_vs_lead_of_{name}.{lab}", f"{spearman(t.hold, t[col]):.2f}", f"{len(t)} cases; rank correlation of the step-1 NMSE of hold with the step-1 NMSE of the "
+            f"model minus that of {name}; ties in the ranks: {int(t.hold.duplicated().sum() + t[col].duplicated().sum())}{note}")
+t = LT["wifo2.18sets"].sort_values("hold")
+put("h.hold_step1.18sets", "; ".join(f"{r.set} {r.hold:.2f}" for r in t.itertuples()), "dB, in rising order; the same noisy input for both models")
+w = t[t.set.isin(["D3", "D8", "D12", "D15"])]
+o = t[~t.set.isin(["D3", "D8", "D12", "D15"])]
+put("h.hold_step1.four_sets_where_wifo2_leads_vs_other14", f"{rng(w.hold)} against {rng(o.hold)}", "dB; D3, D8, D12, D15 are the four sets with the lowest step-1 NMSE of hold: "
+    + ("yes" if w.hold.max() < o.hold.min() else "NO"))
+t11 = LT["wifo2.other11"]
+put("h.hold_step1.other11.lowest", f"{t11.hold.min():.2f}", f"dB, {t11.loc[t11.hold.idxmin(), 'set']}; no unmatched set has a step-1 NMSE of hold as low as the four sets where WiFo-2 leads "
+    f"(highest of those: {w.hold.max():.2f} dB)")
+for g, t in (("s20", LT["wifo2.multi.s20"]), ("s10", LT["wifo2.multi.s10"])):
+    t = t.assign(paper=t.set.map(PAPER))
+    by = t.groupby("paper").hold.agg(["min", "max"]).sort_values("max")
+    put(f"h.hold_step1.multi.{g}", "; ".join(f"{k} {r['min']:.2f} to {r['max']:.2f}" for k, r in by.iterrows()), "dB, the two horizons of each set, in rising order of the hold NMSE")
+    put(f"h.hold_step1.multi.{g}.two_highest_sets", ";".join(sorted(by.index[-2:])), "the two sets with the highest step-1 NMSE of hold; lowest: " + by.index[0])
+t = LT["wifo2.multi.s20"].assign(paper=lambda d: d.set.map(PAPER))
+fast, rest = t[t.paper.isin(["DEC3", "QC19"])], t[~t.paper.isin(["DEC3", "QC19"])]
+put("h.multi.s20.vp_lead.DEC3_QC19_against_others", f"{rng(fast.vp)} against {rng(rest.vp)}", "dB by which VP is below WiFo-2 at step 1 (below 0: VP higher); RTC3: "
+    + rng(t[t.paper == "RTC3"].vp) + "; QC18: " + rng(t[t.paper == "QC18"].vp) + "; QC17: " + rng(t[t.paper == "QC17"].vp))
+b10 = beaten(U20_10)
+put("h.multi.s10.sets_where_some_classical_better", ";".join(sorted({x.split("@")[0] for x in b10})), f"{len(b10)} of 10 cases: " + ";".join(b10))
+un = []
+for m in (VP, PAD, ARN):
+    un += list(cmp_(UMEAS, m, MODEL, "step1", "averaged")["diff"])
+put("m.averaged.step1.wifo2_lead_over_vp_padn_arn", rng(un), f"dB by which VP, PAD-N and AR-N are above WiFo-2, {len(un)} values (three predictors in 8 cases), all above 0: {'yes' if min(un) > 0 else 'NO'}")
 
 for f, head, rr in ((OUT, ["key", "value", "detail"], rows), (OUT_P, ["group", "set", "method", "statistic", "pooled_db"], pool)):
     with open(f, "w", newline="", encoding="utf-8") as fh:
